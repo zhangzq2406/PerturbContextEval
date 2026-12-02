@@ -1,0 +1,18 @@
+{
+  "status": "PASS_SUMMARY_DERIVATIONS_ONLY",
+  "scope": "existing summary tables only; no expression/models/predictions opened",
+  "matched_prediction": {
+    "rows": 1470,
+    "columns": 13,
+    "max_abs_error": 0.0,
+    "status": "HASH_LINKED_NATIVE_PRODUCER_AND_AGGREGATION_MATCH",
+    "source_sha256": "e6dcb40debe09061d4951597cb384144a63eac65c9410d56087e02f26d26d3e2"
+  },
+  "baseline_macro": {
+    "task_rows": 18,
+    "macro_rows": 3,
+    "max_abs_error": 1.3877787807814457e-17,
+    "status": "AGGREGATION_MATCH_HISTORICAL_PRODUCER_SOURCE_RECOVERED_OUTPUT_HASH_MATCH_EXECUTION_LOG_NOT_RECOVERED",
+    "historical_producer_sha256": "42d07e6e1e21ad56c9c6b8fd0cac77b8ba2244694ddd0e220e683efd5f41d289"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "Figure_S4a crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          0,
+          0,
+          511,
+          155
+        ]
+      }
+    },
+    {
+      "check": "Figure_S4a page dimensions",
+      "passed": true,
+      "details": {
+        "width": 511.0,
+        "height": 155.0
+      }
+    },
+    {
+      "check": "Figure_S4b crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          0,
+          155,
+          511,
+          311
+        ]
+      }
+    },
+    {
+      "check": "Figure_S4b page dimensions",
+      "passed": true,
+      "details": {
+        "width": 511.0,
+        "height": 156.0
+      }
+    },
+    {
+      "check": "Figure_S4c crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          0,
+          311,
+          247,
+          458
+        ]
+      }
+    },
+    {
+      "check": "Figure_S4c page dimensions",
+      "passed": true,
+      "details": {
+        "width": 247.0,
+        "height": 147.0
+      }
+    },
+    {
+      "check": "Figure_S4d crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          247,
+          311,
+          511,
+          458
+        ]
+      }
+    },
+    {
+      "check": "Figure_S4d page dimensions",
+      "passed": true,
+      "details": {
+        "width": 264.0,
+        "height": 147.0
+      }
+    },
+    {
+      "check": "Figure_S5a crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          0,
+          0,
+          264,
+          160.25
+        ]
+      }
+    },
+    {
+      "check": "Figure_S5a page dimensions",
+      "passed": true,
+      "details": {
+        "width": 264.0,
+        "height": 160.25
+      }
+    },
+    {
+      "check": "Figure_S5b crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          264,
+          0,
+          521.5748291015625,
+          160.25
+        ]
+      }
+    },
+    {
+      "check": "Figure_S5b page dimensions",
+      "passed": true,
+      "details": {
+        "width": 257.5748291015625,
+        "height": 160.25
+      }
+    },
+    {
+      "check": "Figure_S5c crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          0,
+          160.25,
+          264,
+          352
+        ]
+      }
+    },
+    {
+      "check": "Figure_S5c page dimensions",
+      "passed": true,
+      "details": {
+        "width": 264.0,
+        "height": 191.75
+      }
+    },
+    {
+      "check": "Figure_S5d crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          264,
+          160.25,
+          521.5748291015625,
+          352
+        ]
+      }
+    },
+    {
+      "check": "Figure_S5d page dimensions",
+      "passed": true,
+      "details": {
+        "width": 257.5748291015625,
+        "height": 191.75
+      }
+    },
+    {
+      "check": "Figure_S5e crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          0,
+          352,
+          258,
+          548
+        ]
+      }
+    },
+    {
+      "check": "Figure_S5e page dimensions",
+      "passed": true,
+      "details": {
+        "width": 258.0,
+        "height": 196.0
+      }
+    },
+    {
+      "check": "Figure_S5f crop uses approved rect",
+      "passed": true,
+      "details": {
+        "rect": [
+          258,
+          352,
+          521.5748291015625,
+          548
+        ]
+      }
+    },
+    {
+      "check": "Figure_S5f page dimensions",
+      "passed": true,
+      "details": {
+        "width": 263.5748291015625,
+        "height": 196.0
+      }
+    },
+    {
+      "check": "GitHub/Figshare maps identical",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Fig1 journal index exactly matches source map",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Fig2 journal index exactly matches source map",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS1 journal index exactly matches source map",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS2 journal index exactly matches source map",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS3 journal index exactly matches source map",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS4 journal index exactly matches source map",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS5 journal index exactly matches source map",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS1e dose Macro-F1 source included",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "GitHub base table producer map synchronized",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Figshare base table producer map synchronized",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All source and analysis paths exist",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "Seven accepted complete figure PDFs unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS5d no e/f callout glyphs",
+      "passed": true,
+      "details": {
+        "standalone_callouts": [
+          "d"
+        ]
+      }
+    },
+    {
+      "check": "FigS5f complete two-line y-axis title",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "FigS4a rendered visual check",
+      "passed": true,
+      "details": "Rendered PNG inspected: complete axis labels; no b fragments at lower edge."
+    },
+    {
+      "check": "FigS5d rendered visual check",
+      "passed": true,
+      "details": "Rendered PNG inspected: all method labels complete; no e/f glyph fragments."
+    },
+    {
+      "check": "FigS5f rendered visual check",
+      "passed": true,
+      "details": "Rendered PNG inspected: entire MAE reduction / with control state y-axis title visible."
+    }
+  ],
+  "visual_review_pending": false,
+  "visual_review": {
+    "status": "passed",
+    "FigS4a": "Rendered PNG inspected: complete axis labels; no b fragments at lower edge.",
+    "FigS5d": "Rendered PNG inspected: all method labels complete; no e/f glyph fragments.",
+    "FigS5f": "Rendered PNG inspected: entire MAE reduction / with control state y-axis title visible."
+  }
+}

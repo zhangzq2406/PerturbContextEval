@@ -1,0 +1,4367 @@
+{
+  "status": "PASS",
+  "source_pdf": "editable_sources/figure_sources/Font_Unification_20261127/heatmap_font_recovery/source_Figure_1b.pdf",
+  "manual_current_numeric_reference": "../S1_manual_visual_numeric_reference.json",
+  "all_93_cells_match_independent_current_pixel_transcription": true,
+  "all_121_source_text_strings_preserved": true,
+  "figures": [
+    {
+      "name": "S1a",
+      "raw_pixel_sha256": "ccef625d89d7a2ff625f1c15db7e5654cc5c2a139b8fd83348a8961e9d985eee",
+      "source_pdf": "editable_sources/figure_sources/Font_Unification_20261127/heatmap_font_recovery/source_Figure_1b.pdf",
+      "source_font": "LiberationSans",
+      "new_font": "Arial",
+      "Arial_path": "/usr/share/fonts/truetype/msttcorefonts/Arial.ttf",
+      "width": 1995,
+      "height": 1296,
+      "numeric_cells": 54,
+      "text_items": 73,
+      "items": [
+        {
+          "text": "0.92",
+          "kind": "number",
+          "row": 0,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            308,
+            800,
+            407
+          ],
+          "ink_bbox": [
+            634,
+            333,
+            739,
+            373
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            93,
+            152,
+            146
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            634,
+            333,
+            740,
+            373
+          ]
+        },
+        {
+          "text": "0.95",
+          "kind": "number",
+          "row": 0,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            308,
+            1031,
+            407
+          ],
+          "ink_bbox": [
+            863,
+            333,
+            969,
+            373
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            89,
+            148,
+            142
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            862,
+            333,
+            969,
+            373
+          ]
+        },
+        {
+          "text": "0.45",
+          "kind": "number",
+          "row": 0,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            308,
+            1260,
+            407
+          ],
+          "ink_bbox": [
+            1093,
+            333,
+            1199,
+            372
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            167,
+            203,
+            201
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1092,
+            332,
+            1199,
+            372
+          ]
+        },
+        {
+          "text": "0.66",
+          "kind": "number",
+          "row": 0,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            308,
+            1490,
+            407
+          ],
+          "ink_bbox": [
+            1323,
+            333,
+            1430,
+            373
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            135,
+            180,
+            175
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1324,
+            333,
+            1430,
+            373
+          ]
+        },
+        {
+          "text": "0.45",
+          "kind": "number",
+          "row": 0,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            308,
+            1720,
+            407
+          ],
+          "ink_bbox": [
+            1552,
+            333,
+            1658,
+            372
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            167,
+            203,
+            201
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1552,
+            332,
+            1659,
+            372
+          ]
+        },
+        {
+          "text": "0.28",
+          "kind": "number",
+          "row": 0,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            308,
+            1949,
+            407
+          ],
+          "ink_bbox": [
+            1783,
+            333,
+            1889,
+            372
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            195,
+            222,
+            217
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            332,
+            1889,
+            372
+          ]
+        },
+        {
+          "text": "0.81",
+          "kind": "number",
+          "row": 1,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            412,
+            800,
+            510
+          ],
+          "ink_bbox": [
+            634,
+            437,
+            739,
+            477
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            111,
+            164,
+            158
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            637,
+            437,
+            736,
+            477
+          ]
+        },
+        {
+          "text": "0.91",
+          "kind": "number",
+          "row": 1,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            412,
+            1031,
+            510
+          ],
+          "ink_bbox": [
+            863,
+            437,
+            969,
+            477
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            96,
+            153,
+            147
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            866,
+            437,
+            965,
+            477
+          ]
+        },
+        {
+          "text": "0.38",
+          "kind": "number",
+          "row": 1,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            412,
+            1260,
+            510
+          ],
+          "ink_bbox": [
+            1093,
+            437,
+            1200,
+            477
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            179,
+            211,
+            206
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1093,
+            437,
+            1200,
+            477
+          ]
+        },
+        {
+          "text": "0.64",
+          "kind": "number",
+          "row": 1,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            412,
+            1490,
+            510
+          ],
+          "ink_bbox": [
+            1323,
+            437,
+            1431,
+            476
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            138,
+            183,
+            178
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1324,
+            436,
+            1430,
+            476
+          ]
+        },
+        {
+          "text": "0.43",
+          "kind": "number",
+          "row": 1,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            412,
+            1720,
+            510
+          ],
+          "ink_bbox": [
+            1552,
+            437,
+            1658,
+            477
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            170,
+            205,
+            199
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1552,
+            437,
+            1658,
+            477
+          ]
+        },
+        {
+          "text": "0.15",
+          "kind": "number",
+          "row": 1,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            412,
+            1949,
+            510
+          ],
+          "ink_bbox": [
+            1783,
+            437,
+            1888,
+            476
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            215,
+            231,
+            228
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            436,
+            1889,
+            476
+          ]
+        },
+        {
+          "text": "0.72",
+          "kind": "number",
+          "row": 2,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            515,
+            800,
+            613
+          ],
+          "ink_bbox": [
+            634,
+            540,
+            739,
+            580
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            125,
+            174,
+            168
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            634,
+            540,
+            740,
+            580
+          ]
+        },
+        {
+          "text": "0.93",
+          "kind": "number",
+          "row": 2,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            515,
+            1031,
+            613
+          ],
+          "ink_bbox": [
+            863,
+            540,
+            970,
+            580
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            91,
+            150,
+            144
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            864,
+            540,
+            970,
+            580
+          ]
+        },
+        {
+          "text": "0.63",
+          "kind": "number",
+          "row": 2,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            515,
+            1260,
+            613
+          ],
+          "ink_bbox": [
+            1093,
+            540,
+            1199,
+            580
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            139,
+            184,
+            179
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1093,
+            540,
+            1199,
+            580
+          ]
+        },
+        {
+          "text": "0.83",
+          "kind": "number",
+          "row": 2,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            515,
+            1490,
+            613
+          ],
+          "ink_bbox": [
+            1323,
+            540,
+            1429,
+            580
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            107,
+            162,
+            156
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1323,
+            540,
+            1429,
+            580
+          ]
+        },
+        {
+          "text": "0.53",
+          "kind": "number",
+          "row": 2,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            515,
+            1720,
+            613
+          ],
+          "ink_bbox": [
+            1552,
+            540,
+            1658,
+            580
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            154,
+            195,
+            191
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1552,
+            540,
+            1658,
+            580
+          ]
+        },
+        {
+          "text": "0.65",
+          "kind": "number",
+          "row": 2,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            515,
+            1949,
+            613
+          ],
+          "ink_bbox": [
+            1783,
+            540,
+            1888,
+            580
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            136,
+            181,
+            176
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            540,
+            1889,
+            580
+          ]
+        },
+        {
+          "text": "0.77",
+          "kind": "number",
+          "row": 3,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            619,
+            800,
+            717
+          ],
+          "ink_bbox": [
+            634,
+            644,
+            740,
+            683
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            117,
+            168,
+            163
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            634,
+            644,
+            741,
+            684
+          ]
+        },
+        {
+          "text": "0.95",
+          "kind": "number",
+          "row": 3,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            619,
+            1031,
+            717
+          ],
+          "ink_bbox": [
+            863,
+            643,
+            969,
+            683
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            89,
+            148,
+            142
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            862,
+            643,
+            969,
+            683
+          ]
+        },
+        {
+          "text": "0.73",
+          "kind": "number",
+          "row": 3,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            619,
+            1260,
+            717
+          ],
+          "ink_bbox": [
+            1093,
+            643,
+            1199,
+            683
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            122,
+            173,
+            166
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1093,
+            643,
+            1199,
+            683
+          ]
+        },
+        {
+          "text": "0.80",
+          "kind": "number",
+          "row": 3,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            619,
+            1490,
+            717
+          ],
+          "ink_bbox": [
+            1323,
+            644,
+            1430,
+            683
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            113,
+            166,
+            160
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1324,
+            644,
+            1430,
+            684
+          ]
+        },
+        {
+          "text": "0.91",
+          "kind": "number",
+          "row": 3,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            619,
+            1720,
+            717
+          ],
+          "ink_bbox": [
+            1552,
+            643,
+            1658,
+            683
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            96,
+            153,
+            147
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1556,
+            643,
+            1655,
+            683
+          ]
+        },
+        {
+          "text": "0.65",
+          "kind": "number",
+          "row": 3,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            619,
+            1949,
+            717
+          ],
+          "ink_bbox": [
+            1783,
+            643,
+            1888,
+            684
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            136,
+            181,
+            176
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            644,
+            1889,
+            684
+          ]
+        },
+        {
+          "text": "0.94",
+          "kind": "number",
+          "row": 4,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            722,
+            800,
+            821
+          ],
+          "ink_bbox": [
+            633,
+            748,
+            741,
+            787
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            91,
+            150,
+            144
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            634,
+            748,
+            740,
+            788
+          ]
+        },
+        {
+          "text": "0.97",
+          "kind": "number",
+          "row": 4,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            722,
+            1031,
+            821
+          ],
+          "ink_bbox": [
+            863,
+            748,
+            970,
+            787
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            85,
+            146,
+            139
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            863,
+            748,
+            970,
+            788
+          ]
+        },
+        {
+          "text": "0.41",
+          "kind": "number",
+          "row": 4,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            722,
+            1260,
+            821
+          ],
+          "ink_bbox": [
+            1093,
+            748,
+            1198,
+            787
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            173,
+            208,
+            202
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1096,
+            748,
+            1195,
+            788
+          ]
+        },
+        {
+          "text": "0.71",
+          "kind": "number",
+          "row": 4,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            722,
+            1490,
+            821
+          ],
+          "ink_bbox": [
+            1323,
+            746,
+            1428,
+            787
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            126,
+            175,
+            169
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1326,
+            746,
+            1425,
+            786
+          ]
+        },
+        {
+          "text": "0.44",
+          "kind": "number",
+          "row": 4,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            722,
+            1720,
+            821
+          ],
+          "ink_bbox": [
+            1552,
+            748,
+            1660,
+            787
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            169,
+            206,
+            199
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1553,
+            748,
+            1659,
+            788
+          ]
+        },
+        {
+          "text": "0.28",
+          "kind": "number",
+          "row": 4,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            722,
+            1949,
+            821
+          ],
+          "ink_bbox": [
+            1783,
+            748,
+            1889,
+            787
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            195,
+            222,
+            217
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            748,
+            1889,
+            788
+          ]
+        },
+        {
+          "text": "0.68",
+          "kind": "number",
+          "row": 5,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            826,
+            800,
+            924
+          ],
+          "ink_bbox": [
+            634,
+            851,
+            741,
+            890
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            132,
+            177,
+            172
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            634,
+            850,
+            741,
+            890
+          ]
+        },
+        {
+          "text": "1.00",
+          "kind": "number",
+          "row": 5,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            826,
+            1031,
+            924
+          ],
+          "ink_bbox": [
+            866,
+            851,
+            970,
+            890
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            82,
+            143,
+            136
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            867,
+            850,
+            969,
+            890
+          ]
+        },
+        {
+          "text": "0.55",
+          "kind": "number",
+          "row": 5,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            826,
+            1260,
+            924
+          ],
+          "ink_bbox": [
+            1093,
+            851,
+            1198,
+            890
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            152,
+            193,
+            189
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1092,
+            850,
+            1199,
+            890
+          ]
+        },
+        {
+          "text": "0.70",
+          "kind": "number",
+          "row": 5,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            826,
+            1490,
+            924
+          ],
+          "ink_bbox": [
+            1323,
+            851,
+            1430,
+            891
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            127,
+            176,
+            170
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1324,
+            851,
+            1430,
+            891
+          ]
+        },
+        {
+          "text": "0.71",
+          "kind": "number",
+          "row": 5,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            826,
+            1720,
+            924
+          ],
+          "ink_bbox": [
+            1552,
+            851,
+            1658,
+            890
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            126,
+            175,
+            169
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1556,
+            850,
+            1655,
+            890
+          ]
+        },
+        {
+          "text": "0.39",
+          "kind": "number",
+          "row": 5,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            826,
+            1949,
+            924
+          ],
+          "ink_bbox": [
+            1782,
+            851,
+            1889,
+            890
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            178,
+            210,
+            205
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            850,
+            1889,
+            890
+          ]
+        },
+        {
+          "text": "0.51",
+          "kind": "number",
+          "row": 6,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            930,
+            800,
+            1027
+          ],
+          "ink_bbox": [
+            634,
+            954,
+            739,
+            994
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            158,
+            197,
+            194
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            637,
+            954,
+            736,
+            994
+          ]
+        },
+        {
+          "text": "1.00",
+          "kind": "number",
+          "row": 6,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            930,
+            1031,
+            1027
+          ],
+          "ink_bbox": [
+            865,
+            954,
+            970,
+            994
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            82,
+            143,
+            136
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            866,
+            954,
+            968,
+            994
+          ]
+        },
+        {
+          "text": "0.70",
+          "kind": "number",
+          "row": 6,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            930,
+            1260,
+            1027
+          ],
+          "ink_bbox": [
+            1093,
+            954,
+            1200,
+            994
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            127,
+            176,
+            170
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1094,
+            954,
+            1200,
+            994
+          ]
+        },
+        {
+          "text": "1.00",
+          "kind": "number",
+          "row": 6,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            930,
+            1490,
+            1027
+          ],
+          "ink_bbox": [
+            1325,
+            954,
+            1430,
+            994
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            82,
+            143,
+            136
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1326,
+            954,
+            1428,
+            994
+          ]
+        },
+        {
+          "text": "0.78",
+          "kind": "number",
+          "row": 6,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            930,
+            1720,
+            1027
+          ],
+          "ink_bbox": [
+            1552,
+            953,
+            1659,
+            994
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            116,
+            167,
+            162
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1552,
+            954,
+            1659,
+            994
+          ]
+        },
+        {
+          "text": "0.64",
+          "kind": "number",
+          "row": 6,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            930,
+            1949,
+            1027
+          ],
+          "ink_bbox": [
+            1782,
+            954,
+            1890,
+            994
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            138,
+            183,
+            178
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1783,
+            954,
+            1889,
+            994
+          ]
+        },
+        {
+          "text": "0.86",
+          "kind": "number",
+          "row": 7,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            1032,
+            800,
+            1130
+          ],
+          "ink_bbox": [
+            634,
+            1058,
+            741,
+            1098
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            103,
+            158,
+            152
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            634,
+            1058,
+            740,
+            1098
+          ]
+        },
+        {
+          "text": "0.96",
+          "kind": "number",
+          "row": 7,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            1032,
+            1031,
+            1130
+          ],
+          "ink_bbox": [
+            863,
+            1058,
+            970,
+            1098
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            88,
+            147,
+            141
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            864,
+            1058,
+            970,
+            1098
+          ]
+        },
+        {
+          "text": "0.85",
+          "kind": "number",
+          "row": 7,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            1032,
+            1260,
+            1130
+          ],
+          "ink_bbox": [
+            1093,
+            1058,
+            1198,
+            1098
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            105,
+            160,
+            154
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1092,
+            1058,
+            1199,
+            1098
+          ]
+        },
+        {
+          "text": "0.99",
+          "kind": "number",
+          "row": 7,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            1032,
+            1490,
+            1130
+          ],
+          "ink_bbox": [
+            1323,
+            1058,
+            1430,
+            1098
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            83,
+            144,
+            137
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1323,
+            1058,
+            1430,
+            1098
+          ]
+        },
+        {
+          "text": "1.00",
+          "kind": "number",
+          "row": 7,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            1032,
+            1720,
+            1130
+          ],
+          "ink_bbox": [
+            1554,
+            1058,
+            1659,
+            1098
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            82,
+            143,
+            136
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1556,
+            1058,
+            1658,
+            1098
+          ]
+        },
+        {
+          "text": "0.93",
+          "kind": "number",
+          "row": 7,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            1032,
+            1949,
+            1130
+          ],
+          "ink_bbox": [
+            1782,
+            1058,
+            1889,
+            1098
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            91,
+            150,
+            144
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            1058,
+            1888,
+            1098
+          ]
+        },
+        {
+          "text": "0.17",
+          "kind": "number",
+          "row": 8,
+          "col": 0,
+          "cell_bbox": [
+            573,
+            1137,
+            800,
+            1234
+          ],
+          "ink_bbox": [
+            634,
+            1161,
+            740,
+            1201
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            211,
+            230,
+            226
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            634,
+            1161,
+            741,
+            1201
+          ]
+        },
+        {
+          "text": "0.25",
+          "kind": "number",
+          "row": 8,
+          "col": 1,
+          "cell_bbox": [
+            803,
+            1137,
+            1031,
+            1234
+          ],
+          "ink_bbox": [
+            863,
+            1161,
+            969,
+            1201
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            198,
+            223,
+            219
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            862,
+            1161,
+            969,
+            1201
+          ]
+        },
+        {
+          "text": "0.29",
+          "kind": "number",
+          "row": 8,
+          "col": 2,
+          "cell_bbox": [
+            1034,
+            1137,
+            1260,
+            1234
+          ],
+          "ink_bbox": [
+            1093,
+            1161,
+            1200,
+            1201
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            193,
+            220,
+            215
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1093,
+            1161,
+            1200,
+            1201
+          ]
+        },
+        {
+          "text": "0.39",
+          "kind": "number",
+          "row": 8,
+          "col": 3,
+          "cell_bbox": [
+            1264,
+            1137,
+            1490,
+            1234
+          ],
+          "ink_bbox": [
+            1323,
+            1161,
+            1430,
+            1201
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            178,
+            210,
+            205
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1323,
+            1161,
+            1430,
+            1201
+          ]
+        },
+        {
+          "text": "0.46",
+          "kind": "number",
+          "row": 8,
+          "col": 4,
+          "cell_bbox": [
+            1494,
+            1137,
+            1720,
+            1234
+          ],
+          "ink_bbox": [
+            1552,
+            1161,
+            1659,
+            1201
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            166,
+            202,
+            200
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1552,
+            1161,
+            1658,
+            1201
+          ]
+        },
+        {
+          "text": "0.13",
+          "kind": "number",
+          "row": 8,
+          "col": 5,
+          "cell_bbox": [
+            1723,
+            1137,
+            1949,
+            1234
+          ],
+          "ink_bbox": [
+            1783,
+            1161,
+            1888,
+            1201
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            218,
+            233,
+            230
+          ],
+          "align": "center",
+          "Arial_pixel_size": 57,
+          "new_glyph_bbox": [
+            1782,
+            1161,
+            1888,
+            1201
+          ]
+        },
+        {
+          "text": "Cell",
+          "kind": "header",
+          "ink_bbox": [
+            638,
+            160,
+            733,
+            204
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            639,
+            160,
+            732,
+            204
+          ]
+        },
+        {
+          "text": "line",
+          "kind": "header",
+          "ink_bbox": [
+            643,
+            223,
+            735,
+            267
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            646,
+            224,
+            731,
+            267
+          ]
+        },
+        {
+          "text": "Cell",
+          "kind": "header",
+          "ink_bbox": [
+            868,
+            160,
+            963,
+            204
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            869,
+            160,
+            962,
+            204
+          ]
+        },
+        {
+          "text": "type",
+          "kind": "header",
+          "ink_bbox": [
+            856,
+            227,
+            976,
+            277
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            863,
+            225,
+            969,
+            279
+          ]
+        },
+        {
+          "text": "Dose",
+          "kind": "header",
+          "ink_bbox": [
+            1082,
+            194,
+            1214,
+            235
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            1084,
+            193,
+            1213,
+            236
+          ]
+        },
+        {
+          "text": "Time",
+          "kind": "header",
+          "ink_bbox": [
+            1308,
+            192,
+            1441,
+            235
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            1313,
+            192,
+            1436,
+            235
+          ]
+        },
+        {
+          "text": "Combo",
+          "kind": "header",
+          "ink_bbox": [
+            1511,
+            160,
+            1700,
+            204
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            1514,
+            160,
+            1696,
+            204
+          ]
+        },
+        {
+          "text": "size",
+          "kind": "header",
+          "ink_bbox": [
+            1555,
+            223,
+            1657,
+            267
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            1556,
+            224,
+            1656,
+            267
+          ]
+        },
+        {
+          "text": "Batch",
+          "kind": "header",
+          "ink_bbox": [
+            1761,
+            192,
+            1911,
+            236
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            1766,
+            192,
+            1907,
+            235
+          ]
+        },
+        {
+          "text": "BGE-M3",
+          "kind": "method",
+          "ink_bbox": [
+            355,
+            333,
+            539,
+            371
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            341,
+            332,
+            539,
+            372
+          ]
+        },
+        {
+          "text": "Qwen3-0.6B",
+          "kind": "method",
+          "ink_bbox": [
+            246,
+            437,
+            540,
+            481
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            250,
+            438,
+            540,
+            481
+          ]
+        },
+        {
+          "text": "SapBERT",
+          "kind": "method",
+          "ink_bbox": [
+            329,
+            541,
+            543,
+            589
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            311,
+            540,
+            543,
+            590
+          ]
+        },
+        {
+          "text": "BiomedBERT",
+          "kind": "method",
+          "ink_bbox": [
+            236,
+            643,
+            543,
+            682
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            226,
+            644,
+            543,
+            682
+          ]
+        },
+        {
+          "text": "MedCPT Article",
+          "kind": "method",
+          "ink_bbox": [
+            177,
+            747,
+            541,
+            786
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            179,
+            746,
+            541,
+            786
+          ]
+        },
+        {
+          "text": "MedCPT Query",
+          "kind": "method",
+          "ink_bbox": [
+            185,
+            850,
+            542,
+            899
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            179,
+            850,
+            542,
+            900
+          ]
+        },
+        {
+          "text": "TF-IDF + SVD",
+          "kind": "method",
+          "ink_bbox": [
+            212,
+            954,
+            540,
+            993
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            206,
+            954,
+            540,
+            994
+          ]
+        },
+        {
+          "text": "Metadata one-hot",
+          "kind": "method",
+          "ink_bbox": [
+            110,
+            1058,
+            542,
+            1097
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            130,
+            1058,
+            542,
+            1096
+          ]
+        },
+        {
+          "text": "Random",
+          "kind": "method",
+          "ink_bbox": [
+            345,
+            1161,
+            539,
+            1200
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "right",
+          "Arial_pixel_size": 53,
+          "new_glyph_bbox": [
+            346,
+            1162,
+            539,
+            1200
+          ]
+        },
+        {
+          "text": "P4 field readout \u00b7 Macro-F1",
+          "kind": "title",
+          "ink_bbox": [
+            787,
+            31,
+            1730,
+            86
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 73,
+          "new_glyph_bbox": [
+            825,
+            31,
+            1692,
+            86
+          ]
+        }
+      ],
+      "outside_glyph_mask_pixels_identical": true,
+      "unchanged_pixel_fraction": 0.83955993378508,
+      "mask_pixel_fraction": 0.26058162381261796,
+      "output_png": "ccef625d89d7a2ff625f1c15db7e5654cc5c2a139b8fd83348a8961e9d985eee.png",
+      "mask_png": "ccef625d89d7a2ff625f1c15db7e5654cc5c2a139b8fd83348a8961e9d985eee.mask.png",
+      "source_values": [
+        [
+          "0.92",
+          "0.95",
+          "0.45",
+          "0.66",
+          "0.45",
+          "0.28"
+        ],
+        [
+          "0.81",
+          "0.91",
+          "0.38",
+          "0.64",
+          "0.43",
+          "0.15"
+        ],
+        [
+          "0.72",
+          "0.93",
+          "0.63",
+          "0.83",
+          "0.53",
+          "0.65"
+        ],
+        [
+          "0.77",
+          "0.95",
+          "0.73",
+          "0.80",
+          "0.91",
+          "0.65"
+        ],
+        [
+          "0.94",
+          "0.97",
+          "0.41",
+          "0.71",
+          "0.44",
+          "0.28"
+        ],
+        [
+          "0.68",
+          "1.00",
+          "0.55",
+          "0.70",
+          "0.71",
+          "0.39"
+        ],
+        [
+          "0.51",
+          "1.00",
+          "0.70",
+          "1.00",
+          "0.78",
+          "0.64"
+        ],
+        [
+          "0.86",
+          "0.96",
+          "0.85",
+          "0.99",
+          "1.00",
+          "0.93"
+        ],
+        [
+          "0.17",
+          "0.25",
+          "0.29",
+          "0.39",
+          "0.46",
+          "0.13"
+        ]
+      ],
+      "scope": "Text glyph replacement only; no data recomputation or grid/background geometry changes.",
+      "output_png_sha256": "91609814a3a1f0f05172a72085618f151ca904a3860b3f6cb3a7ee6c7fbaafac",
+      "visual_review": "PASS: original-size image inspected; all values and labels legible without clipping or overlap.",
+      "font_asset_family_verified": "Arial"
+    },
+    {
+      "name": "S1b",
+      "raw_pixel_sha256": "e1fab351d2b6e67268fb7dcf28fd6d98b56ae260c8a1414ea9f0edffc5ba1b69",
+      "source_pdf": "editable_sources/figure_sources/Font_Unification_20261127/heatmap_font_recovery/source_Figure_1b.pdf",
+      "source_font": "LiberationSans",
+      "new_font": "Arial",
+      "Arial_path": "/usr/share/fonts/truetype/msttcorefonts/Arial.ttf",
+      "width": 907,
+      "height": 1296,
+      "numeric_cells": 27,
+      "text_items": 31,
+      "items": [
+        {
+          "text": "0.997",
+          "kind": "number",
+          "row": 0,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            307,
+            295,
+            406
+          ],
+          "ink_bbox": [
+            103,
+            333,
+            239,
+            372
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            88
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            106,
+            333,
+            237,
+            372
+          ]
+        },
+        {
+          "text": "0.999",
+          "kind": "number",
+          "row": 0,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            307,
+            544,
+            406
+          ],
+          "ink_bbox": [
+            352,
+            332,
+            489,
+            372
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            88
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            355,
+            332,
+            486,
+            371
+          ]
+        },
+        {
+          "text": "0.718",
+          "kind": "number",
+          "row": 0,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            307,
+            793,
+            406
+          ],
+          "ink_bbox": [
+            601,
+            333,
+            738,
+            372
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            182,
+            197,
+            130
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            604,
+            333,
+            735,
+            372
+          ]
+        },
+        {
+          "text": "0.999",
+          "kind": "number",
+          "row": 1,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            412,
+            295,
+            510
+          ],
+          "ink_bbox": [
+            96,
+            436,
+            240,
+            476
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            88
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            102,
+            436,
+            233,
+            475
+          ]
+        },
+        {
+          "text": "1.000",
+          "kind": "number",
+          "row": 1,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            412,
+            544,
+            510
+          ],
+          "ink_bbox": [
+            354,
+            437,
+            489,
+            476
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            88
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            358,
+            437,
+            486,
+            476
+          ]
+        },
+        {
+          "text": "0.509",
+          "kind": "number",
+          "row": 1,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            412,
+            793,
+            510
+          ],
+          "ink_bbox": [
+            601,
+            437,
+            738,
+            476
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            202,
+            211,
+            164
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            604,
+            437,
+            735,
+            476
+          ]
+        },
+        {
+          "text": "0.938",
+          "kind": "number",
+          "row": 2,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            514,
+            295,
+            613
+          ],
+          "ink_bbox": [
+            103,
+            540,
+            240,
+            580
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            153,
+            178,
+            95
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            106,
+            540,
+            237,
+            579
+          ]
+        },
+        {
+          "text": "0.959",
+          "kind": "number",
+          "row": 2,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            514,
+            544,
+            613
+          ],
+          "ink_bbox": [
+            352,
+            540,
+            489,
+            579
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            152,
+            177,
+            94
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            355,
+            540,
+            486,
+            579
+          ]
+        },
+        {
+          "text": "0.910",
+          "kind": "number",
+          "row": 2,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            514,
+            793,
+            613
+          ],
+          "ink_bbox": [
+            601,
+            540,
+            738,
+            580
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            159,
+            180,
+            101
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            604,
+            540,
+            735,
+            579
+          ]
+        },
+        {
+          "text": "0.481",
+          "kind": "number",
+          "row": 3,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            619,
+            295,
+            717
+          ],
+          "ink_bbox": [
+            103,
+            644,
+            238,
+            682
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            205,
+            214,
+            167
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            108,
+            644,
+            232,
+            683
+          ]
+        },
+        {
+          "text": "0.512",
+          "kind": "number",
+          "row": 3,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            619,
+            544,
+            717
+          ],
+          "ink_bbox": [
+            352,
+            644,
+            487,
+            682
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            202,
+            212,
+            160
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            354,
+            644,
+            485,
+            683
+          ]
+        },
+        {
+          "text": "0.583",
+          "kind": "number",
+          "row": 3,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            619,
+            793,
+            717
+          ],
+          "ink_bbox": [
+            601,
+            644,
+            737,
+            682
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            194,
+            208,
+            149
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            604,
+            644,
+            735,
+            683
+          ]
+        },
+        {
+          "text": "0.864",
+          "kind": "number",
+          "row": 4,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            722,
+            295,
+            821
+          ],
+          "ink_bbox": [
+            103,
+            747,
+            240,
+            788
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            164,
+            185,
+            108
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            106,
+            748,
+            237,
+            787
+          ]
+        },
+        {
+          "text": "0.993",
+          "kind": "number",
+          "row": 4,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            722,
+            544,
+            821
+          ],
+          "ink_bbox": [
+            352,
+            747,
+            488,
+            787
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            89
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            354,
+            748,
+            485,
+            787
+          ]
+        },
+        {
+          "text": "0.658",
+          "kind": "number",
+          "row": 4,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            722,
+            793,
+            821
+          ],
+          "ink_bbox": [
+            601,
+            748,
+            738,
+            786
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            188,
+            203,
+            136
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            604,
+            748,
+            735,
+            787
+          ]
+        },
+        {
+          "text": "0.311",
+          "kind": "number",
+          "row": 5,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            827,
+            295,
+            924
+          ],
+          "ink_bbox": [
+            103,
+            851,
+            238,
+            890
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            219,
+            225,
+            197
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            110,
+            851,
+            230,
+            890
+          ]
+        },
+        {
+          "text": "0.338",
+          "kind": "number",
+          "row": 5,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            827,
+            544,
+            924
+          ],
+          "ink_bbox": [
+            352,
+            851,
+            489,
+            890
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            218,
+            223,
+            191
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            355,
+            851,
+            486,
+            890
+          ]
+        },
+        {
+          "text": "0.319",
+          "kind": "number",
+          "row": 5,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            827,
+            793,
+            924
+          ],
+          "ink_bbox": [
+            601,
+            851,
+            738,
+            890
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            218,
+            224,
+            196
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            604,
+            851,
+            735,
+            890
+          ]
+        },
+        {
+          "text": "0.300",
+          "kind": "number",
+          "row": 6,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            930,
+            295,
+            1027
+          ],
+          "ink_bbox": [
+            103,
+            954,
+            239,
+            993
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            220,
+            226,
+            198
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            106,
+            954,
+            237,
+            993
+          ]
+        },
+        {
+          "text": "0.288",
+          "kind": "number",
+          "row": 6,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            930,
+            544,
+            1027
+          ],
+          "ink_bbox": [
+            352,
+            954,
+            489,
+            993
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            221,
+            227,
+            199
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            355,
+            954,
+            486,
+            993
+          ]
+        },
+        {
+          "text": "0.320",
+          "kind": "number",
+          "row": 6,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            930,
+            793,
+            1027
+          ],
+          "ink_bbox": [
+            601,
+            954,
+            738,
+            993
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            218,
+            224,
+            196
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            604,
+            954,
+            735,
+            993
+          ]
+        },
+        {
+          "text": "1.000",
+          "kind": "number",
+          "row": 7,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            1032,
+            295,
+            1131
+          ],
+          "ink_bbox": [
+            104,
+            1058,
+            240,
+            1097
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            88
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            108,
+            1058,
+            236,
+            1097
+          ]
+        },
+        {
+          "text": "1.000",
+          "kind": "number",
+          "row": 7,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            1032,
+            544,
+            1131
+          ],
+          "ink_bbox": [
+            354,
+            1058,
+            489,
+            1097
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            88
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            358,
+            1058,
+            486,
+            1097
+          ]
+        },
+        {
+          "text": "1.000",
+          "kind": "number",
+          "row": 7,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            1032,
+            793,
+            1131
+          ],
+          "ink_bbox": [
+            603,
+            1057,
+            738,
+            1097
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            145,
+            173,
+            88
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            606,
+            1058,
+            734,
+            1097
+          ]
+        },
+        {
+          "text": "0.050",
+          "kind": "number",
+          "row": 8,
+          "col": 0,
+          "cell_bbox": [
+            48,
+            1137,
+            295,
+            1233
+          ],
+          "ink_bbox": [
+            103,
+            1161,
+            239,
+            1200
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            242,
+            244,
+            231
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            106,
+            1161,
+            237,
+            1200
+          ]
+        },
+        {
+          "text": "0.029",
+          "kind": "number",
+          "row": 8,
+          "col": 1,
+          "cell_bbox": [
+            297,
+            1137,
+            544,
+            1233
+          ],
+          "ink_bbox": [
+            352,
+            1161,
+            489,
+            1200
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            244,
+            245,
+            237
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            355,
+            1161,
+            486,
+            1200
+          ]
+        },
+        {
+          "text": "0.032",
+          "kind": "number",
+          "row": 8,
+          "col": 2,
+          "cell_bbox": [
+            546,
+            1137,
+            793,
+            1233
+          ],
+          "ink_bbox": [
+            601,
+            1161,
+            736,
+            1200
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            244,
+            245,
+            237
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            603,
+            1161,
+            734,
+            1200
+          ]
+        },
+        {
+          "text": "P1",
+          "kind": "header",
+          "ink_bbox": [
+            142,
+            192,
+            200,
+            234
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 60,
+          "new_glyph_bbox": [
+            142,
+            192,
+            201,
+            235
+          ]
+        },
+        {
+          "text": "P2",
+          "kind": "header",
+          "ink_bbox": [
+            391,
+            191,
+            449,
+            234
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 60,
+          "new_glyph_bbox": [
+            386,
+            191,
+            453,
+            234
+          ]
+        },
+        {
+          "text": "P3",
+          "kind": "header",
+          "ink_bbox": [
+            640,
+            192,
+            699,
+            236
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 60,
+          "new_glyph_bbox": [
+            636,
+            192,
+            703,
+            235
+          ]
+        },
+        {
+          "text": "Retrieval to P4 \u00b7 MRR",
+          "kind": "title",
+          "ink_bbox": [
+            45,
+            31,
+            782,
+            86
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 75,
+          "new_glyph_bbox": [
+            54,
+            31,
+            773,
+            86
+          ]
+        }
+      ],
+      "outside_glyph_mask_pixels_identical": true,
+      "unchanged_pixel_fraction": 0.8239958076415261,
+      "mask_pixel_fraction": 0.24988430179536392,
+      "output_png": "e1fab351d2b6e67268fb7dcf28fd6d98b56ae260c8a1414ea9f0edffc5ba1b69.png",
+      "mask_png": "e1fab351d2b6e67268fb7dcf28fd6d98b56ae260c8a1414ea9f0edffc5ba1b69.mask.png",
+      "source_values": [
+        [
+          "0.997",
+          "0.999",
+          "0.718"
+        ],
+        [
+          "0.999",
+          "1.000",
+          "0.509"
+        ],
+        [
+          "0.938",
+          "0.959",
+          "0.910"
+        ],
+        [
+          "0.481",
+          "0.512",
+          "0.583"
+        ],
+        [
+          "0.864",
+          "0.993",
+          "0.658"
+        ],
+        [
+          "0.311",
+          "0.338",
+          "0.319"
+        ],
+        [
+          "0.300",
+          "0.288",
+          "0.320"
+        ],
+        [
+          "1.000",
+          "1.000",
+          "1.000"
+        ],
+        [
+          "0.050",
+          "0.029",
+          "0.032"
+        ]
+      ],
+      "scope": "Text glyph replacement only; no data recomputation or grid/background geometry changes.",
+      "output_png_sha256": "32d58b3d0aee9a968808f8b76dac1274fb68286906365821c818f8c9ed6603b3",
+      "visual_review": "PASS: original-size image inspected; all values and labels legible without clipping or overlap.",
+      "font_asset_family_verified": "Arial"
+    },
+    {
+      "name": "S1c",
+      "raw_pixel_sha256": "74f0844d0254cd4e3ad504fb244edd98914583e7abfee5429a4444dba5224488",
+      "source_pdf": "editable_sources/figure_sources/Font_Unification_20261127/heatmap_font_recovery/source_Figure_1b.pdf",
+      "source_font": "LiberationSans",
+      "new_font": "Arial",
+      "Arial_path": "/usr/share/fonts/truetype/msttcorefonts/Arial.ttf",
+      "width": 657,
+      "height": 997,
+      "numeric_cells": 12,
+      "text_items": 17,
+      "items": [
+        {
+          "text": "0.99",
+          "kind": "number",
+          "row": 0,
+          "col": 0,
+          "cell_bbox": [
+            47,
+            308,
+            321,
+            407
+          ],
+          "ink_bbox": [
+            130,
+            333,
+            235,
+            372
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            97,
+            133,
+            159
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            132,
+            333,
+            233,
+            372
+          ]
+        },
+        {
+          "text": "1.00",
+          "kind": "number",
+          "row": 0,
+          "col": 1,
+          "cell_bbox": [
+            323,
+            308,
+            597,
+            407
+          ],
+          "ink_bbox": [
+            410,
+            333,
+            512,
+            372
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            96,
+            132,
+            158
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            412,
+            333,
+            510,
+            372
+          ]
+        },
+        {
+          "text": "0.58",
+          "kind": "number",
+          "row": 1,
+          "col": 0,
+          "cell_bbox": [
+            47,
+            412,
+            321,
+            509
+          ],
+          "ink_bbox": [
+            130,
+            437,
+            235,
+            476
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            161,
+            183,
+            204
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            132,
+            437,
+            233,
+            476
+          ]
+        },
+        {
+          "text": "0.91",
+          "kind": "number",
+          "row": 1,
+          "col": 1,
+          "cell_bbox": [
+            323,
+            412,
+            597,
+            509
+          ],
+          "ink_bbox": [
+            408,
+            437,
+            511,
+            476
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            109,
+            143,
+            168
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            412,
+            437,
+            506,
+            476
+          ]
+        },
+        {
+          "text": "1.00",
+          "kind": "number",
+          "row": 2,
+          "col": 0,
+          "cell_bbox": [
+            47,
+            515,
+            321,
+            613
+          ],
+          "ink_bbox": [
+            132,
+            540,
+            235,
+            579
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            96,
+            132,
+            158
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            134,
+            540,
+            232,
+            579
+          ]
+        },
+        {
+          "text": "0.96",
+          "kind": "number",
+          "row": 2,
+          "col": 1,
+          "cell_bbox": [
+            323,
+            515,
+            597,
+            613
+          ],
+          "ink_bbox": [
+            408,
+            540,
+            513,
+            579
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            102,
+            136,
+            163
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            410,
+            540,
+            511,
+            579
+          ]
+        },
+        {
+          "text": "0.97",
+          "kind": "number",
+          "row": 3,
+          "col": 0,
+          "cell_bbox": [
+            47,
+            619,
+            321,
+            717
+          ],
+          "ink_bbox": [
+            130,
+            644,
+            234,
+            682
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            99,
+            135,
+            161
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            132,
+            644,
+            233,
+            683
+          ]
+        },
+        {
+          "text": "0.13",
+          "kind": "number",
+          "row": 3,
+          "col": 1,
+          "cell_bbox": [
+            323,
+            619,
+            597,
+            717
+          ],
+          "ink_bbox": [
+            408,
+            644,
+            512,
+            682
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            224,
+            231,
+            239
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            410,
+            644,
+            511,
+            683
+          ]
+        },
+        {
+          "text": "0.71",
+          "kind": "number",
+          "row": 4,
+          "col": 0,
+          "cell_bbox": [
+            47,
+            722,
+            321,
+            820
+          ],
+          "ink_bbox": [
+            130,
+            748,
+            234,
+            786
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            141,
+            169,
+            190
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            135,
+            748,
+            229,
+            787
+          ]
+        },
+        {
+          "text": "0.51",
+          "kind": "number",
+          "row": 4,
+          "col": 1,
+          "cell_bbox": [
+            323,
+            722,
+            597,
+            820
+          ],
+          "ink_bbox": [
+            408,
+            748,
+            511,
+            786
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            170,
+            193,
+            207
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            412,
+            748,
+            506,
+            787
+          ]
+        },
+        {
+          "text": "0.55",
+          "kind": "number",
+          "row": 5,
+          "col": 0,
+          "cell_bbox": [
+            47,
+            826,
+            321,
+            923
+          ],
+          "ink_bbox": [
+            130,
+            851,
+            234,
+            890
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            165,
+            187,
+            208
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            132,
+            851,
+            233,
+            890
+          ]
+        },
+        {
+          "text": "1.00",
+          "kind": "number",
+          "row": 5,
+          "col": 1,
+          "cell_bbox": [
+            323,
+            826,
+            597,
+            923
+          ],
+          "ink_bbox": [
+            410,
+            851,
+            512,
+            890
+          ],
+          "foreground": [
+            255,
+            255,
+            255
+          ],
+          "background": [
+            96,
+            132,
+            158
+          ],
+          "align": "center",
+          "Arial_pixel_size": 54,
+          "new_glyph_bbox": [
+            412,
+            851,
+            510,
+            890
+          ]
+        },
+        {
+          "text": "Dose",
+          "kind": "header",
+          "ink_bbox": [
+            118,
+            162,
+            250,
+            204
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            120,
+            162,
+            249,
+            205
+          ]
+        },
+        {
+          "text": "acc.",
+          "kind": "header",
+          "ink_bbox": [
+            130,
+            235,
+            233,
+            267
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            132,
+            234,
+            231,
+            267
+          ]
+        },
+        {
+          "text": "Identity",
+          "kind": "header",
+          "ink_bbox": [
+            359,
+            160,
+            565,
+            214
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            371,
+            160,
+            553,
+            214
+          ]
+        },
+        {
+          "text": "Hit@1",
+          "kind": "header",
+          "ink_bbox": [
+            381,
+            223,
+            540,
+            276
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 58,
+          "new_glyph_bbox": [
+            386,
+            222,
+            534,
+            276
+          ]
+        },
+        {
+          "text": "sci-Plex 3",
+          "kind": "title",
+          "ink_bbox": [
+            158,
+            31,
+            484,
+            86
+          ],
+          "foreground": [
+            0,
+            0,
+            0
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "align": "center",
+          "Arial_pixel_size": 75,
+          "new_glyph_bbox": [
+            161,
+            31,
+            481,
+            86
+          ]
+        }
+      ],
+      "outside_glyph_mask_pixels_identical": true,
+      "unchanged_pixel_fraction": 0.8676745609736363,
+      "mask_pixel_fraction": 0.21902694384523433,
+      "output_png": "74f0844d0254cd4e3ad504fb244edd98914583e7abfee5429a4444dba5224488.png",
+      "mask_png": "74f0844d0254cd4e3ad504fb244edd98914583e7abfee5429a4444dba5224488.mask.png",
+      "source_values": [
+        [
+          "0.99",
+          "1.00"
+        ],
+        [
+          "0.58",
+          "0.91"
+        ],
+        [
+          "1.00",
+          "0.96"
+        ],
+        [
+          "0.97",
+          "0.13"
+        ],
+        [
+          "0.71",
+          "0.51"
+        ],
+        [
+          "0.55",
+          "1.00"
+        ]
+      ],
+      "scope": "Text glyph replacement only; no data recomputation or grid/background geometry changes.",
+      "output_png_sha256": "a82c76f5b7c9244d785de72a07e61c8ae1e667a1165daa4eebeadd7e7c6d8ba8",
+      "visual_review": "PASS: original-size image inspected; all values and labels legible without clipping or overlap.",
+      "font_asset_family_verified": "Arial"
+    }
+  ],
+  "visual_review": {
+    "status": "PASS",
+    "figures": [
+      "S1a",
+      "S1b",
+      "S1c"
+    ],
+    "method": "Original-size PNGs inspected after the final8-pixel anti-alias-fringe mask allowance.",
+    "note": "Only old/new text-glyph footprints and their fringe masks were modified. Source numbers/labels and cell-grid/image dimensions remain fixed."
+  }
+}

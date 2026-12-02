@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perturbcontexteval"
+version = "0.1.0"
+description = "Condition-level evaluation of perturbation-context text representations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  {name = "Zhiqiang Zhang"},
+  {name = "Jianbo Qiao"},
+  {name = "Zhihui Zhuang"},
+  {name = "Youzhuo Zhu"},
+  {name = "Hengwei Zhu"},
+  {name = "Chen Su"},
+  {name = "Leyi Wei", email = "weileyi@mpu.edu.mo"},
+]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+encoders = ["torch>=2.1", "transformers>=4.40", "sentence-transformers>=3.0"]
+
+[project.scripts]
+perturbcontexteval = "perturbcontexteval.cli:main"
+perturbcontextalign = "perturbcontextalign.cli:main"
+
+[project.urls]
+Repository = "https://github.com/zhangzq2406/PerturbContextAlign"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["perturbcontexteval*", "perturbcontextalign*"]
+exclude = ["tests*", "src*", "figure_assets*"]

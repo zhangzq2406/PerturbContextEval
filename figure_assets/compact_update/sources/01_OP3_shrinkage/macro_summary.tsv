@@ -1,0 +1,15 @@
+method	n_cell_types	n_studies	aggregation	mae_mean	mae_mean__valid_types	gene_spearman_mean	gene_spearman_mean__valid_types	sd_ratio_of_gene_means	sd_ratio_of_gene_means__valid_types	mean_gene_sd_ratio_nonconstant_truth	mean_gene_sd_ratio_nonconstant_truth__valid_types	lambda_value	lambda_value__valid_types
+zero	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.32658653748386313	2	NA	0	0	2	0	2	NA	0
+source_mean	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.32640832633273281	2	NA	0	0	2	0	2	NA	0
+source_median	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.32613285490216215	2	NA	0	0	2	0	2	NA	0
+same_drug_source_mean	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.37733971280262979	2	0.11540031225382383	2	0.76160901649592427	2	0.77241976800370815	2	NA	0
+identity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.37256773819983657	2	0.11539853470726866	2	0.73196499946442017	2	0.74233773111346912	2	NA	0
+tfidf_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.37469810956483252	2	0.11543328550900542	2	0.74534833743008577	2	0.75589869220005679	2	NA	0
+morgan_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.36851364478827286	2	0.11615856804463745	2	0.70848011848712811	2	0.7179761950321063	2	NA	0
+bge_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.3493820645638348	2	0.10656397731421249	2	0.55306013706455226	2	0.5608782761524389	2	NA	0
+sapbert_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.34822946068034594	2	0.097449184417165685	2	0.51918664157381367	2	0.52636408736608642	2	NA	0
+qwen3_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.34921301611308742	2	0.10648172928212141	2	0.55420928035488171	2	0.56137491230095415	2	NA	0
+biomedbert_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.33352824175638507	2	0.078631756103857656	2	0.32521287024213807	2	0.33040474920461554	2	NA	0
+medcpt_article_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.34329039322152505	2	0.097834908140310151	2	0.4658212460019131	2	0.47286782938136507	2	NA	0
+medcpt_query_entity_exposure	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.34948156676010605	2	0.10024605064032172	2	0.53296429303842974	2	0.54094692985857684	2	NA	0
+same_drug_source_mean__source_calibrated_zero_shrink	2	1	equal_donor_within_type_then_equal_type;descriptive_only	0.32272336716721617	2	0.11540031225382383	2	0.09524566948605942	2	0.096547025785303053	2	0.125	2

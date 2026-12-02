@@ -1,0 +1,1953 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "field Macro-F1 biomedbert dose",
+      "passed": true,
+      "actual": 0.7329084922964153,
+      "expected": 0.733,
+      "tolerance": 0.0005,
+      "source": "source_data/main/classification_macro.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "best six encoder dose",
+      "passed": true,
+      "actual": "biomedbert",
+      "expected": "biomedbert",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "field Macro-F1 biomedbert combo_n",
+      "passed": true,
+      "actual": 0.9124319878508024,
+      "expected": 0.912,
+      "tolerance": 0.0005,
+      "source": "source_data/main/classification_macro.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "best six encoder combo_n",
+      "passed": true,
+      "actual": "biomedbert",
+      "expected": "biomedbert",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "field Macro-F1 sapbert duration",
+      "passed": true,
+      "actual": 0.8322708726531126,
+      "expected": 0.832,
+      "tolerance": 0.0005,
+      "source": "source_data/main/classification_macro.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "best six encoder duration",
+      "passed": true,
+      "actual": "sapbert",
+      "expected": "sapbert",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "field Macro-F1 medcpt_article cell_line",
+      "passed": true,
+      "actual": 0.9380422386566408,
+      "expected": 0.938,
+      "tolerance": 0.0005,
+      "source": "source_data/main/classification_macro.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "best six encoder cell_line",
+      "passed": true,
+      "actual": "medcpt_article",
+      "expected": "medcpt_article",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "field Macro-F1 medcpt_query cell_type",
+      "passed": true,
+      "actual": 0.9993133869558746,
+      "expected": 0.999,
+      "tolerance": 0.0005,
+      "source": "source_data/main/classification_macro.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "best six encoder cell_type",
+      "passed": true,
+      "actual": "medcpt_query",
+      "expected": "medcpt_query",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "retrieval winner P1",
+      "passed": true,
+      "actual": "qwen3_0_6b",
+      "expected": "qwen3_0_6b",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "retrieval winner P2",
+      "passed": true,
+      "actual": "qwen3_0_6b",
+      "expected": "qwen3_0_6b",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "retrieval winner P3",
+      "passed": true,
+      "actual": "sapbert",
+      "expected": "sapbert",
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "main/sciplex_dose_accuracy.tsv biomedbert",
+      "passed": true,
+      "actual": 0.9654255319148936,
+      "expected": 0.965,
+      "tolerance": 0.0005,
+      "source": "source_data/main/sciplex_dose_accuracy.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "main/sciplex_dose_accuracy.tsv medcpt_query",
+      "passed": true,
+      "actual": 0.5487588652482269,
+      "expected": 0.549,
+      "tolerance": 0.0005,
+      "source": "source_data/main/sciplex_dose_accuracy.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "main/sciplex_identity_retrieval.tsv biomedbert",
+      "passed": true,
+      "actual": 0.1294326241134751,
+      "expected": 0.129,
+      "tolerance": 0.0005,
+      "source": "source_data/main/sciplex_identity_retrieval.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "main/sciplex_identity_retrieval.tsv medcpt_query",
+      "passed": true,
+      "actual": 0.9973404255319148,
+      "expected": 0.997,
+      "tolerance": 0.0005,
+      "source": "source_data/main/sciplex_identity_retrieval.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "exposure paired comparisons",
+      "passed": true,
+      "actual": 36,
+      "expected": 36,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "E1 dose increase percentage points",
+      "passed": true,
+      "actual": 57.8,
+      "expected": 57.8,
+      "tolerance": 0.05,
+      "source": "source_data/main/exposure_paired_changes.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "E1 excess NDCG increase",
+      "passed": true,
+      "actual": 0.011283122554057615,
+      "expected": 0.0113,
+      "tolerance": 5e-05,
+      "source": "source_data/main/exposure_paired_changes.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "E2 dose increase percentage points",
+      "passed": true,
+      "actual": 54.9111111111111,
+      "expected": 54.9,
+      "tolerance": 0.05,
+      "source": "source_data/main/exposure_paired_changes.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "E2 excess NDCG increase",
+      "passed": true,
+      "actual": 0.009997334270131615,
+      "expected": 0.01,
+      "tolerance": 5e-05,
+      "source": "source_data/main/exposure_paired_changes.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "exposure RSA improved count",
+      "passed": true,
+      "actual": 15,
+      "expected": 15,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "exposure RSA decreased count",
+      "passed": true,
+      "actual": 21,
+      "expected": 21,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "dose Macro-F1 all improved entity→entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "source_data/inherited/s1_base_metrics.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "dose Macro-F1 all improved entity_context→complete_metadata",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "source_data/inherited/s1_base_metrics.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "six encoder mean RSA combo_sciplex",
+      "passed": true,
+      "actual": 0.508884972116883,
+      "expected": 0.509,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean RSA tian_activation",
+      "passed": true,
+      "actual": -0.025105608190521433,
+      "expected": -0.025,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean RSA tian_inhibition",
+      "passed": true,
+      "actual": 0.0012665678341407828,
+      "expected": 0.001,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean RSA srivatsan_sciplex3",
+      "passed": true,
+      "actual": 0.11420981194085421,
+      "expected": 0.114,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean RSA mcfarland_2020",
+      "passed": true,
+      "actual": 0.11737435727884478,
+      "expected": 0.117,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean RSA kaggle_cross_patient",
+      "passed": true,
+      "actual": 0.054784059839646786,
+      "expected": 0.055,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean RSA norman_2019",
+      "passed": true,
+      "actual": 0.0838629867270979,
+      "expected": 0.084,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean NDCG gain combo_sciplex",
+      "passed": true,
+      "actual": 0.323507625372134,
+      "expected": 0.324,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_ndcg_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six encoder mean NDCG gain norman_2019",
+      "passed": true,
+      "actual": 0.312279294479249,
+      "expected": 0.312,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_ndcg_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "one-hot RSA srivatsan_sciplex3",
+      "passed": true,
+      "actual": 0.1652146742889026,
+      "expected": 0.165,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "best encoder RSA srivatsan_sciplex3",
+      "passed": true,
+      "actual": 0.1494788825631348,
+      "expected": 0.149,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "one-hot RSA mcfarland_2020",
+      "passed": true,
+      "actual": 0.2214326098261225,
+      "expected": 0.221,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "best encoder RSA mcfarland_2020",
+      "passed": true,
+      "actual": 0.1564595096719898,
+      "expected": 0.156,
+      "tolerance": 0.0005,
+      "source": "source_data/main/response_rsa_matrix.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "valid response atoms all9",
+      "passed": true,
+      "actual": 9054,
+      "expected": 9054,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "Combo valid atoms",
+      "passed": true,
+      "actual": 31,
+      "expected": 31,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "cross-context condition count",
+      "passed": true,
+      "actual": 918,
+      "expected": 918,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "cross-context background pair count",
+      "passed": true,
+      "actual": 55284,
+      "expected": 55284,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "semantic text instance count",
+      "passed": true,
+      "actual": 186319,
+      "expected": 186319,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "valid intervention conditions",
+      "passed": true,
+      "actual": 5882,
+      "expected": 5882,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "identity gain RSA P2",
+      "passed": true,
+      "actual": 6,
+      "expected": 6,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "identity gain nearest background P2",
+      "passed": true,
+      "actual": 11,
+      "expected": 11,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "identity gain RSA P4",
+      "passed": true,
+      "actual": 5,
+      "expected": 5,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "identity gain nearest background P4",
+      "passed": true,
+      "actual": 7,
+      "expected": 7,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context cohort rows",
+      "passed": true,
+      "actual": 561,
+      "expected": 561,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context drugs",
+      "passed": true,
+      "actual": 187,
+      "expected": 187,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context common gene axis",
+      "passed": true,
+      "actual": 2099,
+      "expected": 2099,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "all18 contrasts positive",
+      "passed": true,
+      "actual": 18,
+      "expected": 18,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "macro residual RSA min",
+      "passed": true,
+      "actual": 0.0146322655820545,
+      "expected": 0.0146,
+      "tolerance": 5e-05,
+      "source": "source_data/context_insight/02_context_interaction/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "macro residual RSA max",
+      "passed": true,
+      "actual": 0.0271827007389297,
+      "expected": 0.0272,
+      "tolerance": 5e-05,
+      "source": "source_data/context_insight/02_context_interaction/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "six macro RSA exceed mismatch p95",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text residual share min",
+      "passed": true,
+      "actual": 4.214151743546339,
+      "expected": 4.2,
+      "tolerance": 0.05,
+      "source": "source_data/context_insight/02_context_interaction/shift_amplitude.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "text residual share max",
+      "passed": true,
+      "actual": 19.59309333603105,
+      "expected": 19.6,
+      "tolerance": 0.05,
+      "source": "source_data/context_insight/02_context_interaction/shift_amplitude.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "response residual share min",
+      "passed": true,
+      "actual": 88.29047445659873,
+      "expected": 88.3,
+      "tolerance": 0.05,
+      "source": "source_data/context_insight/02_context_interaction/shift_amplitude.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "response residual share max",
+      "passed": true,
+      "actual": 88.96560015053207,
+      "expected": 89.0,
+      "tolerance": 0.05,
+      "source": "source_data/context_insight/02_context_interaction/shift_amplitude.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "energy shares recompute",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context macro recompute bge_m3",
+      "passed": true,
+      "actual": 0.014632265582054433,
+      "expected": 0.0146322655820545,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context macro recompute qwen3_0_6b",
+      "passed": true,
+      "actual": 0.017838330478461003,
+      "expected": 0.017838330478461,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context macro recompute sapbert",
+      "passed": true,
+      "actual": 0.0271827007389297,
+      "expected": 0.0271827007389297,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context macro recompute biomedbert",
+      "passed": true,
+      "actual": 0.019281148320012934,
+      "expected": 0.0192811483200129,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context macro recompute medcpt_article",
+      "passed": true,
+      "actual": 0.018285042822652534,
+      "expected": 0.0182850428226525,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "context macro recompute medcpt_query",
+      "passed": true,
+      "actual": 0.026206586586993666,
+      "expected": 0.0262065865869937,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "SapBERT observed residual RSA",
+      "passed": true,
+      "actual": 0.0271827007389297,
+      "expected": 0.0272,
+      "tolerance": 5e-05,
+      "source": "source_data/context_insight/02_context_interaction/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "SapBERT additive residual RSA",
+      "passed": true,
+      "actual": 0.027920210918598,
+      "expected": 0.0279,
+      "tolerance": 5e-05,
+      "source": "source_data/context_insight/02_context_interaction/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "mismatch permutations",
+      "passed": true,
+      "actual": 500,
+      "expected": 500,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "subsets",
+      "passed": true,
+      "actual": 100,
+      "expected": 100,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "subset drugs",
+      "passed": true,
+      "actual": [
+        150
+      ],
+      "expected": [
+        150
+      ],
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "permutation p95 recompute bge_m3",
+      "passed": true,
+      "actual": 0.012185932328932284,
+      "expected": 0.0121859323289323,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "permutation p95 recompute qwen3_0_6b",
+      "passed": true,
+      "actual": 0.01178253204161977,
+      "expected": 0.0117825320416198,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "permutation p95 recompute sapbert",
+      "passed": true,
+      "actual": 0.010288341860356317,
+      "expected": 0.0102883418603563,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "permutation p95 recompute biomedbert",
+      "passed": true,
+      "actual": 0.011664805432385818,
+      "expected": 0.0116648054323858,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "permutation p95 recompute medcpt_article",
+      "passed": true,
+      "actual": 0.011982440836798454,
+      "expected": 0.0119824408367985,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "permutation p95 recompute medcpt_query",
+      "passed": true,
+      "actual": 0.012289693498302709,
+      "expected": 0.0122896934983027,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "knowledge P5A valid units",
+      "passed": true,
+      "actual": 7188,
+      "expected": 7188,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "knowledge excluded units",
+      "passed": true,
+      "actual": 26,
+      "expected": 26,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "knowledge dataset count",
+      "passed": true,
+      "actual": 8,
+      "expected": 8,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "mechanism six encoders",
+      "passed": true,
+      "actual": 6,
+      "expected": 6,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "length balanced per-model permutations",
+      "passed": true,
+      "actual": [
+        20
+      ],
+      "expected": [
+        20
+      ],
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "correct mechanism beats mismatch mean rsa",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "correct mechanism beats mismatch mean excess_ndcg",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "OP3 six tasks",
+      "passed": true,
+      "actual": 6,
+      "expected": 6,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "OP3 fourteen methods",
+      "passed": true,
+      "actual": 14,
+      "expected": 14,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "OP3 target condition total",
+      "passed": true,
+      "actual": 810,
+      "expected": 810,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "OP3 source lambda NK",
+      "passed": true,
+      "actual": [
+        0.1
+      ],
+      "expected": [
+        0.1
+      ],
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "OP3 source lambda CD4",
+      "passed": true,
+      "actual": [
+        0.1499999999999999
+      ],
+      "expected": [
+        0.15
+      ],
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "source-only selected lambda kt_075e9245b591d87b1e5a",
+      "passed": true,
+      "actual": 0.1,
+      "expected": 0.1,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "reciprocal direction average kt_075e9245b591d87b1e5a",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "source-only selected lambda kt_21f23ee980bdee659aea",
+      "passed": true,
+      "actual": 0.1,
+      "expected": 0.1,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "reciprocal direction average kt_21f23ee980bdee659aea",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "source-only selected lambda kt_9082e3fdd92c8eb20f64",
+      "passed": true,
+      "actual": 0.1,
+      "expected": 0.1,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "reciprocal direction average kt_9082e3fdd92c8eb20f64",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "source-only selected lambda kt_c85a4378b5936096736f",
+      "passed": true,
+      "actual": 0.1499999999999999,
+      "expected": 0.1499999999999999,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "reciprocal direction average kt_c85a4378b5936096736f",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "source-only selected lambda kt_cc0a8fe7ba0f19cf9691",
+      "passed": true,
+      "actual": 0.1499999999999999,
+      "expected": 0.1499999999999999,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "reciprocal direction average kt_cc0a8fe7ba0f19cf9691",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "source-only selected lambda kt_d54f075599c244d42b1b",
+      "passed": true,
+      "actual": 0.1499999999999999,
+      "expected": 0.1499999999999999,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "reciprocal direction average kt_d54f075599c244d42b1b",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "all84 per-task mae_mean recompute",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "all84 per-task gene_spearman_mean recompute",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "all84 per-task sd_ratio_of_gene_means recompute",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "14 macro mae_mean recompute",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "14 macro gene_spearman_mean recompute",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "14 macro sd_ratio_of_gene_means recompute",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "SameDrug MAE",
+      "passed": true,
+      "actual": 0.3773397128026297,
+      "expected": 0.38,
+      "tolerance": 0.005,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "ScaledSameDrug MAE",
+      "passed": true,
+      "actual": 0.3227233671672161,
+      "expected": 0.32,
+      "tolerance": 0.005,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "relative shrinkage gain %",
+      "passed": true,
+      "actual": 14.474051837735146,
+      "expected": 14.5,
+      "tolerance": 0.05,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "source median improvement %",
+      "passed": true,
+      "actual": 1.04542908931049,
+      "expected": 1.05,
+      "tolerance": 0.005,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "DrugOrder rank invariance macro",
+      "passed": true,
+      "actual": 0.1154003122538238,
+      "expected": 0.1154003122538238,
+      "tolerance": 1e-10,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "DrugOrder same_drug_source_mean",
+      "passed": true,
+      "actual": 0.1154003122538238,
+      "expected": 0.12,
+      "tolerance": 0.005,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "DrugOrder same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "actual": 0.1154003122538238,
+      "expected": 0.12,
+      "tolerance": 0.005,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "amplitude ratio same_drug_source_mean",
+      "passed": true,
+      "actual": 0.7616090164959242,
+      "expected": 0.76,
+      "tolerance": 0.005,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "amplitude ratio same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "actual": 0.0952456694860594,
+      "expected": 0.1,
+      "tolerance": 0.005,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "matches reported rounded value"
+    },
+    {
+      "check": "scaled beats best text task count",
+      "passed": true,
+      "actual": 6,
+      "expected": 6,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "scaled beats best constant task count",
+      "passed": true,
+      "actual": 5,
+      "expected": 5,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower MAE than SameDrug bge_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text higher MAE than all3 constants bge_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower DrugOrder than SameDrug bge_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower MAE than SameDrug sapbert_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text higher MAE than all3 constants sapbert_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower DrugOrder than SameDrug sapbert_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower MAE than SameDrug qwen3_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text higher MAE than all3 constants qwen3_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower DrugOrder than SameDrug qwen3_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower MAE than SameDrug biomedbert_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text higher MAE than all3 constants biomedbert_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower DrugOrder than SameDrug biomedbert_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower MAE than SameDrug medcpt_article_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text higher MAE than all3 constants medcpt_article_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower DrugOrder than SameDrug medcpt_article_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower MAE than SameDrug medcpt_query_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text higher MAE than all3 constants medcpt_query_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "text lower DrugOrder than SameDrug medcpt_query_entity_exposure",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "constant DrugOrder remains NA",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "source-data catalog hashes unchanged",
+      "passed": true,
+      "actual": 0,
+      "expected": 0,
+      "tolerance": null,
+      "source": "",
+      "criterion": ""
+    },
+    {
+      "check": "state sensitivity total observations",
+      "passed": true,
+      "actual": 81,
+      "expected": 81,
+      "tolerance": null,
+      "source": "source_data/supplement/S6_state_sciplex.tsv; source_data/supplement/S6_state_op3.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "state sci-Plex BiomedBERT all3 negative",
+      "passed": true,
+      "actual": 3,
+      "expected": 3,
+      "tolerance": null,
+      "source": "source_data/supplement/S6_state_sciplex.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "unseen prediction six encoders",
+      "passed": true,
+      "actual": 6,
+      "expected": 6,
+      "tolerance": null,
+      "source": "source_data/supplement/S6_unseen.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "unseen prediction settings",
+      "passed": true,
+      "actual": 2,
+      "expected": 2,
+      "tolerance": null,
+      "source": "source_data/supplement/S6_unseen.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "unseen observations per method and setting",
+      "passed": true,
+      "actual": [
+        15
+      ],
+      "expected": [
+        15
+      ],
+      "tolerance": null,
+      "source": "source_data/supplement/S6_unseen.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "unseen six encoders both settings mean MAE no gain vs Zero",
+      "passed": true,
+      "actual": true,
+      "expected": null,
+      "tolerance": null,
+      "source": "source_data/supplement/S6_unseen.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S6 Zero mae_mean",
+      "passed": true,
+      "actual": 0.3265865374838631,
+      "expected": 0.326587,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Zero gene_spearman_mean",
+      "passed": true,
+      "actual": NaN,
+      "expected": NaN,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Zero sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0.0,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Source mean mae_mean",
+      "passed": true,
+      "actual": 0.3264083263327328,
+      "expected": 0.326408,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Source mean gene_spearman_mean",
+      "passed": true,
+      "actual": NaN,
+      "expected": NaN,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Source mean sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0.0,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Source median mae_mean",
+      "passed": true,
+      "actual": 0.3261328549021621,
+      "expected": 0.326133,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Source median gene_spearman_mean",
+      "passed": true,
+      "actual": NaN,
+      "expected": NaN,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Source median sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0.0,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 SameDrug source mean mae_mean",
+      "passed": true,
+      "actual": 0.3773397128026297,
+      "expected": 0.37734,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 SameDrug source mean gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1154003122538238,
+      "expected": 0.1154,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 SameDrug source mean sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.7616090164959242,
+      "expected": 0.761609,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Identity mae_mean",
+      "passed": true,
+      "actual": 0.3725677381998365,
+      "expected": 0.372568,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Identity gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1153985347072686,
+      "expected": 0.115399,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Identity sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.7319649994644201,
+      "expected": 0.731965,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 TF--IDF mae_mean",
+      "passed": true,
+      "actual": 0.3746981095648325,
+      "expected": 0.374698,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 TF--IDF gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1154332855090054,
+      "expected": 0.115433,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 TF--IDF sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.7453483374300857,
+      "expected": 0.745348,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Morgan mae_mean",
+      "passed": true,
+      "actual": 0.3685136447882728,
+      "expected": 0.368514,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Morgan gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1161585680446374,
+      "expected": 0.116159,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Morgan sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.7084801184871281,
+      "expected": 0.70848,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 BGE-M3 mae_mean",
+      "passed": true,
+      "actual": 0.3493820645638348,
+      "expected": 0.349382,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 BGE-M3 gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1065639773142124,
+      "expected": 0.106564,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 BGE-M3 sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.5530601370645521,
+      "expected": 0.55306,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 SapBERT mae_mean",
+      "passed": true,
+      "actual": 0.3482294606803459,
+      "expected": 0.348229,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 SapBERT gene_spearman_mean",
+      "passed": true,
+      "actual": 0.0974491844171656,
+      "expected": 0.097449,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 SapBERT sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.5191866415738136,
+      "expected": 0.519187,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Qwen3 mae_mean",
+      "passed": true,
+      "actual": 0.3492130161130874,
+      "expected": 0.349213,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Qwen3 gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1064817292821214,
+      "expected": 0.106482,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Qwen3 sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.5542092803548817,
+      "expected": 0.554209,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 BiomedBERT mae_mean",
+      "passed": true,
+      "actual": 0.333528241756385,
+      "expected": 0.333528,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 BiomedBERT gene_spearman_mean",
+      "passed": true,
+      "actual": 0.0786317561038576,
+      "expected": 0.078632,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 BiomedBERT sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.325212870242138,
+      "expected": 0.325213,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 MedCPT Article mae_mean",
+      "passed": true,
+      "actual": 0.343290393221525,
+      "expected": 0.34329,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 MedCPT Article gene_spearman_mean",
+      "passed": true,
+      "actual": 0.0978349081403101,
+      "expected": 0.097835,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 MedCPT Article sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.4658212460019131,
+      "expected": 0.465821,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 MedCPT Query mae_mean",
+      "passed": true,
+      "actual": 0.349481566760106,
+      "expected": 0.349482,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 MedCPT Query gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1002460506403217,
+      "expected": 0.100246,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 MedCPT Query sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.5329642930384297,
+      "expected": 0.532964,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Scaled SameDrug mae_mean",
+      "passed": true,
+      "actual": 0.3227233671672161,
+      "expected": 0.322723,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Scaled SameDrug gene_spearman_mean",
+      "passed": true,
+      "actual": 0.1154003122538238,
+      "expected": 0.1154,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S6 Scaled SameDrug sd_ratio_of_gene_means",
+      "passed": true,
+      "actual": 0.0952456694860594,
+      "expected": 0.095246,
+      "tolerance": 5e-07,
+      "source": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "criterion": "source value rounds to displayed 6 decimal places"
+    },
+    {
+      "check": "Table S5 norman_2019 text_instances",
+      "passed": true,
+      "actual": 1888,
+      "expected": 1888,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 norman_2019 valid_conditions",
+      "passed": true,
+      "actual": 236,
+      "expected": 236,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 norman_2019 response_atoms",
+      "passed": true,
+      "actual": 236,
+      "expected": 236,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 replogle_k562_essential text_instances",
+      "passed": true,
+      "actual": 84393,
+      "expected": 84393,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 replogle_k562_essential valid_conditions",
+      "passed": true,
+      "actual": 2021,
+      "expected": 2021,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 replogle_k562_essential response_atoms",
+      "passed": true,
+      "actual": 2021,
+      "expected": 2021,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 replogle_rpe1 text_instances",
+      "passed": true,
+      "actual": 90285,
+      "expected": 90285,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 replogle_rpe1 valid_conditions",
+      "passed": true,
+      "actual": 2204,
+      "expected": 2204,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 replogle_rpe1 response_atoms",
+      "passed": true,
+      "actual": 2204,
+      "expected": 2204,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 tian_activation text_instances",
+      "passed": true,
+      "actual": 200,
+      "expected": 200,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 tian_activation valid_conditions",
+      "passed": true,
+      "actual": 100,
+      "expected": 100,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 tian_activation response_atoms",
+      "passed": true,
+      "actual": 100,
+      "expected": 100,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 tian_inhibition text_instances",
+      "passed": true,
+      "actual": 736,
+      "expected": 736,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 tian_inhibition valid_conditions",
+      "passed": true,
+      "actual": 184,
+      "expected": 184,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 tian_inhibition response_atoms",
+      "passed": true,
+      "actual": 184,
+      "expected": 184,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 srivatsan_sciplex3 text_instances",
+      "passed": true,
+      "actual": 4889,
+      "expected": 4889,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 srivatsan_sciplex3 valid_conditions",
+      "passed": true,
+      "actual": 938,
+      "expected": 938,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 srivatsan_sciplex3 response_atoms",
+      "passed": true,
+      "actual": 2440,
+      "expected": 2440,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 mcfarland_2020 text_instances",
+      "passed": true,
+      "actual": 1627,
+      "expected": 1627,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 mcfarland_2020 valid_conditions",
+      "passed": true,
+      "actual": 22,
+      "expected": 22,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 mcfarland_2020 response_atoms",
+      "passed": true,
+      "actual": 1258,
+      "expected": 1258,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 kaggle_cross_patient text_instances",
+      "passed": true,
+      "actual": 2270,
+      "expected": 2270,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 kaggle_cross_patient valid_conditions",
+      "passed": true,
+      "actual": 146,
+      "expected": 146,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 kaggle_cross_patient response_atoms",
+      "passed": true,
+      "actual": 580,
+      "expected": 580,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 combo_sciplex text_instances",
+      "passed": true,
+      "actual": 31,
+      "expected": 31,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 combo_sciplex valid_conditions",
+      "passed": true,
+      "actual": 31,
+      "expected": 31,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    },
+    {
+      "check": "Table S5 combo_sciplex response_atoms",
+      "passed": true,
+      "actual": 31,
+      "expected": 31,
+      "tolerance": null,
+      "source": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv; records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "criterion": ""
+    }
+  ],
+  "failures": [],
+  "scope": "Frozen source tables, manuscript numeric cells and metric aggregation; no raw-array model rerun."
+}

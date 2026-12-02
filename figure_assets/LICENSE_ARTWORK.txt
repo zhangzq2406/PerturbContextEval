@@ -1,0 +1,13 @@
+Author-derived tables, figures and documentation: Creative Commons Attribution
+4.0 International (CC BY 4.0), subject to retained third-party rights. Attribute
+the manuscript authors and PerturbContextAlign. License text:
+https://creativecommons.org/licenses/by/4.0/legalcode .
+
+Software in the companion GitHub package is under its MIT License. No font binaries are included. Original font copyright/license notices
+may remain as metadata in the companion code package; those notices do not
+license any font assets for redistribution.
+
+This notice does not relicense source single-cell data, public-resource
+annotations, pretrained model weights or external material. Such material remains
+subject to its original license and attribution requirements. Do not infer
+redistribution permission from a hash registry or a database identifier.

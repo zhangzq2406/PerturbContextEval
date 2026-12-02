@@ -1,0 +1,48 @@
+{
+  "pdf": "work/arial_unification_20261127_v11/package/editable_sources/figures/supplement/Figure_S3.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 4,
+  "text_trace_count": 4,
+  "stroke_path_count": 0,
+  "filled_region_count": 22,
+  "image_region_count": 24,
+  "summary": {
+    "fail": 0,
+    "warn": 1,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "a",
+      "text_bbox": [
+        6.0,
+        5.394199371337891,
+        12.610944747924805,
+        17.281131744384766
+      ],
+      "other_text": null,
+      "other_bbox": [
+        7.057714462280273,
+        13.308883666992188,
+        21.380144119262695,
+        43.89524841308594
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        8000
+      ]
+    }
+  ]
+}

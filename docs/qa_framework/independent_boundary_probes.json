@@ -1,0 +1,181 @@
+{
+  "status": "PASS",
+  "scope": "Small synthetic implementation-boundary probes only; no new biological experiment or historical raw-data rerun",
+  "package_origin": "<validation-workdir>/code/perturbcontextalign/__init__.py",
+  "checks": [
+    {
+      "name": "representation_name_collision",
+      "status": "PASS",
+      "evidence": {
+        "collision_input": "integer 1 and string '1'",
+        "rejection": "representation names must be nonempty strings"
+      }
+    },
+    {
+      "name": "validated_dataset_mutability",
+      "status": "PASS",
+      "evidence": {
+        "reordered_metadata": "Dataset inputs changed after validation; construct a new Dataset (condition-ID order)",
+        "changed_context": "Dataset inputs changed after validation; construct a new Dataset (metadata table)",
+        "readonly_matrix": "assignment destination is read-only",
+        "forced_mutation": "Dataset inputs changed after validation; construct a new Dataset (working matrices)",
+        "mapping_replacement": "mappingproxy has no __setitem__",
+        "unmodified_validates": true
+      }
+    },
+    {
+      "name": "explicit_id_alignment",
+      "status": "PASS",
+      "evidence": {
+        "vector_and_square_axes_reordered": true,
+        "ids": [
+          "001",
+          "002",
+          "003"
+        ],
+        "negative_values_preserved": true,
+        "duplicate": "matrix condition_ids contains duplicate IDs",
+        "mismatch": "condition IDs differ: 1 missing and 1 extra; provide an explicit matched cohort instead of dropping observations"
+      }
+    },
+    {
+      "name": "encoder_normalization_overflow",
+      "status": "PASS",
+      "evidence": {
+        "rejections": {
+          "1e+300": "encoder vectors exceed the safe float32 normalization range",
+          "1e+30": "encoder vectors exceed the safe float32 normalization range",
+          "1e-50": "encoder vector norms underflow at float32 precision"
+        },
+        "ordinary_normalization": [
+          [
+            0.6000000238418579,
+            0.800000011920929
+          ]
+        ]
+      }
+    },
+    {
+      "name": "primary_retrieval_normalization_range",
+      "status": "PASS",
+      "evidence": {
+        "unsafe_norm_range_rejected": {
+          "1e+30": "Retrieval vector norms are not representable at float32 precision",
+          "1e-30": "Retrieval vector norms are not representable at float32 precision",
+          "1e-50": "Retrieval vector norms are not representable at float32 precision"
+        },
+        "normal_hit_at_1": 1.0,
+        "genuine_zero_vector_ties_preserved": 0.5
+      }
+    },
+    {
+      "name": "unknown_fields_and_protocol_before_applicability",
+      "status": "PASS",
+      "evidence": {
+        "typo": "unknown alignment task fields: ['group_column']",
+        "invalid_protocol_checked_before_applicability": "unknown alignment protocol: 'invented'",
+        "unknown_dataset_field": "unknown dataset specification fields: ['unknown_dataset_option']"
+      }
+    },
+    {
+      "name": "prediction_minimum_19_20_and_explicit_2",
+      "status": "PASS",
+      "evidence": {
+        "19": {
+          "metric_status": {
+            "mae": "ok",
+            "rmse": "ok",
+            "drug_order": "inapplicable",
+            "response_amplitude_ratio": "inapplicable"
+          },
+          "counts": {
+            "n_test": 19,
+            "n_genes": 6,
+            "minimum_perturbations": 20,
+            "n_unique_test_perturbations": 19,
+            "n_conditions": 43,
+            "n_train": 24,
+            "n_landmarks": 24
+          },
+          "ordering_reason": "INSUFFICIENT_PERTURBATIONS"
+        },
+        "20": {
+          "metric_status": {
+            "mae": "ok",
+            "rmse": "ok",
+            "drug_order": "ok",
+            "response_amplitude_ratio": "ok"
+          },
+          "counts": {
+            "n_test": 20,
+            "n_genes": 6,
+            "minimum_perturbations": 20,
+            "n_unique_test_perturbations": 20,
+            "n_genes_valid_drug_order": 6,
+            "n_genes_undefined_drug_order": 0,
+            "n_conditions": 44,
+            "n_train": 24,
+            "n_landmarks": 24
+          },
+          "ordering_reason": "FIXED_CONTEXT_UNIQUE_PERTURBATION"
+        },
+        "explicit_minimum_2": {
+          "mae": "ok",
+          "rmse": "ok",
+          "drug_order": "ok",
+          "response_amplitude_ratio": "ok"
+        }
+      }
+    },
+    {
+      "name": "dense_budget_grouped_first_and_parent_status",
+      "status": "PASS",
+      "evidence": {
+        "ungrouped_rejected": "Dense alignment estimated working set 84224 bytes exceeds max_dense_bytes=40000; declare groups or a larger explicit budget. No rows were sampled or dropped.",
+        "group_cosine_call_sizes": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "group_counts": {
+          "n_conditions": 24,
+          "n_groups": 2
+        },
+        "precomputed_budget_before_copy": "Dense alignment group estimated working set 84224 bytes exceeds max_dense_bytes=100; declare a larger explicit budget. No rows were sampled or dropped.",
+        "all_undefined_group_parent": "undefined",
+        "no_implicit_row_drop_or_macro": true
+      }
+    },
+    {
+      "name": "precomputed_and_callback_contract",
+      "status": "PASS",
+      "evidence": {
+        "same_id_bound_matrix": true,
+        "ordered_text_hash_present": true,
+        "optional_model_inference_performed": false
+      }
+    },
+    {
+      "name": "protocol_separation_and_strict_reports",
+      "status": "PASS",
+      "evidence": {
+        "protocols": [
+          "fine_cosine_geometry",
+          "fine_expected_ties",
+          "fine_fixed_ridge",
+          "fine_landmark_ridge",
+          "primary_knn",
+          "primary_lexrounded"
+        ],
+        "task_count": 7,
+        "metric_rows": 38,
+        "null_metric_rows": 2,
+        "strict_json": true,
+        "four_files": true,
+        "identifiers_hashes_and_applicability_retained": true,
+        "existing_output_overwrite_rejected": true
+      }
+    }
+  ]
+}

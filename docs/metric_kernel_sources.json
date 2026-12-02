@@ -1,0 +1,47 @@
+[
+  {
+    "source": "src/fine/code/effect_alignment_metrics.py",
+    "vendored": "perturbcontextalign/_kernels/alignment.py",
+    "sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+    "byte_identical": true
+  },
+  {
+    "source": "src/fine/code/prediction_metrics.py",
+    "vendored": "perturbcontextalign/_kernels/prediction.py",
+    "sha256": "690d8d09711db134e9747c25517fd66d8d1d5454253613409905262844b56b75",
+    "byte_identical": true
+  },
+  {
+    "source": "src/fine/code/landmark_decoder.py",
+    "vendored": "perturbcontextalign/_kernels/landmark.py",
+    "sha256": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+    "byte_identical": true
+  },
+  {
+    "source": "src/context_insight/op3_shrinkage.py",
+    "vendored": "perturbcontextalign/_kernels/op3.py",
+    "source_sha256": "ec633962ee3479390bf952c38942a33dccf2c5d2bd953d2085e1411fbcba191d",
+    "functions": [
+      "condition_mae",
+      "finite_mean",
+      "gene_spearman",
+      "require",
+      "score"
+    ],
+    "function_source_unchanged": true
+  },
+  {
+    "source": "src/context_retention/context_retention_pipeline.py",
+    "source_sha256": "eaad685c0f4bbe4207dcf92aaff150a8f4a0f6cbb45a665a0a0f58dff026031c",
+    "vendored": "perturbcontextalign/_kernels/primary.py",
+    "functions": [
+      "l2_dense",
+      "rank_from_scores"
+    ],
+    "function_source_unchanged": true,
+    "constants": {
+      "RETRIEVAL_SCORE_DECIMALS": 8,
+      "CLASSIFICATION_K": 5
+    }
+  }
+]

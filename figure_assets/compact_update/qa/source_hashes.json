@@ -1,0 +1,80 @@
+[
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/macro_summary.tsv",
+    "copy": "sources/02_context_interaction/macro_summary.tsv",
+    "sha256": "9f2b4231b7a77b8dde7a7e40a0bf26b7d1448e36fab6a2c54a0b30b2d24101df",
+    "copy_sha256": "9f2b4231b7a77b8dde7a7e40a0bf26b7d1448e36fab6a2c54a0b30b2d24101df"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/per_contrast_rsa.tsv",
+    "copy": "sources/02_context_interaction/per_contrast_rsa.tsv",
+    "sha256": "d13ba4084f9f0f509649965e65f0fee6cc3084054e69ba562bb6d5f4898f9949",
+    "copy_sha256": "d13ba4084f9f0f509649965e65f0fee6cc3084054e69ba562bb6d5f4898f9949"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/drug_label_mismatch.tsv",
+    "copy": "sources/02_context_interaction/drug_label_mismatch.tsv",
+    "sha256": "26ab48c15d998f8832208a9a96c5e8300c3a7e5f172aaf43a6ec2d733167346c",
+    "copy_sha256": "26ab48c15d998f8832208a9a96c5e8300c3a7e5f172aaf43a6ec2d733167346c"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/drug_subset_stability.tsv",
+    "copy": "sources/02_context_interaction/drug_subset_stability.tsv",
+    "sha256": "23ac44b3619c019d12eb0bb5f37801744599a7b49532117233afa97d922011e4",
+    "copy_sha256": "23ac44b3619c019d12eb0bb5f37801744599a7b49532117233afa97d922011e4"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/response_interaction_reliability.tsv",
+    "copy": "sources/02_context_interaction/response_interaction_reliability.tsv",
+    "sha256": "7b0d85a7df33e0e7cfacae887163b85c65c06fc666e09b9c7329f2ba9224da86",
+    "copy_sha256": "7b0d85a7df33e0e7cfacae887163b85c65c06fc666e09b9c7329f2ba9224da86"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/additive_fit_summary.tsv",
+    "copy": "sources/02_context_interaction/additive_fit_summary.tsv",
+    "sha256": "abe6f94423b36c2c8785e19736ff7e36070b38c9a5d34a7fd294cb0e0f13fca1",
+    "copy_sha256": "abe6f94423b36c2c8785e19736ff7e36070b38c9a5d34a7fd294cb0e0f13fca1"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/shift_amplitude.tsv",
+    "copy": "sources/02_context_interaction/shift_amplitude.tsv",
+    "sha256": "9b1bfde3db5840d65f502acb769fdc96f0708b9fd81faa2891291d1a65f2c8e0",
+    "copy_sha256": "9b1bfde3db5840d65f502acb769fdc96f0708b9fd81faa2891291d1a65f2c8e0"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/02_context_interaction/protocol.json",
+    "copy": "sources/02_context_interaction/protocol.json",
+    "sha256": "bf06b6dc48742c6b08b04151376dbf379699b88759836b7cc02035bf664dd229",
+    "copy_sha256": "bf06b6dc48742c6b08b04151376dbf379699b88759836b7cc02035bf664dd229"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/01_OP3_shrinkage/macro_summary.tsv",
+    "copy": "sources/01_OP3_shrinkage/macro_summary.tsv",
+    "sha256": "47dcdb6890694937ca2e80d7bf9f9a7d16f964c0129b793a6561a6b94c04b0bc",
+    "copy_sha256": "47dcdb6890694937ca2e80d7bf9f9a7d16f964c0129b793a6561a6b94c04b0bc"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/01_OP3_shrinkage/per_task_metrics.tsv",
+    "copy": "sources/01_OP3_shrinkage/per_task_metrics.tsv",
+    "sha256": "20c156a37fe5bc5318fbe26297feb742035eeb674ec52dde1f385571c9270c44",
+    "copy_sha256": "20c156a37fe5bc5318fbe26297feb742035eeb674ec52dde1f385571c9270c44"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/01_OP3_shrinkage/source_calibration_scores.tsv",
+    "copy": "sources/01_OP3_shrinkage/source_calibration_scores.tsv",
+    "sha256": "d6030db8559d072b99f245f34db953c92577667b86e76567c56b98421d55240d",
+    "copy_sha256": "d6030db8559d072b99f245f34db953c92577667b86e76567c56b98421d55240d"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/01_OP3_shrinkage/selected_lambdas.tsv",
+    "copy": "sources/01_OP3_shrinkage/selected_lambdas.tsv",
+    "sha256": "2337e1a503441379dd1bf5a23145e03d1eb75a2c657642f1bdb6dd9448019aa2",
+    "copy_sha256": "2337e1a503441379dd1bf5a23145e03d1eb75a2c657642f1bdb6dd9448019aa2"
+  },
+  {
+    "source": "<WORKSPACE_ROOT>/work/compact_revision/PerturbContextAlign_manuscript_CN/compact_update/sources/01_OP3_shrinkage/protocol.json",
+    "copy": "sources/01_OP3_shrinkage/protocol.json",
+    "sha256": "cda84473696cb7511368c028e3c5930eae0f4bebfabe913d211c63f8d559ed67",
+    "copy_sha256": "cda84473696cb7511368c028e3c5930eae0f4bebfabe913d211c63f8d559ed67"
+  }
+]

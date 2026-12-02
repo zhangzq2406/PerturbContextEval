@@ -1,0 +1,297 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29",
+  "reviewer": "Independent read-only implementation and manuscript-capability review",
+  "scope": "Framework/API refactoring around existing frozen results; no new algorithmic claim, biological dataset/model experiment, or nine-dataset raw rerun was performed by this reviewer.",
+  "blocking_findings": [],
+  "resolved_findings": [
+    {
+      "issue": "Representation-name collisions after string conversion",
+      "resolution": "Only nonempty string keys accepted; integer 1 versus string 1 collision input rejected."
+    },
+    {
+      "issue": "Metadata and aligned working arrays could drift after Dataset construction",
+      "resolution": "Read-only arrays, mapping proxies and validation fingerprints reject row order, context, scale or working-array changes before evaluation."
+    },
+    {
+      "issue": "Finite encoder inputs could overflow normalization or become false zeros at float32 cast",
+      "resolution": "Unsafe float32 cast/norm range, including source-nonzero rows becoming all zero, is rejected while ordinary retained normalization is preserved."
+    },
+    {
+      "issue": "Primary retrieval inputs could become false ties through norm overflow/underflow or all-zero cast loss",
+      "resolution": "Wrapper checks source-nonzero cast loss and norm representability before the unchanged archived helper; normal and genuine-zero tie cases pass."
+    },
+    {
+      "issue": "Unknown configuration fields or unsupported protocols could be ignored or hidden by applicability",
+      "resolution": "Unknown fields are rejected and built-in protocol validation occurs before missing-input returns."
+    },
+    {
+      "issue": "Ordering eligibility differed from manuscript default",
+      "resolution": "High-level minimum_perturbations defaults to 20, records explicit overrides, and retains error metrics below the threshold."
+    },
+    {
+      "issue": "Dense alignment allocation and precomputed grouped copies could precede a budget check",
+      "resolution": "Conservative explicit working-set budget is checked before cosine construction or grouped square-block copies; raw vectors are grouped first, without sampling."
+    },
+    {
+      "issue": "Grouped all-unavailable results could report an available parent",
+      "resolution": "Parent state derives from child states; all-undefined parent is independently verified."
+    },
+    {
+      "issue": "Missing ordering reasons in flat/HTML outputs",
+      "resolution": "Per-metric/order reasons are included in flat records and the HTML reason column."
+    },
+    {
+      "issue": "SPDX licence string advertised an unsupported setuptools lower bound",
+      "resolution": "Build requirement raised to setuptools>=77 and actual wheel metadata contains License-Expression: MIT.",
+      "reference": "https://setuptools.pypa.io/en/stable/userguide/pyproject_config.html"
+    },
+    {
+      "issue": "SI implied that output directory was a JSON configuration field",
+      "resolution": "SI now states that task settings come from configuration and output path is supplied at execution."
+    }
+  ],
+  "independent_checks": {
+    "small_boundary_probe_groups": 10,
+    "all_boundary_groups_passed": true,
+    "boundary_report": "independent_boundary_probes.json",
+    "boundary_script": "independent_boundary_probes.py",
+    "wheel_report": "independent_wheel_probe.json",
+    "wheel_script": "independent_wheel_probe.py",
+    "installed_package_module_count": 14,
+    "source_wheel_installed_bytes_identical": true,
+    "installed_cli_tasks": 7,
+    "installed_cli_metric_rows": 38,
+    "strict_json_and_four_outputs": true
+  },
+  "final_wheel": {
+    "path": "<validation-workdir>/api_wheels_revision2/perturbcontextalign-0.1.0-py3-none-any.whl",
+    "sha256": "279646a268fdee2ea2263451cf641e4343ed982b8c2111c64be12935a8a0ac99",
+    "installed_module": "<validation-workdir>/api_install_env/lib/python3.11/site-packages/perturbcontextalign/__init__.py",
+    "external_cwd": "<validation-workdir>/installed_runtime_working_directory_revision2",
+    "source_PYTHONPATH_unset": true,
+    "python_isolated_import_used": true,
+    "uses_existing_system_numerical_dependencies": true,
+    "full_fresh_dependency_resolution_tested": false
+  },
+  "final_package_module_sha256": {
+    "perturbcontextalign/__init__.py": "8f5f1fa929d960560ae187782e75b94530ac638a0c4c12d059c115a1c20e0889",
+    "perturbcontextalign/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "perturbcontextalign/cli.py": "da07947212d29d7002f147e3df8b5e57d0a808d4070db12cae77463b7c727104",
+    "perturbcontextalign/data.py": "1142863d843bc310f5263db8714f4512f1d8f5cb69c4bbbfccf0cfe5daf16ee7",
+    "perturbcontextalign/encoders.py": "f9eaa268368e9a88bcad9c1fa28546b4a5a820db7eba0eab5d59a571ed837087",
+    "perturbcontextalign/evaluation.py": "ca7195099b6094a3010d62bd14d6d339a750e68a7223f9734da843537a1e9b08",
+    "perturbcontextalign/metrics.py": "3b2bc4c881bec7ee72cf31686b9fd440c03c3b76a1419a41f34d75be8617ca70",
+    "perturbcontextalign/runner.py": "c1a50a817c693df7d2e13ea4c848cb586ec9fa9660b76e0888c72e7235b25661",
+    "perturbcontextalign/_kernels/__init__.py": "691f07bcc38ba95976aff1dbce32eda0c6cf51930acb945694ec3ba538ea2adb",
+    "perturbcontextalign/_kernels/alignment.py": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+    "perturbcontextalign/_kernels/landmark.py": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+    "perturbcontextalign/_kernels/op3.py": "3f836cc28a4ef383454f3fc49cfa04092cf5fa2a7e806c496c543b5e79fcbc6e",
+    "perturbcontextalign/_kernels/prediction.py": "690d8d09711db134e9747c25517fd66d8d1d5454253613409905262844b56b75",
+    "perturbcontextalign/_kernels/primary.py": "f74962ab9dba3c30ca32a4480f3879b14bea04e196fad98dfdf882fd2bb8d33f"
+  },
+  "manuscript_api_claims": [
+    {
+      "claim": "Configuration-driven Python and CLI interface",
+      "status": "PASS",
+      "implementation": [
+        "Dataset.from_config",
+        "runner.evaluate",
+        "runner.run_config",
+        "cli.main",
+        "pyproject.toml project.scripts"
+      ],
+      "observed_evidence": [
+        "Independent python -I import from venv site-packages, outside source tree, with source PYTHONPATH unset",
+        "Independent installed console run: seven synthetic implementation tasks, 38 metric rows, four output files"
+      ],
+      "evidence_files": [
+        "independent_wheel_probe.json",
+        "independent_installed_smoke_279646a268fd/report.json",
+        "independent_installed_smoke_279646a268fd/manifest.json"
+      ],
+      "scope": "Output path is supplied at execution; SI wording corrected to match actual --output/API argument."
+    },
+    {
+      "claim": "Explicit identifiers align annotations, embeddings and responses",
+      "status": "PASS",
+      "implementation": [
+        "data._ids",
+        "MatrixData.aligned",
+        "Dataset.__post_init__",
+        "Dataset.validate_integrity"
+      ],
+      "observed_evidence": [
+        "Vector ID permutation and both axes of a square similarity are aligned to condition-table IDs",
+        "Duplicate IDs, unequal coverage and post-validation metadata/working-array drift are rejected; leading-zero IDs and negative entries retained"
+      ],
+      "evidence_files": [
+        "independent_boundary_probes.json"
+      ],
+      "scope": "Exact condition sets are required; there is no automatic intersection or row deletion."
+    },
+    {
+      "claim": "Precomputed vectors and encoder adapters share the input contract",
+      "status": "PASS",
+      "implementation": [
+        "TextEncoder",
+        "CallableEncoder",
+        "PrecomputedEncoder",
+        "encode_conditions",
+        "register_encoder",
+        "SentenceTransformerEncoder",
+        "TransformersEncoder"
+      ],
+      "observed_evidence": [
+        "Independent precomputed and callback adapters produce identical ID-bound matrices and ordered-text hashes",
+        "Unsafe normalization/cast ranges, including source-nonzero 1e-50 becoming float32 all-zero, are rejected; optional model stacks are lazy imports and local-files-only in source"
+      ],
+      "evidence_files": [
+        "independent_boundary_probes.json",
+        "api_implementation_report.json"
+      ],
+      "scope": "No pretrained checkpoint was downloaded or run for this review; adapter protocol availability is distinct from model-inference validation."
+    },
+    {
+      "claim": "Primary KNN/identifier-ordered retrieval and fine landmark-ridge/expected-tie retrieval retain separate definitions",
+      "status": "PASS",
+      "implementation": [
+        "evaluation.readout_metrics(primary_knn / fine_landmark_ridge)",
+        "evaluation.retrieval_metrics(primary_lexrounded / fine_expected_ties)",
+        "_kernels.primary.l2_dense",
+        "_kernels.primary.rank_from_scores"
+      ],
+      "observed_evidence": [
+        "Static dispatch confirms float32 cosine/brute/uniform KNN versus source-landmark ridge; rounded-eight-decimal candidate-ID ordering versus exact-tie expectation",
+        "Independent output contains six distinct advertised protocol tags",
+        "Prior independent source identity report plus original-backend parity cases in the final 93-test suite",
+        "Unsafe primary float32 norm or all-zero cast loss now fails before retained normalization; ordinary scores and genuine input-zero vector ties remain unchanged"
+      ],
+      "evidence_files": [
+        "framework_identity_independent.json",
+        "independent_boundary_probes.json",
+        "api_validation_logs/all_public_and_framework_tests.log"
+      ],
+      "scope": "Upstream query selection, caps, cohort eligibility and broad response geometry remain explicit legacy producer choices; protocols are not merged."
+    },
+    {
+      "claim": "Response geometry supports alignment; prediction requires vectors and an explicit split",
+      "status": "PASS",
+      "implementation": [
+        "runner._evaluate_builtin",
+        "runner._split",
+        "runner._landmarks",
+        "evaluation.alignment_metrics",
+        "evaluation.utility_metrics",
+        "_kernels.landmark.LandmarkRidge.fit"
+      ],
+      "observed_evidence": [
+        "Static applicability and split guards require vectors/source-test assignments for prediction, but allow supplied cosine similarity for alignment",
+        "Final suite includes geometry-only applicability, overlapping partition/test-landmark rejection and target-truth perturbation invariance of fit audit",
+        "Existing-cache report shows source means/scales/target mean/coefficients agree exactly with archived fitting"
+      ],
+      "evidence_files": [
+        "api_validation_logs/all_public_and_framework_tests.log",
+        "regression_existing_caches/regression_report.json"
+      ],
+      "scope": "The framework common boundary is producer-prepared condition matrices; raw expression preprocessing and specialized controls remain dedicated retained workflows."
+    },
+    {
+      "claim": "Ordering/amplitude diagnostics use a declared single-context unique-drug cohort",
+      "status": "PASS",
+      "implementation": [
+        "evaluation._prediction_scores",
+        "evaluation.utility_metrics",
+        "runner._evaluate_builtin utility context_columns/minimum_perturbations"
+      ],
+      "observed_evidence": [
+        "Independent default-19 versus default-20 and explicit-minimum-2 probes pass",
+        "MAE/RMSE keep all test rows below ordering eligibility threshold; DrugOrder and amplitude are inapplicable with a reason",
+        "Static implementation and final suite confirm no pooled cross-context ordering/amplitude, duplicate-perturbation applicability, and undefined constant-rank cases"
+      ],
+      "evidence_files": [
+        "independent_boundary_probes.json",
+        "api_validation_logs/all_public_and_framework_tests.log"
+      ],
+      "scope": "Default minimum is 20; explicit implementation-fixture overrides are recorded and are not biological results."
+    },
+    {
+      "claim": "Reports retain metrics, applicability, settings, identifiers and hashes",
+      "status": "PASS",
+      "implementation": [
+        "runner._safe",
+        "runner._flatten",
+        "EvaluationReport.as_dict",
+        "EvaluationReport.write",
+        "runner.evaluate",
+        "runner.run_config"
+      ],
+      "observed_evidence": [
+        "Independent source and installed runs produce results.tsv, report.json, report.html and manifest.json",
+        "Strict JSON parser rejects nonstandard constants; undefined/inapplicable metrics appear as null with states and ordering reasons",
+        "Actual output retains configuration/file/working-array/ordered-ID hashes, source/test/landmark IDs, response scale, software and seed; existing output refusal passes",
+        "HTML text is escaped and reason column is present"
+      ],
+      "evidence_files": [
+        "independent_boundary_probes.json",
+        "independent_wheel_probe.json",
+        "independent_installed_smoke_279646a268fd/report.json",
+        "independent_installed_smoke_279646a268fd/manifest.json"
+      ],
+      "scope": "No composite rank, cross-study score pooling, zero imputation or automatic unreported cohort drop is added."
+    }
+  ],
+  "all_7_manuscript_api_claims_passed": true,
+  "previous_independent_identity_evidence_reused_without_rerun": {
+    "report": "framework_identity_independent.json",
+    "protected_legacy_files": 162,
+    "unchanged_quantitative_exports": 18,
+    "quantitative_figure_triplets": 6,
+    "complete_byte_identical_kernels": 3,
+    "extracted_functions_AST_identical": true
+  },
+  "other_team_validation_evidence_inspected": {
+    "final_full_source_test_report": "api_implementation_report.json",
+    "final_full_source_tests_passed": 93,
+    "full_source_log": "api_validation_logs/all_public_and_framework_tests.log",
+    "existing_cache_regression": "regression_existing_caches/regression_report.json",
+    "OP3_task_encoder_geometry_cases": 36,
+    "OP3_query_cases": 4860,
+    "sciPlex_cached_scoring_cases": 68,
+    "sciPlex_source_ridge_parameter_max_absolute_error": 0.0,
+    "rerun_by_independent_reviewer": false
+  },
+  "limitations_and_claim_boundaries": [
+    "Synthetic implementation checks are not new biological evidence.",
+    "No claim is made that the new CLI reprocessed raw data for all nine datasets or re-encoded all six pretrained models.",
+    "Optional local-model adapter code was reviewed, but no checkpoint inference/download was performed.",
+    "Preprocessing, control matching, scientific cohort eligibility, source/test folds and specialized shrinkage/mechanism analyses remain explicit retained producer workflows.",
+    "The installed-wheel check reused the existing numerical dependencies via system site-packages; it does not establish fresh dependency resolution on every supported Python/platform.",
+    "Dense alignment remains a budgeted dense implementation; the estimate excludes existing inputs and feature storage.",
+    "Previous 214-identity/full-font/quantitative-figure audits were not repeated by this reviewer in the final pass."
+  ],
+  "reviewer_code_changes": "None to package, scientific sources, manuscript or figures; only independent probe scripts/reports under the work directory.",
+  "evidence_files": [
+    "framework_identity_independent.json",
+    "independent_boundary_probes.json",
+    "independent_wheel_probe.json",
+    "api_implementation_report.json",
+    "api_validation_logs/all_public_and_framework_tests.log",
+    "regression_existing_caches/regression_report.json",
+    "manuscript_upgrade_report.json"
+  ],
+  "normalization_range_tail_check": {
+    "status": "PASS",
+    "software_version": "0.1.0",
+    "wheel_revision": 2,
+    "probed_nonzero_values": [
+      1e+300,
+      1e+30,
+      1e-30,
+      1e-50
+    ],
+    "check": "Encoder and primary retrieval reject unsafe normalization and source-nonzero rows that become all-zero after float32 casting; genuine input zero vectors retain the original tie convention.",
+    "new_biological_results": false,
+    "source_manifest_sha256": "bcebc28e72edb7638e37d572ac8a61232aec851aa438bd416167b7326045d117"
+  }
+}

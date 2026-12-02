@@ -1,0 +1,10 @@
+model	accuracy
+bge_m3	0.9929078014184396
+sapbert	1.0
+qwen3_0_6b	0.5780141843971631
+biomedbert	0.9654255319148936
+medcpt_article	0.7065602836879432
+medcpt_query	0.5487588652482269
+tfidf	1.0
+structured_onehot	1.0
+random_field512	1.0

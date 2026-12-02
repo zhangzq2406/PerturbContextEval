@@ -1,0 +1,781 @@
+[
+  {
+    "pixel_hash": "61cd87cee662f40ea8a6299eb275ca57d925132c807f71d68d81bbb515de6ad4",
+    "width": 4267,
+    "height": 1059,
+    "native_pdf": "inputs/native/Figure_1d.pdf",
+    "affine": [
+      [
+        0.9999890436858327,
+        0.0003472329968943441,
+        -56.09907334394686
+      ],
+      [
+        -4.266697979784406e-06,
+        0.9997873926392417,
+        10.114913481653375
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_1d.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1025
+      ],
+      "matches": 1022,
+      "inliers": 517,
+      "median_error_px": 0.314052957739328,
+      "p95_error_px": 1.020695567132109,
+      "source_to_raster_affine_px": [
+        [
+          0.9999890436858327,
+          0.0003472329968943441,
+          -56.09907334394686
+        ],
+        [
+          -4.266697979784406e-06,
+          0.9997873926392417,
+          10.114913481653375
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "e741709efbcc80a207be496fb3f0e24ec9398742619e4e6f49ccd8e8055b6915",
+    "width": 4064,
+    "height": 1274,
+    "native_pdf": "inputs/native/Figure_1e.pdf",
+    "affine": [
+      [
+        0.9447751454118295,
+        -2.286174254517285e-05,
+        -10.141636705107139
+      ],
+      [
+        -2.507502032688388e-05,
+        0.945119029243446,
+        -9.440713930008934
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_1e.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1368
+      ],
+      "matches": 806,
+      "inliers": 526,
+      "median_error_px": 0.3459613443135111,
+      "p95_error_px": 0.948412269182392,
+      "source_to_raster_affine_px": [
+        [
+          0.9447751454118295,
+          -2.286174254517285e-05,
+          -10.141636705107139
+        ],
+        [
+          -2.507502032688388e-05,
+          0.945119029243446,
+          -9.440713930008934
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "a199d7c302955344a40865b9ba47de154f1e4b5b5c8ab15db487bdc06f5d00d9",
+    "width": 3584,
+    "height": 1044,
+    "native_pdf": "inputs/native/Figure_1c.pdf",
+    "affine": [
+      [
+        0.8641316060698339,
+        -0.0002626148740857718,
+        -115.72395040677242
+      ],
+      [
+        -1.9562794074328454e-05,
+        0.8640671691857146,
+        -56.1126366111797
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_1c.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1342
+      ],
+      "matches": 593,
+      "inliers": 281,
+      "median_error_px": 0.3376141640213765,
+      "p95_error_px": 0.9277282384069483,
+      "source_to_raster_affine_px": [
+        [
+          0.8641316060698339,
+          -0.0002626148740857718,
+          -115.72395040677242
+        ],
+        [
+          -1.9562794074328454e-05,
+          0.8640671691857146,
+          -56.1126366111797
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "69e986813a69be2d11bcd8f4811dc7d93d8d29b50a2041967412da2987526a6d",
+    "width": 2020,
+    "height": 1418,
+    "native_pdf": "inputs/native/Figure_2a.pdf",
+    "affine": [
+      [
+        1.0000765393767286,
+        -4.2394708468930075e-06,
+        -142.1102345948579
+      ],
+      [
+        -0.00016395736078932046,
+        1.000164442178976,
+        -283.0956657026828
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_2a.pdf",
+      "native_px_at_600dpi": [
+        2162,
+        1942
+      ],
+      "matches": 322,
+      "inliers": 151,
+      "median_error_px": 0.40026883684514974,
+      "p95_error_px": 0.9297013713754027,
+      "source_to_raster_affine_px": [
+        [
+          1.0000765393767286,
+          -4.2394708468930075e-06,
+          -142.1102345948579
+        ],
+        [
+          -0.00016395736078932046,
+          1.000164442178976,
+          -283.0956657026828
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "f869774d4dd778f3cd0d5464489a739ca7c1e7f93cac9cd380d8c5241b5f961f",
+    "width": 2020,
+    "height": 1370,
+    "native_pdf": "inputs/native/Figure_2b.pdf",
+    "affine": [
+      [
+        1.0003105135729449,
+        -0.00028438489008530043,
+        -141.93750753682346
+      ],
+      [
+        -0.00011995851618380591,
+        0.9999883258511804,
+        -330.8115596120023
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_2b.pdf",
+      "native_px_at_600dpi": [
+        2162,
+        1942
+      ],
+      "matches": 367,
+      "inliers": 181,
+      "median_error_px": 0.4359610278723533,
+      "p95_error_px": 1.1478471834247674,
+      "source_to_raster_affine_px": [
+        [
+          1.0003105135729449,
+          -0.00028438489008530043,
+          -141.93750753682346
+        ],
+        [
+          -0.00011995851618380591,
+          0.9999883258511804,
+          -330.8115596120023
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "6ed6438ca13fbba03c169df4ca5577340cfef505246989255f9ffe81a4cc0a58",
+    "width": 1134,
+    "height": 131,
+    "native_pdf": "inputs/native/Figure_2b.pdf",
+    "affine": [
+      [
+        0.9998524438819157,
+        -0.00011236382262270507,
+        -519.6933557461499
+      ],
+      [
+        -1.577333325101439e-05,
+        1.0097421666156245,
+        -1765.4982938359838
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_2b.pdf",
+      "native_px_at_600dpi": [
+        2162,
+        1942
+      ],
+      "matches": 98,
+      "inliers": 52,
+      "median_error_px": 0.15788567119671199,
+      "p95_error_px": 0.5458525695238973,
+      "source_to_raster_affine_px": [
+        [
+          0.9998524438819157,
+          -0.00011236382262270507,
+          -519.6933557461499
+        ],
+        [
+          -1.577333325101439e-05,
+          1.0097421666156245,
+          -1765.4982938359838
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "392b217ae3f9bb86371538116538d4b244f7ede0c469400b0cfdf48f37c95a4e",
+    "width": 2071,
+    "height": 1430,
+    "native_pdf": "inputs/native/Figure_2c.pdf",
+    "affine": [
+      [
+        0.9999751598608537,
+        0.0003674414480893462,
+        -91.40095715092943
+      ],
+      [
+        0.0005343627519384211,
+        0.9994236661240461,
+        -246.51993749462326
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_2c.pdf",
+      "native_px_at_600dpi": [
+        2162,
+        1981
+      ],
+      "matches": 303,
+      "inliers": 106,
+      "median_error_px": 0.5105088158939655,
+      "p95_error_px": 1.041307284840498,
+      "source_to_raster_affine_px": [
+        [
+          0.9999751598608537,
+          0.0003674414480893462,
+          -91.40095715092943
+        ],
+        [
+          0.0005343627519384211,
+          0.9994236661240461,
+          -246.51993749462326
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "852958a01f19cd893038b40caf7334511cf6bb28260317f56af6d1165038e3d0",
+    "width": 3858,
+    "height": 990,
+    "native_pdf": "inputs/native/Figure_S1b.pdf",
+    "affine": [
+      [
+        0.9999922474713485,
+        2.9750853491019716e-05,
+        -226.99394138830274
+      ],
+      [
+        -1.3393979409707272e-05,
+        1.0001430868013148,
+        -227.0579949490395
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S1b.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1217
+      ],
+      "matches": 463,
+      "inliers": 249,
+      "median_error_px": 0.4336679751903244,
+      "p95_error_px": 0.9750431837861764,
+      "source_to_raster_affine_px": [
+        [
+          0.9999922474713485,
+          2.9750853491019716e-05,
+          -226.99394138830274
+        ],
+        [
+          -1.3393979409707272e-05,
+          1.0001430868013148,
+          -227.0579949490395
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "2632830ab1d4cd45c5ff81608d47dc2921bee197a26782e301a39fbf814f7a7e",
+    "width": 2451,
+    "height": 182,
+    "native_pdf": "inputs/native/Figure_S1b.pdf",
+    "affine": [
+      [
+        0.9999813921147152,
+        -0.0020079095938066215,
+        -1134.7950208523628
+      ],
+      [
+        1.3668259407013943e-05,
+        1.0018227725519562,
+        -0.1750137964389197
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S1b.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1217
+      ],
+      "matches": 266,
+      "inliers": 196,
+      "median_error_px": 0.08174496597304043,
+      "p95_error_px": 0.23280643385875965,
+      "source_to_raster_affine_px": [
+        [
+          0.9999813921147152,
+          -0.0020079095938066215,
+          -1134.7950208523628
+        ],
+        [
+          1.3668259407013943e-05,
+          1.0018227725519562,
+          -0.1750137964389197
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "669500d33e382e6b4fc7a1efc71b589117b33d1b5635ceac912fca1868518d89",
+    "width": 4232,
+    "height": 1275,
+    "native_pdf": "inputs/native/Figure_S1d.pdf",
+    "affine": [
+      [
+        1.0000350138929768,
+        0.0001873691727130306,
+        -91.20232037981295
+      ],
+      [
+        2.676097962551929e-06,
+        0.999993977802509,
+        -0.004202113537352874
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S1d.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1275
+      ],
+      "matches": 739,
+      "inliers": 490,
+      "median_error_px": 0.301483606925541,
+      "p95_error_px": 0.9223784098922978,
+      "source_to_raster_affine_px": [
+        [
+          1.0000350138929768,
+          0.0001873691727130306,
+          -91.20232037981295
+        ],
+        [
+          2.676097962551929e-06,
+          0.999993977802509,
+          -0.004202113537352874
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "01687ee27a00ff4b5821082d1ffa9cdfc568dd067bf82cd4d95d8503acef186a",
+    "width": 1079,
+    "height": 941,
+    "native_pdf": "inputs/native/Figure_S2a.pdf",
+    "affine": [
+      [
+        0.8040427450307637,
+        0.0006626223063906732,
+        -1575.268010354296
+      ],
+      [
+        -0.00012351807623585702,
+        0.8043438213134777,
+        -86.06686758544238
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2a.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1592
+      ],
+      "matches": 334,
+      "inliers": 92,
+      "median_error_px": 0.3569363398139114,
+      "p95_error_px": 0.78147094373756,
+      "source_to_raster_affine_px": [
+        [
+          0.8040427450307637,
+          0.0006626223063906732,
+          -1575.268010354296
+        ],
+        [
+          -0.00012351807623585702,
+          0.8043438213134777,
+          -86.06686758544238
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "3c5c699fe40826799726c4623ed89f4528e90741a60ab009296a02cecaa0e795",
+    "width": 764,
+    "height": 1099,
+    "native_pdf": "inputs/native/Figure_S2a.pdf",
+    "affine": [
+      [
+        0.9994104684698936,
+        0.0007981909138874124,
+        -3449.7261439371855
+      ],
+      [
+        0.00019279993835847145,
+        1.0025747577209976,
+        -117.05868322970616
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2a.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1592
+      ],
+      "matches": 262,
+      "inliers": 75,
+      "median_error_px": 0.4851457786012776,
+      "p95_error_px": 0.934145364029009,
+      "source_to_raster_affine_px": [
+        [
+          0.9994104684698936,
+          0.0007981909138874124,
+          -3449.7261439371855
+        ],
+        [
+          0.00019279993835847145,
+          1.0025747577209976,
+          -117.05868322970616
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "02f312208919a61453779bb9a3fde7eb0360017b89c6587015adabb24184ee7e",
+    "width": 4085,
+    "height": 1834,
+    "native_pdf": "inputs/native/Figure_S2b.pdf",
+    "affine": [
+      [
+        0.9999709820751375,
+        -6.39894665861956e-05,
+        -135.88967592079769
+      ],
+      [
+        -1.3033055173772203e-05,
+        0.9999602799154835,
+        0.0416590305330492
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2b.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1834
+      ],
+      "matches": 1756,
+      "inliers": 935,
+      "median_error_px": 0.36807352975064433,
+      "p95_error_px": 0.9350214145074726,
+      "source_to_raster_affine_px": [
+        [
+          0.9999709820751375,
+          -6.39894665861956e-05,
+          -135.88967592079769
+        ],
+        [
+          -1.3033055173772203e-05,
+          0.9999602799154835,
+          0.0416590305330492
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "b736d23de77b3e05f896cff7f41b4d9e848b695b62796fe1ddc0754e56ba80b6",
+    "width": 2098,
+    "height": 1450,
+    "native_pdf": "inputs/native/Figure_S2d.pdf",
+    "affine": [
+      [
+        1.000002988325883,
+        9.952235914536949e-05,
+        -107.12274591939169
+      ],
+      [
+        2.2075501029403128e-05,
+        1.000018953793697,
+        -0.030629321099784754
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2d.pdf",
+      "native_px_at_600dpi": [
+        2205,
+        1450
+      ],
+      "matches": 910,
+      "inliers": 696,
+      "median_error_px": 0.2187155518654538,
+      "p95_error_px": 0.796193328198801,
+      "source_to_raster_affine_px": [
+        [
+          1.000002988325883,
+          9.952235914536949e-05,
+          -107.12274591939169
+        ],
+        [
+          2.2075501029403128e-05,
+          1.000018953793697,
+          -0.030629321099784754
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "4ad19dc9d9a33f72134d2e98d610bb2e0ef3d798158508a3a70151ce29508b2d",
+    "width": 1696,
+    "height": 1398,
+    "native_pdf": "inputs/native/Figure_S2a.pdf",
+    "affine": [
+      [
+        0.9101910933778159,
+        -0.0001714872504667281,
+        -86.86017959183444
+      ],
+      [
+        0.00014868925767156326,
+        0.9102829665145942,
+        -0.2757839297444362
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2a.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1592
+      ],
+      "matches": 546,
+      "inliers": 318,
+      "median_error_px": 0.39742794947360627,
+      "p95_error_px": 1.002872955603476,
+      "source_to_raster_affine_px": [
+        [
+          0.9101910933778159,
+          -0.0001714872504667281,
+          -86.86017959183444
+        ],
+        [
+          0.00014868925767156326,
+          0.9102829665145942,
+          -0.2757839297444362
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "2450b42d16a9a7090ae873c83fe2cd82f52e8921e7a18e32627d7f0c31f9dc27",
+    "width": 1953,
+    "height": 1363,
+    "native_pdf": "inputs/native/Figure_S3c.pdf",
+    "affine": [
+      [
+        0.9999966693297081,
+        -1.1098404387175406e-05,
+        -149.99409701732853
+      ],
+      [
+        -0.00016057699264744498,
+        1.0001084266889937,
+        -272.03638867750664
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S3c.pdf",
+      "native_px_at_600dpi": [
+        2162,
+        1966
+      ],
+      "matches": 549,
+      "inliers": 361,
+      "median_error_px": 0.26305325452691386,
+      "p95_error_px": 0.8100446652766783,
+      "source_to_raster_affine_px": [
+        [
+          0.9999966693297081,
+          -1.1098404387175406e-05,
+          -149.99409701732853
+        ],
+        [
+          -0.00016057699264744498,
+          1.0001084266889937,
+          -272.03638867750664
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "16c79df89bd3335522466a130a2eb86514f5e3c711261dda4993e4b9252b87de",
+    "width": 1074,
+    "height": 93,
+    "native_pdf": "inputs/native/Figure_S3c.pdf",
+    "affine": [
+      [
+        1.0001632523936144,
+        -0.0073972149606419575,
+        -734.3761910143558
+      ],
+      [
+        -0.0007700906482474349,
+        0.9813111507188331,
+        -1648.0688678858037
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S3c.pdf",
+      "native_px_at_600dpi": [
+        2162,
+        1966
+      ],
+      "matches": 277,
+      "inliers": 51,
+      "median_error_px": 0.5228124924670796,
+      "p95_error_px": 0.9672975396772948,
+      "source_to_raster_affine_px": [
+        [
+          1.0001632523936144,
+          -0.0073972149606419575,
+          -734.3761910143558
+        ],
+        [
+          -0.0007700906482474349,
+          0.9813111507188331,
+          -1648.0688678858037
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "77734fe977ffa0021bca497b5c017477451b979806f0103211192827e5bb8da1",
+    "width": 4232,
+    "height": 1909,
+    "native_pdf": "inputs/native/Figure_S3a.pdf",
+    "affine": [
+      [
+        0.9999921842160111,
+        5.5632976635530245e-05,
+        -91.08353664198837
+      ],
+      [
+        6.2226492823218625e-06,
+        1.0000114379593124,
+        -0.011661896981252168
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S3a.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1909
+      ],
+      "matches": 1524,
+      "inliers": 678,
+      "median_error_px": 0.3467360235833598,
+      "p95_error_px": 0.9121105338686402,
+      "source_to_raster_affine_px": [
+        [
+          0.9999921842160111,
+          5.5632976635530245e-05,
+          -91.08353664198837
+        ],
+        [
+          6.2226492823218625e-06,
+          1.0000114379593124,
+          -0.011661896981252168
+        ]
+      ]
+    }
+  },
+  {
+    "pixel_hash": "80961b73c40ed8cf6d4b0a0eed89b18ceba699b4df997da99d28924986dfac3b",
+    "width": 4085,
+    "height": 1209,
+    "native_pdf": "inputs/native/Figure_S4b.pdf",
+    "affine": [
+      [
+        1.0000068722515605,
+        1.9141501310556894e-05,
+        -142.05872453100358
+      ],
+      [
+        1.2811739622174917e-06,
+        0.9999295276563077,
+        0.06184812672646864
+      ]
+    ],
+    "registration": {
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S4b.pdf",
+      "native_px_at_600dpi": [
+        4323,
+        1209
+      ],
+      "matches": 1040,
+      "inliers": 757,
+      "median_error_px": 0.3100212108988655,
+      "p95_error_px": 0.7387045637249305,
+      "source_to_raster_affine_px": [
+        [
+          1.0000068722515605,
+          1.9141501310556894e-05,
+          -142.05872453100358
+        ],
+        [
+          1.2811739622174917e-06,
+          0.9999295276563077,
+          0.06184812672646864
+        ]
+      ]
+    }
+  }
+]

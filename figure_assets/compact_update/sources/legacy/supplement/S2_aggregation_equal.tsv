@@ -1,0 +1,13 @@
+model_key	model_display	metric	aggregation	n_datasets	mean_score	mean_rank
+medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	equal_dataset	9	0.13603433796408254	1.7777777777777777
+bge_m3	BGE-M3	ndcg_gain_vs_matched_random	equal_dataset	9	0.11379911783949975	3.0
+biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	equal_dataset	9	0.10161333048638632	3.4444444444444446
+qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	equal_dataset	9	0.11604203507028744	3.5555555555555554
+sapbert	SapBERT	ndcg_gain_vs_matched_random	equal_dataset	9	0.10809593136371899	4.333333333333333
+medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	equal_dataset	9	0.08580949229313191	4.888888888888889
+medcpt_article	MedCPT Article	spearman_rsa	equal_dataset	9	0.14246127197595138	2.0
+bge_m3	BGE-M3	spearman_rsa	equal_dataset	9	0.11502679117889869	2.888888888888889
+biomedbert	BiomedBERT	spearman_rsa	equal_dataset	9	0.10160390954146005	3.6666666666666665
+qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	equal_dataset	9	0.09750923629810086	3.888888888888889
+sapbert	SapBERT	spearman_rsa	equal_dataset	9	0.0823441754818705	4.111111111111111
+medcpt_query	MedCPT Query	spearman_rsa	equal_dataset	9	0.0802276688547846	4.444444444444445

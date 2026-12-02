@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "CPU fixtures and frozen-output aggregation; no encoder or raw-array experiments",
+  "checks": [
+    {
+      "check": "public_tests",
+      "exit_code": 0,
+      "seconds": 1.9856980509939604
+    },
+    {
+      "check": "summary_replay",
+      "exit_code": 0,
+      "seconds": 0.3348223950015381
+    },
+    {
+      "check": "manuscript_results",
+      "exit_code": 0,
+      "seconds": 0.5476267370395362
+    }
+  ]
+}

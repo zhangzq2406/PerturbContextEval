@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29",
+  "change": "Approved local Figure 1 revision v20",
+  "accepted_figure_sha256": "2025d4a8d1cb7a87374ab3a56dcb2daba00ab2bd7acbfb9ede59d5bc8e751c21",
+  "scientific_modules_inputs_and_tests_unchanged": true,
+  "numeric_review_files_preserved": 481,
+  "public_tables_preserved": 43,
+  "figure_rebuild_report": "The current figure entry rebuilt all seven pages with zero pixel differences."
+}

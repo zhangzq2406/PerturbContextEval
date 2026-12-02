@@ -1,0 +1,81 @@
+{
+  "status": "PASS_REBUILT_APPROVED_V11_FIGURES",
+  "release": "2026.11.28-v11",
+  "scope": "Frozen-input font/artwork replay; no model/raw-array experiment",
+  "comparison_dpi": 144,
+  "frozen_figures_unchanged": true,
+  "complete_figures": 7,
+  "lettered_panels": 29,
+  "figures": [
+    {
+      "figure": "Figure_1",
+      "pages": 1,
+      "width_pt": 521.5748291015625,
+      "height_pt": 391.18109130859375,
+      "lettered_panels": 0,
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_2",
+      "pages": 1,
+      "width_pt": 522.0,
+      "height_pt": 676.0,
+      "lettered_panels": 5,
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S1",
+      "pages": 1,
+      "width_pt": 522.0,
+      "height_pt": 503.0,
+      "lettered_panels": 5,
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S2",
+      "pages": 1,
+      "width_pt": 522.0,
+      "height_pt": 711.0,
+      "lettered_panels": 6,
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S3",
+      "pages": 1,
+      "width_pt": 620.0,
+      "height_pt": 720.0,
+      "lettered_panels": 4,
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S4",
+      "pages": 1,
+      "width_pt": 522.0,
+      "height_pt": 327.0,
+      "lettered_panels": 3,
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S5",
+      "pages": 1,
+      "width_pt": 521.5748291015625,
+      "height_pt": 548.0,
+      "lettered_panels": 6,
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    }
+  ]
+}

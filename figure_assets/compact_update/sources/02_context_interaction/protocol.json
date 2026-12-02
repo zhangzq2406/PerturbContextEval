@@ -1,0 +1,63 @@
+{
+  "experiment": "sciPlex_drug_specific_context_shift_geometry",
+  "created_utc": "2026-10-09T22:10:58.386185+00:00",
+  "view": "complete_metadata/P4",
+  "variant": "source_name",
+  "dose_nM": 1000,
+  "duration_h": 24,
+  "cells": [
+    "A549",
+    "K562",
+    "MCF7"
+  ],
+  "contrasts": [
+    [
+      "A549",
+      "K562"
+    ],
+    [
+      "A549",
+      "MCF7"
+    ],
+    [
+      "K562",
+      "MCF7"
+    ]
+  ],
+  "expected_drugs": 187,
+  "expected_common_numeric_gene_ids": 2099,
+  "centered_shift": "delta(drug,c1,c2)-equal_drug_mean_delta; response likewise",
+  "similarity": "cosine of centered drug shift vectors",
+  "metric": "Spearman upper triangle, average ranks for ties",
+  "primary_summary": "equal mean of ALL THREE contrasts; NA if any unavailable; contrasts not independent replicates",
+  "nearzero": "whole contrast unavailable if any row nearzero; max(1e-12,1e-10*rms,Gram cancellation bound sqrt)",
+  "label_mismatch": {
+    "n": 500,
+    "seed": 20261009,
+    "unit": "one drug mapping synchronized across three contrasts and all encoders",
+    "inference": "descriptive only; no pair-level p-value"
+  },
+  "subsets": {
+    "n": 100,
+    "size": 150,
+    "seed": 20261010,
+    "replacement": false,
+    "rule": "synchronized subset, re-center within subset using raw-delta Gram matrices",
+    "inference": "descriptive stability range, not confidence interval"
+  },
+  "repeat_reference": "rep1/rep2 matched control_B means log2((treated+1)/(reference+1)); centered shift geometry",
+  "primary_response": "frozen pooled effect_log2fc; not average of replicate logFCs",
+  "additive_reference": {
+    "form": "L2(a_drug+b_cell)",
+    "fit_scope": "text only; all conditions equal before ray weights",
+    "objective": "||Q(s*E)||F^2+1e-8||s-1||^2; Q removes drug/cell main effects",
+    "mean_scale": 1,
+    "minimum_scale": 1e-08,
+    "ridge": 1e-08,
+    "solver": "monotone-restarted FISTA on positive simplex",
+    "max_iterations": 10000,
+    "projected_gradient_tolerance": 1e-07,
+    "limitation": "convex scaled-Euclidean proxy, not exact unweighted angular fit; inspect fit/scales"
+  },
+  "scope": "posthoc within-study diagnostic; no causal biology, mechanism understanding or inferential ceiling"
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "Installed wheel provenance and existing synthetic implementation fixture only",
+  "wheel": "<validation-workdir>/api_wheels_revision2/perturbcontextalign-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "279646a268fdee2ea2263451cf641e4343ed982b8c2111c64be12935a8a0ac99",
+  "working_directory": "<validation-workdir>/installed_runtime_working_directory_revision2",
+  "source_PYTHONPATH_unset": true,
+  "isolated_python_origin": {
+    "module": "<validation-workdir>/api_install_env/lib/python3.11/site-packages/perturbcontextalign/__init__.py",
+    "version": "0.1.0",
+    "metadata_version": "0.1.0",
+    "prefix": "<validation-workdir>/api_install_env",
+    "sys_path": [
+      "/home/zhang/miniconda3/envs/py311/lib/python311.zip",
+      "/home/zhang/miniconda3/envs/py311/lib/python3.11",
+      "/home/zhang/miniconda3/envs/py311/lib/python3.11/lib-dynload",
+      "<validation-workdir>/api_install_env/lib/python3.11/site-packages",
+      "/home/zhang/miniconda3/envs/py311/lib/python3.11/site-packages",
+      "__editable__.perturbation_code-0.1.0.finder.__path_hook__"
+    ]
+  },
+  "package_modules_compared": 14,
+  "all_source_wheel_installed_module_bytes_equal": true,
+  "module_sha256": {
+    "perturbcontextalign/__init__.py": "8f5f1fa929d960560ae187782e75b94530ac638a0c4c12d059c115a1c20e0889",
+    "perturbcontextalign/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "perturbcontextalign/cli.py": "da07947212d29d7002f147e3df8b5e57d0a808d4070db12cae77463b7c727104",
+    "perturbcontextalign/data.py": "1142863d843bc310f5263db8714f4512f1d8f5cb69c4bbbfccf0cfe5daf16ee7",
+    "perturbcontextalign/encoders.py": "f9eaa268368e9a88bcad9c1fa28546b4a5a820db7eba0eab5d59a571ed837087",
+    "perturbcontextalign/evaluation.py": "ca7195099b6094a3010d62bd14d6d339a750e68a7223f9734da843537a1e9b08",
+    "perturbcontextalign/metrics.py": "3b2bc4c881bec7ee72cf31686b9fd440c03c3b76a1419a41f34d75be8617ca70",
+    "perturbcontextalign/runner.py": "c1a50a817c693df7d2e13ea4c848cb586ec9fa9660b76e0888c72e7235b25661",
+    "perturbcontextalign/_kernels/__init__.py": "691f07bcc38ba95976aff1dbce32eda0c6cf51930acb945694ec3ba538ea2adb",
+    "perturbcontextalign/_kernels/alignment.py": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+    "perturbcontextalign/_kernels/landmark.py": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+    "perturbcontextalign/_kernels/op3.py": "3f836cc28a4ef383454f3fc49cfa04092cf5fa2a7e806c496c543b5e79fcbc6e",
+    "perturbcontextalign/_kernels/prediction.py": "690d8d09711db134e9747c25517fd66d8d1d5454253613409905262844b56b75",
+    "perturbcontextalign/_kernels/primary.py": "f74962ab9dba3c30ca32a4480f3879b14bea04e196fad98dfdf882fd2bb8d33f"
+  },
+  "console_version": "0.1.0",
+  "console_completion": {
+    "status": "completed",
+    "dataset": "synthetic_implementation_fixture",
+    "tasks": 7,
+    "metric_rows": 38,
+    "output": "<validation-workdir>/independent_installed_smoke_279646a268fd"
+  },
+  "strict_json": true,
+  "output": "<validation-workdir>/independent_installed_smoke_279646a268fd",
+  "report_files": [
+    "manifest.json",
+    "report.html",
+    "report.json",
+    "results.tsv"
+  ],
+  "uses_existing_system_numerical_dependencies": true,
+  "dependency_resolution_or_download_not_claimed": true,
+  "pretrained_model_inference_performed": false,
+  "raw_nine_dataset_replay_performed": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS_CURRENT_MANUSCRIPT_ALIGNMENT",
+  "release_date": "2026-11-13",
+  "main_figures": 2,
+  "supplementary_figures": 5,
+  "complete_figures": 7,
+  "lettered_panels": 29,
+  "whole_schematic": 1,
+  "display_unit_count": 30,
+  "source_map_rows": 30,
+  "missing_source_paths": [],
+  "missing_analysis_paths": [],
+  "raw_arrays_included": false,
+  "model_weights_included": false,
+  "experimental_rerun_performed_during_release": false,
+  "numerical_source_files_byte_preserved": 77,
+  "manuscripts": {
+    "Chinese": {
+      "main": 6,
+      "supplement": 15,
+      "complete": 21
+    },
+    "English": {
+      "main": 6,
+      "supplement": 16,
+      "complete": 22
+    }
+  },
+  "whole_figure_formats_in_Figshare": 21,
+  "display_unit_formats_in_Figshare": 90
+}

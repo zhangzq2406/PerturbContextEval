@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "release": "2026.11.28-v11-compact",
+  "scope": "File integrity and current figure-source coverage only",
+  "source_files": 43,
+  "source_bytes": 2957181,
+  "display_units": 30,
+  "lettered_panels": 29,
+  "analysis_paths_existing": 20,
+  "data_code_source_maps_identical": true,
+  "all_catalog_hashes_and_sizes_match": true,
+  "full_214_identity_demo_run": false,
+  "summary_replay_run": false,
+  "scientific_result_recomputed": false
+}

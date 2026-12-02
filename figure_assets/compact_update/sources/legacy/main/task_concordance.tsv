@@ -1,0 +1,25 @@
+task_id	cell_type	donor_id	comparison	spearman_rho
+kt_9082e3fdd92c8eb20f64	NK cells	donor_0	Global RSA vs -MAE	0.7142857142857143
+kt_9082e3fdd92c8eb20f64	NK cells	donor_0	Global RSA vs DrugOrder	-0.4285714285714286
+kt_9082e3fdd92c8eb20f64	NK cells	donor_0	Excess NDCG@10 vs -MAE	-0.3142857142857143
+kt_9082e3fdd92c8eb20f64	NK cells	donor_0	Excess NDCG@10 vs DrugOrder	0.0857142857142857
+kt_21f23ee980bdee659aea	NK cells	donor_1	Global RSA vs -MAE	0.3714285714285715
+kt_21f23ee980bdee659aea	NK cells	donor_1	Global RSA vs DrugOrder	-0.0285714285714285
+kt_21f23ee980bdee659aea	NK cells	donor_1	Excess NDCG@10 vs -MAE	0.4285714285714286
+kt_21f23ee980bdee659aea	NK cells	donor_1	Excess NDCG@10 vs DrugOrder	-0.4285714285714286
+kt_075e9245b591d87b1e5a	NK cells	donor_2	Global RSA vs -MAE	0.5428571428571429
+kt_075e9245b591d87b1e5a	NK cells	donor_2	Global RSA vs DrugOrder	-0.3142857142857143
+kt_075e9245b591d87b1e5a	NK cells	donor_2	Excess NDCG@10 vs -MAE	0.0857142857142857
+kt_075e9245b591d87b1e5a	NK cells	donor_2	Excess NDCG@10 vs DrugOrder	0.0857142857142857
+kt_cc0a8fe7ba0f19cf9691	T cells CD4+	donor_0	Global RSA vs -MAE	0.3142857142857143
+kt_cc0a8fe7ba0f19cf9691	T cells CD4+	donor_0	Global RSA vs DrugOrder	-0.7714285714285715
+kt_cc0a8fe7ba0f19cf9691	T cells CD4+	donor_0	Excess NDCG@10 vs -MAE	-0.3142857142857143
+kt_cc0a8fe7ba0f19cf9691	T cells CD4+	donor_0	Excess NDCG@10 vs DrugOrder	-0.3714285714285715
+kt_c85a4378b5936096736f	T cells CD4+	donor_1	Global RSA vs -MAE	0.7142857142857143
+kt_c85a4378b5936096736f	T cells CD4+	donor_1	Global RSA vs DrugOrder	-0.1428571428571428
+kt_c85a4378b5936096736f	T cells CD4+	donor_1	Excess NDCG@10 vs -MAE	0.3714285714285715
+kt_c85a4378b5936096736f	T cells CD4+	donor_1	Excess NDCG@10 vs DrugOrder	0.0285714285714285
+kt_d54f075599c244d42b1b	T cells CD4+	donor_2	Global RSA vs -MAE	0.2571428571428572
+kt_d54f075599c244d42b1b	T cells CD4+	donor_2	Global RSA vs DrugOrder	-0.3142857142857143
+kt_d54f075599c244d42b1b	T cells CD4+	donor_2	Excess NDCG@10 vs -MAE	-0.2571428571428572
+kt_d54f075599c244d42b1b	T cells CD4+	donor_2	Excess NDCG@10 vs DrugOrder	-0.4857142857142857

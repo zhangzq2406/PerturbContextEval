@@ -1,0 +1,21 @@
+{
+  "status": "PASS_COMPACT_INTEGRITY_AND_CODE_PRESERVATION",
+  "release": "2026.11.28-v12-compact",
+  "companion_source_files": 43,
+  "current_integrity_report": "../docs/qa_v11_compact/figure_source_integrity.json",
+  "public_tests": 32,
+  "protected_files_byte_preserved": 162,
+  "figure_exports_byte_preserved": 21,
+  "complete_figure_assets_tree_unchanged": true,
+  "full_data_numerical_demo_supported_by_current_companion": false,
+  "full_214_identity_demo_run_this_pass": false,
+  "summary_replay_run_this_pass": false,
+  "font_rebuild_executed_this_pass": false,
+  "historical_full_reports": "history_public_full_v11/",
+  "scientific_result_recomputed": false,
+  "manuscript_title": "Benchmarking pretrained text representations of single-cell perturbation context",
+  "title_revision": "v12",
+  "title_revision_scope": "Current title/citation/release metadata only; source tables, protected scientific code and artwork unchanged",
+  "current_title_checks": "CFF parse, approved-title current-entry matching, file-integrity and unchanged-content hashes",
+  "full_fonts_or_214_identity_demo_rerun_for_title_revision": false
+}

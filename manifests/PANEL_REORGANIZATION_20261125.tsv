@@ -1,0 +1,30 @@
+old_panel	new_panel	results_section	content
+Figure 2b	Figure 2a	Representation comparison	Global RSA and NDCG@10 gain across nine datasets
+Figure 2a	Figure 2b	Experimental conditions and context	Dose/duration additions: recognition and response correspondence
+Figure 2c	Figure 2c	Experimental conditions and context	Shared versus drug-dependent squared context-difference norms
+Figure S4a	Figure 2d	Mechanism information and biological priors	Correct versus length-balanced mismatched mechanism descriptions: RSA and NDCG@10
+Figure 2d	Figure 2e	Predictive utility	OP3 macro MAE and DrugOrder with source-calibrated shrinkage
+Figure S1a	Figure S1a	Representation comparison	Condition-field readout
+Figure S1b	Figure S1b	Representation comparison	Complete-condition retrieval
+Figure S1c	Figure S1c	Representation comparison	Dose readout and identity retrieval
+Figure S1d	Figure S1d	Representation comparison	Drug-name anonymization
+Figure S2f	Figure S1e	Representation comparison	Dataset weighting and ranking stability
+Figure S1e	Figure S2a	Experimental conditions and context	All four text additions in matched sci-Plex 3 conditions
+Figure S2a	Figure S2b	Experimental conditions and context	Fixed-context versus overall alignment
+Figure S2b	Figure S2c	Experimental conditions and context	Simple-reference RSA
+Figure S2c	Figure S2d	Experimental conditions and context	Simple-reference excess NDCG@10
+Figure S2d	Figure S2e	Experimental conditions and context	Text additions across nine datasets
+Figure S2e	Figure S2f	Experimental conditions and context	Response consistency across experimental replicates
+Figure S3a	Figure S3a	Experimental conditions and context	Fixed-condition cross-context correspondence
+Figure S3b	Figure S3b	Experimental conditions and context	Identity-addition changes and bootstrap intervals
+Figure S3c	Figure S3c	Experimental conditions and context	Drug-label-mismatch reference for residual RSA
+Figure S3d	Figure S3d	Experimental conditions and context	Normalized-additive-vector reference and drug-subset intervals
+Figure S4c	Figure S4a	Mechanism information and biological priors	Knowledge-text augmentation across eight datasets
+Figure S4d	Figure S4b	Mechanism information and biological priors	Native biological priors and fixed fusion across 33 comparisons
+Figure S4b	Figure S4c	Mechanism information and biological priors	Correct-description versus mismatch prediction changes
+Figure S5a	Figure S5a	Predictive utility	Taskwise MAE improvement after source-calibrated shrinkage
+Figure S5b	Figure S5b	Predictive utility	Source-donor scaling coefficient calibration
+Figure S5c	Figure S5c	Predictive utility	Cross-drug amplitude ratio for fourteen methods
+Figure S5d	Figure S5d	Predictive utility	Held-out-cell-line prediction
+Figure S5e	Figure S5e	Predictive utility	Strict drug and joint holdouts
+Figure S5f	Figure S5f	Predictive utility	Unperturbed-state augmentation

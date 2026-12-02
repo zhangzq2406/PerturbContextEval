@@ -1,0 +1,23 @@
+{
+  "pdf": "work/arial_unification_20261127_v11/package/editable_sources/figures/supplement/Figure_S5.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 141,
+  "text_trace_count": 141,
+  "stroke_path_count": 692,
+  "filled_region_count": 881,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": []
+}

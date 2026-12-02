@@ -1,0 +1,49 @@
+{
+  "frozen_figures_unchanged": true,
+  "comparison_dpi": 144,
+  "figures": [
+    {
+      "figure": "Figure_1",
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_2",
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S1",
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S2",
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S3",
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S4",
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    },
+    {
+      "figure": "Figure_S5",
+      "mean_abs_pixel_difference": 0.0,
+      "fraction_changed_channels": 0.0,
+      "max_pixel_difference": 0
+    }
+  ],
+  "s4_edition_selection_fixed": "Use accepted black-axis Chinese S4 for both languages"
+}

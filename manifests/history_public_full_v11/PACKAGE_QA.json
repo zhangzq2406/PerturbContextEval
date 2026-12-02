@@ -1,0 +1,27 @@
+{
+  "status": "PASS_CURRENT_FIGURE_ALIGNMENT",
+  "release_date": "2026-11-25",
+  "main_figures": 2,
+  "supplementary_figures": 5,
+  "complete_figures": 7,
+  "lettered_panels": 29,
+  "whole_schematic": 1,
+  "display_unit_count": 30,
+  "source_map_rows": 30,
+  "panels_by_figure": {
+    "Fig2": 5,
+    "FigS1": 5,
+    "FigS2": 6,
+    "FigS3": 4,
+    "FigS4": 3,
+    "FigS5": 6
+  },
+  "missing_source_paths": [],
+  "missing_analysis_paths": [],
+  "raw_arrays_included": false,
+  "model_weights_included": false,
+  "experimental_rerun_performed_during_release": false,
+  "numerical_source_files_byte_preserved": 77,
+  "manuscript_page_counts": "Updated by manuscript integration; see the submission-package current metadata.",
+  "historical_metadata": "previous_layout_20261125/; page counts and remote display-format inventories there describe prior releases."
+}

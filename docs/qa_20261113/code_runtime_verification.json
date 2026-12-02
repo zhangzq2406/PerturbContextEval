@@ -1,0 +1,136 @@
+{
+  "public_module_imports": [
+    "encode_clean_views_primary",
+    "encode_clean_views_additional",
+    "encode_clean_views_anonymous",
+    "encode_knowledge_views",
+    "prepare_encode_kaggle_clean_views",
+    "run_sciplex_prediction_reference",
+    "run_sciplex_prediction",
+    "run_information_fidelity",
+    "run_anonymous_e01_e02",
+    "run_sciplex_unseen_entity",
+    "run_sciplex_minimal_context_controls"
+  ],
+  "module_imports_status": "PASS_NO_MODEL_OR_RESPONSE_LOAD",
+  "formula_fixtures": {
+    "status": "PASS",
+    "scope": "SYNTHETIC_FORMULA_FIXTURES_NOT_REAL_DATA",
+    "n_checks": 29,
+    "checks": [
+      "independent_average_ranks",
+      "MAE_matches_frozen_float64_rule",
+      "gene_Spearman_matches_frozen_rule",
+      "constant_prediction_truth_and_both_remain_NA",
+      "exact_zero_error_not_NA",
+      "twenty_compound_minimum",
+      "cosine_independent",
+      "NDCG",
+      "random",
+      "IDCG",
+      "relevance",
+      "perfect_ranking",
+      "all_prediction_ties_equal_random",
+      "independent_all_prediction_ties",
+      "all_truth_ties_NA",
+      "insufficient_candidates_NA",
+      "fractional_truth_cutoff_ties",
+      "prediction_tie_crosses_cutoff_bruteforce",
+      "independent_fractional_and_prediction_ties",
+      "self_exclusion",
+      "condition_reindex",
+      "gene_permutation",
+      "rank_correlation",
+      "constant_pair_geometry_NA",
+      "common_valid_gene_difference",
+      "common_support_count",
+      "zero_effect_rejected_without_substitution",
+      "unexpected_nan_rejected",
+      "unexpected_inf_rejected"
+    ],
+    "atol": 1e-10,
+    "rtol": 0
+  },
+  "native_public_bindings": [
+    {
+      "path": "<CODE_ROOT>/src/fine/code/encode_clean_views_primary.py",
+      "bytes": 16902,
+      "sha256": "590df1d77a9f6de589653ea31595acb6b008e3daa76a4a06a728b12bf1f772c7",
+      "native_source_sha256": "8bb2df4b1774338f89d74015d2d8b07a9a50344215431179aba30b09d5ecf409",
+      "public_reference_sha256": "590df1d77a9f6de589653ea31595acb6b008e3daa76a4a06a728b12bf1f772c7",
+      "source_binding": "PINNED_PUBLIC_ADAPTER"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/code/encode_clean_views_additional.py",
+      "bytes": 14250,
+      "sha256": "25c1e7677542c6c40b36e729898c1ca15e3bb74f9790ccea37e4537ea4e0ae2c",
+      "native_source_sha256": "b53a24f201f85227b4c91c6553b6742e2fb50d51392ea79da83bdb4b9c35b7b0",
+      "public_reference_sha256": "25c1e7677542c6c40b36e729898c1ca15e3bb74f9790ccea37e4537ea4e0ae2c",
+      "source_binding": "PINNED_PUBLIC_ADAPTER"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/code/run_information_fidelity.py",
+      "bytes": 28688,
+      "sha256": "d3ba5ea7519360c876e09c9ac6e60c7d0bc763e757425f0190c94a31636fdb07",
+      "native_source_sha256": "9532ec8d0e80eb3471ebb71b5254763a1b5742bb2b862741ec14b2cbc920a660",
+      "public_reference_sha256": "d3ba5ea7519360c876e09c9ac6e60c7d0bc763e757425f0190c94a31636fdb07",
+      "source_binding": "PINNED_PUBLIC_ADAPTER"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/code/run_effect_alignment.py",
+      "bytes": 14497,
+      "sha256": "cf802067764510e41390e5b2c74ea9fe2c9c4f2d481f1e45767f01ed4c4841d3",
+      "native_source_sha256": "cf802067764510e41390e5b2c74ea9fe2c9c4f2d481f1e45767f01ed4c4841d3",
+      "public_reference_sha256": "cf802067764510e41390e5b2c74ea9fe2c9c4f2d481f1e45767f01ed4c4841d3",
+      "source_binding": "EXACT_NATIVE_BYTES"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/code/effect_alignment_metrics.py",
+      "bytes": 4074,
+      "sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+      "native_source_sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+      "public_reference_sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+      "source_binding": "EXACT_NATIVE_BYTES"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/code/landmark_decoder.py",
+      "bytes": 9117,
+      "sha256": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+      "native_source_sha256": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+      "public_reference_sha256": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+      "source_binding": "EXACT_NATIVE_BYTES"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/configs/encoding.json",
+      "bytes": 1637,
+      "sha256": "6803fa48451b71e095e107ea6100788c9fd188f5329628e1f8aee021494c77c1",
+      "native_source_sha256": "72fea4fdad20bd3d15a97eed1cb7857645cdfc3ce0fb6b4fdcbea41e0ea3def9",
+      "public_reference_sha256": "6803fa48451b71e095e107ea6100788c9fd188f5329628e1f8aee021494c77c1",
+      "source_binding": "PINNED_PUBLIC_ADAPTER"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/configs/encoding_additional_four.json",
+      "bytes": 2231,
+      "sha256": "daa04dafa8b27274bd7556e76bbb78cb0514b45e73f91d6a8a77f9a3e448cdd4",
+      "native_source_sha256": "88095de266308f158d6fa8120f4a98face38a2c02a82e09f3126794cf1a3dc5c",
+      "public_reference_sha256": "daa04dafa8b27274bd7556e76bbb78cb0514b45e73f91d6a8a77f9a3e448cdd4",
+      "source_binding": "PINNED_PUBLIC_ADAPTER"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/configs/information_fidelity.json",
+      "bytes": 2620,
+      "sha256": "1ffd9761f4f4973747eb6587f3148ecb81e82af8147912cc8c26b6ac27d91537",
+      "native_source_sha256": "b206fd3ad906f5a7324ede2fd541063d5cac506e0ea577f66c1d30e7cb912d5d",
+      "public_reference_sha256": "1ffd9761f4f4973747eb6587f3148ecb81e82af8147912cc8c26b6ac27d91537",
+      "source_binding": "PINNED_PUBLIC_ADAPTER"
+    },
+    {
+      "path": "<CODE_ROOT>/src/fine/configs/effect_alignment.json",
+      "bytes": 3033,
+      "sha256": "fec2fd937848e3ca589ed9a040bc4cb8d261215892db452fd2fce077e4e2e3b0",
+      "native_source_sha256": "057c2dcc12e4608eff8faa02e586705ed73647069bab87fecb52f276dde275da",
+      "public_reference_sha256": "fec2fd937848e3ca589ed9a040bc4cb8d261215892db452fd2fce077e4e2e3b0",
+      "source_binding": "PINNED_PUBLIC_ADAPTER"
+    }
+  ]
+}

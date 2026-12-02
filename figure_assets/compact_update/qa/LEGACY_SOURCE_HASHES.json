@@ -1,0 +1,248 @@
+[
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/classification_macro.tsv",
+    "copy": "compact_update/sources/legacy/main/classification_macro.tsv",
+    "sha256": "73b0e3329d857115fdc34ec30bc4d1dab67501963709d64f25caa1b3fbe4f6a0",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/context_model_views.tsv",
+    "copy": "compact_update/sources/legacy/main/context_model_views.tsv",
+    "sha256": "75341d3aed5c99d3166acc35554726cf3fc2c7644908dbdfddd9a262a4ae6d21",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/context_only_views.tsv",
+    "copy": "compact_update/sources/legacy/main/context_only_views.tsv",
+    "sha256": "d8e4051c6260b9819f0dae0ab5e7e76fc052c58bdfbd538ddc18be33461e90f3",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/exposure_paired_changes.tsv",
+    "copy": "compact_update/sources/legacy/main/exposure_paired_changes.tsv",
+    "sha256": "13e2ea34630cc3b8e11bb619f1008406759523b70c1385a22d0ab8c04b40632f",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/mechanism_geometry.tsv",
+    "copy": "compact_update/sources/legacy/main/mechanism_geometry.tsv",
+    "sha256": "0b77686cb06a893e68b734c0eaf0a174f370e1fb3e102ea07011f6469317a024",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/mechanism_prediction.tsv",
+    "copy": "compact_update/sources/legacy/main/mechanism_prediction.tsv",
+    "sha256": "9dd480c85f5d5fe37dd8a2051bb446547d13680e4bcac465471f0770e700994c",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/prediction_summary.tsv",
+    "copy": "compact_update/sources/legacy/main/prediction_summary.tsv",
+    "sha256": "1db4dd8a2338932e8b85ae34aa4c1afae3a7d7a06afeef527f4f9de64c746132",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/response_ndcg_matrix.tsv",
+    "copy": "compact_update/sources/legacy/main/response_ndcg_matrix.tsv",
+    "sha256": "ca0d716bf85b1ea3cce507c2b61012c3a72d396113d3599ab8b22773e0a2b264",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/response_rsa_matrix.tsv",
+    "copy": "compact_update/sources/legacy/main/response_rsa_matrix.tsv",
+    "sha256": "3dbb5c8eccae85013b459240435fff415ee163fe3be21338e25c7c3f93fd242b",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/retrieval_macro.tsv",
+    "copy": "compact_update/sources/legacy/main/retrieval_macro.tsv",
+    "sha256": "2d2fcbaf11a540dfc4c93b0e7f17e570150bcda21ef2ee8ea64a354fd2fe0f11",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/sciplex_dose_accuracy.tsv",
+    "copy": "compact_update/sources/legacy/main/sciplex_dose_accuracy.tsv",
+    "sha256": "41418f98796f849822d4decad097431ef6e0614752e1fc0b57877d424644cd6a",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/sciplex_identity_retrieval.tsv",
+    "copy": "compact_update/sources/legacy/main/sciplex_identity_retrieval.tsv",
+    "sha256": "7f8570ad278f90ed5cd496f5ada6d833d597c92149af719c722b7fa0aaf4bfbd",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/main/sources/task_concordance.tsv",
+    "copy": "compact_update/sources/legacy/main/task_concordance.tsv",
+    "sha256": "71de76bc9fc7c31828b9d228b6f38c356891f1d2b243a04bbc757eb84d6c4f6f",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S2_aggregation_equal.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S2_aggregation_equal.tsv",
+    "sha256": "30666bba730328041a96f01c42d84601450c9714191c80e324e8cc18f41c98bf",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S2_aggregation_lodo.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S2_aggregation_lodo.tsv",
+    "sha256": "f8767e402c8c6b59a08313e973fd27b4db9a2e9718d41e5f8b2c02ea75c2c2c0",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S2_aggregation_weighted.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S2_aggregation_weighted.tsv",
+    "sha256": "a453c6b2bce900c848527382fa28c32f94e2806755f20c1f2d470d867814c976",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S2_context_augmentation.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S2_context_augmentation.tsv",
+    "sha256": "567c29d5db9835c28a90fa626e939d516b923c30b857a7ebf84ae75313ca7897",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S2_replicate_geometry.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S2_replicate_geometry.tsv",
+    "sha256": "b05e321835eceba0ff6cd58fb3c3b33d8a493d796164e7a55a4177e26027eb66",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S2_replicate_neighbour_queries.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S2_replicate_neighbour_queries.tsv",
+    "sha256": "e170cb371a1bbb419cd54a618c340b4e03f58cbb665eb0d1c83a651f9bee0e8c",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S2_replicate_neighbour_summary.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S2_replicate_neighbour_summary.tsv",
+    "sha256": "5dd20006b42705a25b9e0b8f2dd28052ce6722dc6a2fe1ddc738f956027427f6",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S3_context_only.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S3_context_only.tsv",
+    "sha256": "1bb0f91df206cdb3368b0695ded4fe4a8f974bcc4d4f53aaaf680615f4055ea7",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S3_context_views.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S3_context_views.tsv",
+    "sha256": "d30e36516f1a465673e12590573d77cb6ed08c43277d6ac45426742cb8f1d6ad",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S3_identity_gain.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S3_identity_gain.tsv",
+    "sha256": "9830ac9e4cbcfe6e89b34c98b56f3b246f6ba02fdb0fa335968b5b87d5e71d74",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_control_global_geometry.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_control_global_geometry.tsv",
+    "sha256": "8be6f74e07b4df551cea4e8f504d7dc6937ba7607cf71bde614499e485c352cf",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_control_global_prediction.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_control_global_prediction.tsv",
+    "sha256": "f5eaf02f9251daf8fc44d4af6f7b8099ab801341718f8fbe465a36d8ca8160f9",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_control_length_geometry.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_control_length_geometry.tsv",
+    "sha256": "ee62f8a369e8ac0dbc2f2852508509adb293ef33f9ebdeb48c9153f3e3c1fda8",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_control_length_prediction.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_control_length_prediction.tsv",
+    "sha256": "0022932a205659940bfdc215e28055fcd9d342cac3cd4af4efc3bb07cbc509fb",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_knowledge_by_dataset.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_knowledge_by_dataset.tsv",
+    "sha256": "a2a4cd9c5b02add004b91f45a04006ed0a823fb155136c421d37c1b4b0583aaa",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_mechanism_by_condition.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_mechanism_by_condition.tsv",
+    "sha256": "438249545fa14ffe448da5344c01ab916061ae9c9ac4e6c02033022bd44e8140",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_mechanism_group_changes.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_mechanism_group_changes.tsv",
+    "sha256": "438249545fa14ffe448da5344c01ab916061ae9c9ac4e6c02033022bd44e8140",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_native_prior.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_native_prior.tsv",
+    "sha256": "e711dad84bb9e1c18a16555f5c6290b39ed7820861e7cb6dfd7e7cb10018e24f",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S4_prediction_gain_plane.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S4_prediction_gain_plane.tsv",
+    "sha256": "fe8edc60a849b76fcb64ab2826eb9d640a2ce6f3a35d9278c39159d345cf6bbf",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S5_baseline_differences.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S5_baseline_differences.tsv",
+    "sha256": "1716a2b3a1ed375483f2ea6e6c412c5d19d846b6f2dd35a2b648e43fa7361f76",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S5_baseline_l2.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S5_baseline_l2.tsv",
+    "sha256": "22454ef5c9d88240d681ad2146d9f7c89a3b4b2ef9c8d7cbbd74fd9d61101022",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S5_l2_l3_join.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S5_l2_l3_join.tsv",
+    "sha256": "b31a5aa6d606b1c7a9a8da71ce86a70b51098b167f111929617287c5468e661f",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S5_l3_tasks.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S5_l3_tasks.tsv",
+    "sha256": "fd49eac68675a852f7a2e18031606e4fa2ba6a12002924d3798d7bb9da94553b",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S5_loco_folds.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S5_loco_folds.tsv",
+    "sha256": "70d78c739abb8eeb9452f2c6d54499c937f82397acdd9c8eff7101846645a841",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S5_loco_macro.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S5_loco_macro.tsv",
+    "sha256": "f6b17012019338839297bb4093a5a4a376bf5eafd34132dac51bd17abd76bcaa",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S6_state_op3.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S6_state_op3.tsv",
+    "sha256": "dca8b37f6ce25daf508dfb07b85fc989a55414c42040c7edd1b71dd5fe923497",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S6_state_sciplex.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S6_state_sciplex.tsv",
+    "sha256": "61ba70bcc0eb7aebb6e376b7ebdbf6a9aac830964f282f338d602d0da30eba7f",
+    "copy_identical": true
+  },
+  {
+    "source": "work/experiment_inputs/PerturbContextAlign_panels/PerturbContextAlign_panels/supplement/sources/S6_unseen.tsv",
+    "copy": "compact_update/sources/legacy/supplement/S6_unseen.tsv",
+    "sha256": "655eabf5d65d916680504fac29a524f51d8a4ffcf9a209113fc7ceb2403e6331",
+    "copy_identical": true
+  }
+]

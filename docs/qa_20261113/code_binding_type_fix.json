@@ -1,0 +1,8 @@
+{
+  "binding_manifest_sha256_before": "664e675f0f708ab71b4cd47c91d0538b440371618e70c301fd3d57955fb90942",
+  "binding_manifest_sha256_after": "664e675f0f708ab71b4cd47c91d0538b440371618e70c301fd3d57955fb90942",
+  "binding_manifest_changed": false,
+  "listed_native_public_source_hashes_changed": false,
+  "public_binding_adapter_sha256": "dd45a8afec34ac29fbc00f945d8092f7affb9ffdf8a5abc530deb9ee6c07d6e6",
+  "reason": "Only the authentication adapter and its tests changed; the adapter itself is not one of the ten native/public bound source entries. MANIFEST_SHA256 and public_binding_seal.json therefore remain valid."
+}

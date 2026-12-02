@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "span_count": 36,
+  "actual_oriented_quad_overlap_pairs": [],
+  "method": "fitz.recover_quad(direction, span); all pairs; area threshold 0.01 pt2",
+  "raw_bbox_failures": 18,
+  "same_raw_bbox_failure_count_as_v10": true,
+  "review": "All 18 axis-aligned box flags are inherited rotated multiline category-label false positives. Actual directional quads are disjoint."
+}

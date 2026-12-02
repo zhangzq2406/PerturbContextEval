@@ -1,0 +1,49 @@
+{
+  "status": "PASS_FIGURE_REORGANIZATION_SYNC",
+  "release_date": "2026-11-25",
+  "source_data_files_byte_preserved": 77,
+  "scientific_code_unchanged": true,
+  "no_experiment_rerun": true,
+  "current_inventory": {
+    "status": "PASS_CURRENT_FIGURE_ALIGNMENT",
+    "release_date": "2026-11-25",
+    "main_figures": 2,
+    "supplementary_figures": 5,
+    "complete_figures": 7,
+    "lettered_panels": 29,
+    "whole_schematic": 1,
+    "display_unit_count": 30,
+    "source_map_rows": 30,
+    "panels_by_figure": {
+      "Fig2": 5,
+      "FigS1": 5,
+      "FigS2": 6,
+      "FigS3": 4,
+      "FigS4": 3,
+      "FigS5": 6
+    },
+    "missing_source_paths": [],
+    "missing_analysis_paths": [],
+    "raw_arrays_included": false,
+    "model_weights_included": false,
+    "experimental_rerun_performed_during_release": false,
+    "numerical_source_files_byte_preserved": 77,
+    "manuscript_page_counts": "Updated by manuscript integration; see the submission-package current metadata.",
+    "historical_metadata": "previous_layout_20261125/; page counts and remote display-format inventories there describe prior releases."
+  },
+  "historical_numeric_validation": "previous_layout_20261125/PUBLIC_RELEASE_CHECKS.json",
+  "fresh_validation": {
+    "path": "docs/qa_20261125/",
+    "public_tests": 32,
+    "public_tests_failed": 0,
+    "numeric_identity_checks": 214,
+    "numeric_identity_status": "passed",
+    "summary_replay_exit_code": 0,
+    "figure_pages": 7,
+    "lettered_panels": 29,
+    "exact_render_comparison_dpi": 144,
+    "all_rendered_pixels_match": true,
+    "scientific_files_byte_identical": 668,
+    "source_data_files_byte_identical": 77
+  }
+}

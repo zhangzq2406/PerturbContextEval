@@ -1,0 +1,4015 @@
+{
+  "checked_files": 668,
+  "source_data_files": 77,
+  "all_byte_identical": true,
+  "files": [
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "manuscript_reference/supplement.tex",
+      "sha256": "6a0d308a41483ee098507de43ecaa64c5961aaad52d095ad33c2b3645640bbc4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/01_OP3_shrinkage/SUCCESS.json",
+      "sha256": "79f40a0b08cba60d9f073915499235ab4367c42e1e5ff19ed12d0421487a7ba5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/01_OP3_shrinkage/SUMMARY_CN.txt",
+      "sha256": "4b6a258a89c03e6d21288d2a9adcab291a8ec37328a4c0627d03d5c6be3e03f7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/01_OP3_shrinkage/calibration_seal.json",
+      "sha256": "7a106b5d935ca9042368f7c6028ebafdda28d3ed4519b3a1e058568c08502600",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/01_OP3_shrinkage/protocol.json",
+      "sha256": "cda84473696cb7511368c028e3c5930eae0f4bebfabe913d211c63f8d559ed67",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/01_OP3_shrinkage/target_scoring_started.json",
+      "sha256": "d221cd5624005045aba5628366b97fd9f878c0742a84f4f31e900e7100831468",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/02_context_interaction/SUCCESS.json",
+      "sha256": "a6a17d310c6cf70bf32a1be998af7c1e23adcda6ee29f4d6565128af00a166ea",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/02_context_interaction/SUMMARY_CN.txt",
+      "sha256": "b4efbc24c1c7b998f7024426dbcb0d3973fa8cff89d0d3191b362f8a5f835009",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/02_context_interaction/cache_provenance.json",
+      "sha256": "1d71451666dcb4b6860f9c0696e1927746ff2e0e30fe0ca4e16e3807cf9b4b24",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/02_context_interaction/protocol.json",
+      "sha256": "bf06b6dc48742c6b08b04151376dbf379699b88759836b7cc02035bf664dd229",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/02_context_interaction/text_reference_seal.json",
+      "sha256": "6dc7662f727d68adba673e932686a4659cccd1c99e6aa40ce0bd4cfebc92e8f8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/ORIGINAL_LOCAL_RUN_SHA256.json",
+      "sha256": "f4a536f388dc365042371dcc288f474497f5779b4bd0737d58a34422191bffcc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/README.md",
+      "sha256": "01412c055d005bf20d32e93c1064cbe9bec50c20fe4dd1d921c2a57fd1a85bf2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/RUN_COMPLETE.json",
+      "sha256": "45b18d62827c5e5a6600ae2438eafaaa10f63f18f40e44db354c4ad0400c1588",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/RUN_STARTED.json",
+      "sha256": "39106626eee19f1e55d4f1ca917af1cbbd44544b7be99e544a97e2581f14884e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/SUMMARY_CN.txt",
+      "sha256": "a2116e8638bab288b1a1bbca1a40f258d25774099fc410ab2df1120daabec8bb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/BUILD_AND_DELIVERY_QA.json",
+      "sha256": "6be9e76ee09ee9c0e5f0fe7e73f2df7f1cc758f9db705e640db9157c2f6389ae",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/COMPACT_PLOT_QA.json",
+      "sha256": "b3bc951f2f432b4d11af369287adff9f6800fc2ba5412a5819137ccce7b250a7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/E2_INDEPENDENT_AUDIT.json",
+      "sha256": "898f3a9d829ba7f999a6960eb7ecc507a28f8231aa03cbf313ddb604b873a5cf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/E2_INDEPENDENT_AUDIT.txt",
+      "sha256": "1b11ce97f032b6cf299691d6cdf88b501365ffcb987e830435defc73b5c0217c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/FIGURE2_NOTE_REMOVAL.json",
+      "sha256": "71c98ccbd86cef023d526924cb39145f608bbfdea087d12d520d3528f7cf33cb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/FIGURE_2B_STACKED_QA.json",
+      "sha256": "77b8c87764fb830bfb37d77fe657739b99dfa3fd2d30d58d075ded3b6777bdee",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/FINAL_RELEASE_QA.json",
+      "sha256": "4caa2109ef896059b509b9a141c44a67a0379eb1a0277491d4e9d5fbb1cbe6cb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/Figure_2_pdffonts.txt",
+      "sha256": "b9547ceada07f42318fe5214220cfeaa9467d5b059f40811f9fc561bb94f858d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/Figure_S3_pdffonts.txt",
+      "sha256": "0e0b76f0d602a73a04e9e81370245aba425963d4d788daee59f8d88c6bc79aa5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/Figure_S4_pdffonts.txt",
+      "sha256": "f6e5280e595a27030515443e24b53bb2d3962a9bf075dd9cafd9624c7a1f9a45",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/Figure_S5_pdffonts.txt",
+      "sha256": "6c94ce693538e77e980453bcab141719589636c521adc3b10c986c1ab8e98e18",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/Figure_S6_pdffonts.txt",
+      "sha256": "e0fa03c8b4abac616378d66b173440b0a3fd2a2b827f3f168a5606c89e5733b1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/INDEPENDENT_PROSE_REVIEW.json",
+      "sha256": "9b4d529087f5eadecd36ac724a6fb3c2d87adb390cf9285ae0323130137604a8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/INDEPENDENT_PROSE_REVIEW.txt",
+      "sha256": "07f27fefe24c45ae62a0b2d05666bea0eed7695e4dbe42ef0cd8cccdb71e047c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/INPUT_BUNDLE_AUDIT.json",
+      "sha256": "13f2df3b55d654f297eb937f209f2afa03e1b18715d5b8ffb1031d7952f776c1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/LEGACY_ASSEMBLY_QA.json",
+      "sha256": "30df3b1a78224545bd96b999236986ad43eb280b0f9a9b288f77cf6ad00484f3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/LEGACY_INPUT_MANIFEST.json",
+      "sha256": "8fccb88b33880096de7f908c56deb2d551fab686030e2a51d0c9b6ba30eed139",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/LEGACY_PANEL_MAP.tsv",
+      "sha256": "76d1837ef821072f2b4f953ceeb417d8ce45de153d822581af19c334f61de24c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/LEGACY_SOURCE_HASHES.json",
+      "sha256": "281ad782ce0585eef0c94ce48804db6c19ba281bd207f0f2ca198c49077c4b0e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/LEGACY_VISUAL_REVIEW.json",
+      "sha256": "3312323444a8ac8c653d45177b5e6b7aab541966052ea60f16ecd27ccefbd1da",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/OP3_INDEPENDENT_AUDIT.json",
+      "sha256": "fc0a8096e53d87923d43f70ef7064eeb16991e3c8ab9e7be13c1fd27190f43d7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/OP3_INDEPENDENT_AUDIT.txt",
+      "sha256": "fab53191dcdfc9519bcbcc890a3964512d7315b6e7f1afa2c6b0c638b0384c7b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/PROSE_PRESERVATION_QA.json",
+      "sha256": "8cffb23b0fa4d65255af11f22538804c49b25cd3b87e967d0225c70a5a281955",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/compact_panel_map.json",
+      "sha256": "ea6c708070b23dd7571b927ae8a706798edffed5f216b5eaf1d148531bf616a8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/figure_bounds.json",
+      "sha256": "5fb30c4435fefbdc3552596f6f93f74607e705c5089f6f6089a0b209e53bf9f5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/main_build_stage_1.txt",
+      "sha256": "83310c0dcf2881a7b2d8e2f9e6fc9e3ad974ef227e9a595be1a7386ee2db9e30",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/main_build_stage_2.txt",
+      "sha256": "52bb6694260843cb0dc26a458cbde14f8a6298b0e9b697613be8d6413cd4268d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/main_build_stage_3.txt",
+      "sha256": "6aad19f8c2d287dd72c306928d89ab6c0f1c1b89cea1cf7ed1358221c850b64d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/main_build_stage_4.txt",
+      "sha256": "6aad19f8c2d287dd72c306928d89ab6c0f1c1b89cea1cf7ed1358221c850b64d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/main_static_audit.txt",
+      "sha256": "b36cba0377c961038c6668b6d3877fc94fd59c4f42e74da3edeac44a4cfd7b85",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/new_panel_map.json",
+      "sha256": "456deb08a07cae0b2c537965bf28921eae7ac853905f2d5468a22313ab856b42",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/plot_coordinates.tsv",
+      "sha256": "33c5b1a0247897a6e33119b542442cef1fb28a5200001b1f3c5c963689e1f0e8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/source_hashes.json",
+      "sha256": "c24e0e43bbf00716fa29cb688c990d47a3ec3539c23835a79b4f5155c52b2a53",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/supplement_build_stage_1.txt",
+      "sha256": "998f8852fb1898c1fd969b28618fb6064983ddfb62e7f8bd33f2b22b32b082e7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/supplement_build_stage_2.txt",
+      "sha256": "b12317bf680044147f8ae82ab1990700739210bac3c9e8ea18472d6a045f9e36",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/supplement_build_stage_3.txt",
+      "sha256": "8c98ae3a1fe4d9fdf911f870f61661b1fbd338e28a7fa56daee08a1d5c92abf0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/supplement_build_stage_4.txt",
+      "sha256": "92d8b09552c5349b39ce33afc79a010fc3424c8324c7fe8039ff8803ba6c4dea",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_insight/figure_qa/supplement_static_audit.txt",
+      "sha256": "d141a40ee443b4aae2fefe9853c47984c2bf3941a75176f9e7179b3b28c1ed67",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_retention/audit/bge_frozen_p4_reproduction.tsv",
+      "sha256": "f4673677ae458c02a3ca2ab8a6da54dc37a2b2dfb3136cf82924c4115c4b4dcc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_retention/audit/classification_fold_leakage_audit.tsv",
+      "sha256": "76dc6da5f064c0b6d4947b5c6848b26942f3671c6673a4a090cf3016eff8559a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/context_retention/audit/metadata_field_visibility_audit.tsv",
+      "sha256": "41dd6a30fc8e8ccebaefb401547c7dc012d319fd49b2c8ea9bc8d38a1b50d251",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/FIGURE_ASSETS.json",
+      "sha256": "cedb2024e30be8b2ef37b430f9affd14ec44868104134e43d5665f3fd726623a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/claim_evidence.tsv",
+      "sha256": "544fbedfbb4c4f1a7cfa644f990a1681f874f5b7b00b36415e380678eed3ccbd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/code_audit.md",
+      "sha256": "b2919ebcafc881316cd838fa7b3c128daeae0e9ce324e201c3b360e9fdaf873f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/code_binding_type_fix.json",
+      "sha256": "8af346c605497631a35d6dc31d4d70f57885bf9781b04e84a1fe7e61e6f5c52d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/code_hash_repairs.json",
+      "sha256": "b77192438417a9f82109c52a89a1a5a282f7dcba2edf8ca26a5d34b7fd07ab4f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/code_runtime_verification.json",
+      "sha256": "1b4138c51d23f326badb2de0a50d2092a198193535df72b45e757a65da40379d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/code_summary_derivations_20261113.json",
+      "sha256": "efcc354a256ea4d0082f4e06328005f7220aa146829a4c2d4d794a773aad465e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/figure_mapping_postrepair.json",
+      "sha256": "ee7d8eff62cf52b188a772c5d1cc20eb0ba61bfc26facbaf152938fac557eccc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/figure_render_identity.json",
+      "sha256": "c58a8df0a4827c3b4a8fcfc2862eade9b691893a37f8b6e3c10316d1016ebb38",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/main_translation_review.md",
+      "sha256": "3fc1ac799e477584a9210fb20c9221521c243ff1e2b1b1d927bab63089bbd6d2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/public_binding_seal.json",
+      "sha256": "f68a2635954b2d030d8bf5b375b66f1a09d7c8c9a78b0cd3154c46ec6e8b7aa1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/public_manuscript_results.json",
+      "sha256": "b64d07049f0fe554cab710ac013a6eca7423cb29c1c00802b3a891ebe0b20f6d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/results_audit.json",
+      "sha256": "a750de5207701cf02517fcdaafbbcc2db2fc0ac7ad79727dcd8a2f2d27cbbb40",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/results_audit.md",
+      "sha256": "760372df29c7ca8cc50eead38766423e5339e0898cff8098f33eb5dc404cf4a1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/results_repairs_ledger.json",
+      "sha256": "5d56605ef9796da4f19beaf9b7fa249278342e34529bb118b627d6c2f0c8296f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/results_source_data_preservation.json",
+      "sha256": "dcc829cb8f53599e196053227e8836c78ead8aaf1c6e44fe4a88e6cf6104cf8f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/current_release_20261113/translation_alignment.json",
+      "sha256": "bf66eb5640081b0661aa4a7d1d645196d521f4685727af1a1f33841d3b8c1012",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/figure1_update/FIGURE1C_QC.json",
+      "sha256": "dde155b3a96af729af9b64de0e7c68951b2cdd80e2261015124886a2fdff53ee",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/figure1_update/Figure_1c_plot_coordinates.csv",
+      "sha256": "178392d2b1fbc86d394a3554ce4a6712435f2ec66870c8981d7b752722207c87",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/mechanism_length_balanced/PUBLIC_AUDIT_SUMMARY.json",
+      "sha256": "13f702a2f989a8d645f6bb0a1e9a3164f412eee613808f9d520fdecc6de6c23a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/mechanism_length_balanced/PUBLIC_TEXT_TRANSFORM.json",
+      "sha256": "9a3337fea9ac46d59b28c349f567d64abde1cd1896803785e71deaa8bb2af215",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/mechanism_length_balanced/length_balanced_permutation_manifest_public.tsv",
+      "sha256": "4298942cdd28f3931cb7f8c13240a30ef6818d2d9cba0bfdceb0316c39929e53",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/mechanism_length_balanced/length_balanced_permutation_quality.tsv",
+      "sha256": "3b66c6ed0a4f5b6da932bd79653187e0e8b9b933e54a17d01dea6f9d9309b36b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/mechanism_length_balanced/mechanism_corpus_public.tsv",
+      "sha256": "3de1be48a2a71d36ebfd45d2de81ccb1ddfec4968a2f69be775a826ad70f2217",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/op3_task_concordance/op3_concordance_audit.json",
+      "sha256": "2e02166828bf92976ee2f62f8bc4d055486dedf0fc12605b7572053bf463d44e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/op3_task_concordance/op3_concordance_summary.tsv",
+      "sha256": "6d44832d8eb745f1b84805e48041eff9bf62ab1e5faf078f95075369c8147eac",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/final_controls/op3_task_concordance/op3_task_level_concordance.tsv",
+      "sha256": "7bd76053ff438e5b19eaf8d42d190ec7a0757df540f3026e8207ee743d759a44",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/context_retention/base_metrics.tsv",
+      "sha256": "7a90f7c3a4ad42de61c900008b88d0159c475e5df5127e00a0117d720b530ee7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/context_retention/baseline_geometry_reference.tsv",
+      "sha256": "2d808705c9363726f3de93b315cdf16a8f1d3beec138673f0717d577b09c1b38",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/context_retention/baseline_readout_reference.tsv",
+      "sha256": "487e8f7dadebef28a19ca1869845cca0b637acceee26c0a942aa1b2c05a6aba6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/context_retention/contrast_descriptive_summary.tsv",
+      "sha256": "55146963ca5c6c7545180f14d12d336a681166925c0eed2055208dcfaf73730c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/context_retention/paired_changes.tsv",
+      "sha256": "96b0c203f08cd05ac2ee561037567751829f2e0b374d7f7056391bd0edc68922",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/legacy/deep/context_response_legacy/r1b_complete_dose_accuracy.tsv",
+      "sha256": "94b95913e64c041131d8ac64bc4119ec24f2366c459f731d1c94f114f4b13b5b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/legacy/deep/context_response_legacy/r1b_complete_to_entity_retrieval.tsv",
+      "sha256": "bf14f0becef62646190d320a41b0e7a31868d11d0763c21096ef9dd138933716",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/context_retention/source_data/legacy/deep/context_response_legacy/r1d_anonymous_dose_changes.tsv",
+      "sha256": "a5a94c6d9f0ddd2fefdf0d5156ee69fca299c336c27a6bbd2dc2ea6161626009",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/added/baseline_l2_macro_summary.tsv",
+      "sha256": "6ec502c15549320c68b62a21bd4b8bb17219a8cf0a762952e1ba12784b892ade",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/added/baseline_l2_task_metrics.tsv",
+      "sha256": "22454ef5c9d88240d681ad2146d9f7c89a3b4b2ef9c8d7cbbd74fd9d61101022",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/downstream_prediction/baseline_paired_differences.tsv",
+      "sha256": "1716a2b3a1ed375483f2ea6e6c412c5d19d846b6f2dd35a2b648e43fa7361f76",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/downstream_prediction/l2_l3_task_join.tsv",
+      "sha256": "b31a5aa6d606b1c7a9a8da71ce86a70b51098b167f111929617287c5468e661f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/downstream_prediction/l2_macro_summary.tsv",
+      "sha256": "ae83557ac35a7325c5b00e976abc7a0c1537b471f6e4ecaa2ad4c619875c6d1a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/downstream_prediction/l3_macro_summary.tsv",
+      "sha256": "f1a1949a969ad9f31f8950a71439c4b65d9262208f3b35cb2e4bbe99012afd75",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/downstream_prediction/l3_task_metrics.tsv",
+      "sha256": "fd49eac68675a852f7a2e18031606e4fa2ba6a12002924d3798d7bb9da94553b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/legacy/deep/downstream_evaluation/r4ab_direct_and_reference.tsv",
+      "sha256": "70d78c739abb8eeb9452f2c6d54499c937f82397acdd9c8eff7101846645a841",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/legacy/deep/downstream_evaluation/r4c_paired_state.tsv",
+      "sha256": "61ba70bcc0eb7aebb6e376b7ebdbf6a9aac830964f282f338d602d0da30eba7f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/legacy/deep/downstream_evaluation/r4d_paired_state.tsv",
+      "sha256": "dca8b37f6ce25daf508dfb07b85fc989a55414c42040c7edd1b71dd5fe923497",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/legacy/deep/downstream_evaluation/r4e_unseen_entity.tsv",
+      "sha256": "655eabf5d65d916680504fac29a524f51d8a4ffcf9a209113fc7ceb2403e6331",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/legacy/deep/downstream_evaluation/r4f_JQ1_source_selected_gene.tsv",
+      "sha256": "a3873d903781bdadf3114d62fe89f1a299f796a8056d97fb674750f40e842009",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/downstream_prediction/source_data/legacy/deep/downstream_evaluation/sciplex_loco_macro_summary.tsv",
+      "sha256": "f6b17012019338839297bb4093a5a4a376bf5eafd34132dac51bd17abd76bcaa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/matched_prediction/source_data/legacy/deep/matched_prediction/paired_descriptive_equal_dose_cell_summary.tsv",
+      "sha256": "835ec0784b9aec9dc6ce8f432d427cfdfbc65b3360961abe9f3b27c00b1fef5a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/matched_prediction/source_data/legacy/deep/matched_prediction/paired_group_changes.tsv",
+      "sha256": "438249545fa14ffe448da5344c01ab916061ae9c9ac4e6c02033022bd44e8140",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/matched_prediction/source_data/legacy/deep/matched_prediction/tableS3_display.tsv",
+      "sha256": "fe8edc60a849b76fcb64ab2826eb9d640a2ce6f3a35d9278c39159d345cf6bbf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/response_correspondence/source_data/external/effect_alignment/query_metrics.tsv.gz",
+      "sha256": "237ca21f1d95da1e760e048e6f997c617fa486808486708616ebfad5485be147",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/response_correspondence/source_data/legacy/deep/context_response_legacy/r2a_global_rsa.tsv",
+      "sha256": "0a58399cc629c4a5c721d5700ff8d9ee79c9e92d97f7fe7614780181df6a38dc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/response_correspondence/source_data/legacy/deep/context_response_legacy/r2a_local_rsa_all_groups.tsv",
+      "sha256": "82146e7a73e57e6c1b8b02d43be03e4ac256473f21929f69814ff98f53c23f99",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/response_correspondence/source_data/legacy/deep/context_response_legacy/r2b_local_dose_neighbor_scores.tsv",
+      "sha256": "99986e98c239d1e74860914a50b9d4b53c398b8488824d9f4afe7f1cc50e5969",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/response_correspondence/source_data/replicate_reliability/replicate_geometry_consistency.tsv",
+      "sha256": "b05e321835eceba0ff6cd58fb3c3b33d8a493d796164e7a55a4177e26027eb66",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/response_correspondence/source_data/replicate_reliability/replicate_neighbor_group_summary.tsv",
+      "sha256": "5dd20006b42705a25b9e0b8f2dd28052ce6722dc6a2fe1ddc738f956027427f6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/curated_sources/response_correspondence/source_data/replicate_reliability/replicate_neighbor_query_metrics.tsv",
+      "sha256": "e170cb371a1bbb419cd54a618c340b4e03f58cbb665eb0d1c83a651f9bee0e8c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/config.json",
+      "sha256": "3d38e701301999fe7fb3ec5700fad5ccd7353ee1987207845a43f007881e8ab9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/execution_sealed.json",
+      "sha256": "134d0294ce5f001bd761b3b82a5c777cce8349688e5012f8254ee2eb071524eb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/execution_seal.json",
+      "sha256": "134d0294ce5f001bd761b3b82a5c777cce8349688e5012f8254ee2eb071524eb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/frozen_config.json",
+      "sha256": "3d38e701301999fe7fb3ec5700fad5ccd7353ee1987207845a43f007881e8ab9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/mechanism57/A549/feature_audit.json",
+      "sha256": "2f0a557e32ffcaefdef2fc50a885cfd2834ca9289175461f44515343d1cf7bc3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/mechanism57/K562/feature_audit.json",
+      "sha256": "151a5c6dbc3f71bbc157a0452ec08c203b00d29d7ec523747d0517c02287201b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/mechanism57/MCF7/feature_audit.json",
+      "sha256": "052e79df1d0f68a4f81d39adc4b6e507cb5a1ec3e0ca883255bec3ef9777f708",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/output_manifest.json",
+      "sha256": "ad98d46d949f724d6cdbbe5a255b4ff9be4c6adc4365ffd94fae90fb1080c416",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/paired_dose_summary.tsv",
+      "sha256": "11ccd813d140a97ac21026b5625b8635fb6d2b442c484b304f6dcb5958292c9f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/paired_fold_summary.tsv",
+      "sha256": "e6dcb40debe09061d4951597cb384144a63eac65c9410d56087e02f26d26d3e2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/matched_prediction/results/predictions_sealed.json",
+      "sha256": "5fa0cf5e7b4635d1bb7ec541937ffce269a61700f2aa247cb38f27eda51b9e21",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/matched_readout/execution_contract.json",
+      "sha256": "197aee14a1b9731fb9809e114c0df1e183e5ca3951ea4621c258427c815bf48d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/matched_readout/qa/descriptive_summary_audit.json",
+      "sha256": "3e458a16e9a07e24f89f81b2a639a307f1acbb89e4218e7d26975f6621149178",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/matched_readout/qa/independent_audit.json",
+      "sha256": "990368fa1241486c4cbf55be4025e2f849458b6e03f1cec2762b39e8d61447a3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/matched_readout/qa/independent_audit_final.json",
+      "sha256": "42602784c0379465f2c76f1b76829a0970fc421480c636b258bbd405aec7c847",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/matched_readout/qa/independent_audit_reference.json",
+      "sha256": "3c39ce6558971a9373cf14d04052b8b3075ceb4c7173be07c9b0c50d3bffb65d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/matched_readout/qa/producer_audit.json",
+      "sha256": "4765f0477dbce17e85fa6cf670f1c48ed551c15c118b819862b7859bd0ef0bb1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/repeat_reference/execution_contract.json",
+      "sha256": "e51fa2864df1d88248ff2b5c8c4c7333a8931f45014961f61567643349b225a4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/repeat_reference/qa/independent_r2_audit.json",
+      "sha256": "f73954b91f85bd89abe0a0bb0ce540cf9013f3c59beaf6d7c18d08d850b2ccc5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/repeat_reference/qa/producer_audit.json",
+      "sha256": "c1ddf8e6c30050d52b5e1f96a41841f55eb3cfb389ecf8af87f40368af5da93e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/paper/repeat_reference/qa/producer_formula_fixtures.json",
+      "sha256": "1b67c11aab6189d0d7ca2c18997308b42ad412018c4bd4c141031dfa427f1f29",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_075e9245b591d87b1e5a/landmarks.tsv",
+      "sha256": "4988b38e720243195d037720c3b44d4248b66ba64ec03aa5dca33e86b5a9850d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_075e9245b591d87b1e5a/query_atoms.tsv",
+      "sha256": "b4cbaa72c1f8fdea29995a990a546b8698309b6d17095d1518dcd02cc3d78d03",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_075e9245b591d87b1e5a/source_atoms.tsv",
+      "sha256": "7d4b9dea4fe17408331ee9e7968c405d29f0c18a4a667f5404a67241ec87a2ae",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_21f23ee980bdee659aea/landmarks.tsv",
+      "sha256": "08ac0b511f28a872c55e02714f02def559ef33b542b039f9c5ea2c04c605e1fc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_21f23ee980bdee659aea/query_atoms.tsv",
+      "sha256": "793f08c27586d9acf22f2f0ee0abc68eaabc1034c8b2cfb69aec0286eba4f0c5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_21f23ee980bdee659aea/source_atoms.tsv",
+      "sha256": "46feecf5a3d3b5ce636759368f008f852218f7f46f7117752d990055c1bd8bf9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_9082e3fdd92c8eb20f64/landmarks.tsv",
+      "sha256": "1cd302fce5241ebf57ce85d79b422c3f26f47b47b2afd2c3077522de2059f0d3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_9082e3fdd92c8eb20f64/query_atoms.tsv",
+      "sha256": "e5317f4ceba26346566d9547cb420779ef2c9ec664c832ee360a3bd14f9f3230",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_9082e3fdd92c8eb20f64/source_atoms.tsv",
+      "sha256": "99661458c369d8fbd171c3b934aa47f26131b3d1372ede2def733163d32ffc86",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_c85a4378b5936096736f/landmarks.tsv",
+      "sha256": "477f6c1e45ae8a4ce6b1e1336cd3b14a62a44922d91858aa0281792adc433774",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_c85a4378b5936096736f/query_atoms.tsv",
+      "sha256": "a92a757ca4d0f7f2a469ba0c162fdefb48d454dcaee9b67f5acf4b8d392f8e01",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_c85a4378b5936096736f/source_atoms.tsv",
+      "sha256": "d9477080506bee6b8bb31ccc2de4b1fc47f7dd016ecc1a21624d82715bfc0fe7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_cc0a8fe7ba0f19cf9691/landmarks.tsv",
+      "sha256": "9991299a7d42e95897c1cb812316e19bfcae22e3e8a4cb9c8c30f97c2795b095",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_cc0a8fe7ba0f19cf9691/query_atoms.tsv",
+      "sha256": "e961a4679fd3b78878a4fbd2a08ed1bf369106b460207d588c18f4fd548769f1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_cc0a8fe7ba0f19cf9691/source_atoms.tsv",
+      "sha256": "9275168e4a9ed3cda08f423c63f2d203ec61bca50832ea9baeda5082fcfc3b69",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_d54f075599c244d42b1b/landmarks.tsv",
+      "sha256": "3053b68873d21d25f83765b75e9e95ebb144e96eb5cd70a0db6a3817d90d3e40",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_d54f075599c244d42b1b/query_atoms.tsv",
+      "sha256": "ae04cb34c936ea71d6e766bd3a0bcc87ee2a9658582a7106d57b9d1197f16fb1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/fine/pipeline/predictions/kaggle_prediction/kt_d54f075599c244d42b1b/source_atoms.tsv",
+      "sha256": "9ad5f16ba257ad349f8d638ebf518918aa0795d58c9ce2e7baf84cf65f64aeed",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/matched_prediction/execution_seal_public.json",
+      "sha256": "69089a6bb09f39ebb65e4d8fa48231848263936d322e2ff05dac12ea8e5aa91a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/matched_prediction/frozen_config_public.json",
+      "sha256": "2757ddf1088f0faeea7c8dac8db2e3aa37c0b915dddc91e6032a1fc2a9b1363c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/matched_prediction/input_manifest_public.json",
+      "sha256": "2f17a6819d784df3a85a07b5b404f89189364c9e09f18c7b3ed8ca7f6dd6a2f7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/matched_prediction/output_manifest.json",
+      "sha256": "ad98d46d949f724d6cdbbe5a255b4ff9be4c6adc4365ffd94fae90fb1080c416",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/models/clean_embeddings_additional_four_audit_public.json",
+      "sha256": "1f73b46e66e20de18a357a86034b8d5b046c0e42be4e1d920506ed1031cfa960",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/models/clean_embeddings_anonymous_audit_public.json",
+      "sha256": "85bf225cf5107f7c17650906ae1a7f18b655aa16d2e7d448d0c02c5d0e29200f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/models/clean_embeddings_audit_public.json",
+      "sha256": "eeff80366b970fa1f8f5e6935c31ff741d9661bcde036093f684fa83440c8655",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/models/kaggle_clean_embeddings_audit_public.json",
+      "sha256": "45ecf3cad3147bc4cadd20e1f2b93b8a33cb78e06cbe4c86a1d74626a171e214",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/models/knowledge_embeddings_audit_public.json",
+      "sha256": "1dde85c54d52c8b921aaed6f7674edf351b842a47049804174a03b51db32c8d6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/provenance/BASELINE_PRODUCER_RECOVERY_AUDIT.json",
+      "sha256": "403c7e6754f3dd20978929725a3d435b5b0b750a526f441f5a72f10eb17a2679",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/provenance/PHASE_AB_FREEZE_PUBLIC_MANIFEST.json",
+      "sha256": "bc619303e7988aba121a92eb3a81b97d5499150fef973c476f8718e7013ddeae",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/provenance/README.md",
+      "sha256": "35cf018886d39208914df164c95bb34da2010ccd141fe7c5a047ec64d21f78c3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/provenance/model_snapshot_file_sha256_public.tsv",
+      "sha256": "204fc89c8510b812783835fc2cc148089de4386e9d69dc0482dd7dac5d8ad703",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/recovered_release/provenance/model_snapshot_manifest_public.tsv",
+      "sha256": "18299eb9a20387f84d786c753d9410e42d9c3cf8bec2077974d7df52600c451f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/release_history_20261011/FIGSHARE_METADATA.md",
+      "sha256": "ea6604540c789edbb616f58330b28bfee7f1cd071c92625cea3617c688c76c33",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/release_history_20261011/README.md",
+      "sha256": "e4df44fa1076194ec54a1aebee4d817e82285e964da2749552f828a8fc50df82",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/release_history_20261011/RELEASE_ALIGNMENT.md",
+      "sha256": "fb5783ffe3a437d8b7f048ea8df33dc2ec2d5c00d21492448bf4b26a499da82b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/02_input_authority/BIOLOGICAL_CONTEXT_AUTHORITY_CROSSWALK.tsv",
+      "sha256": "24890b30cb338439d23f5562c7596ef4283b2e9dc44b4b834d8543eacf200b27",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/02_input_authority/BIOLOGICAL_CONTEXT_AUTHORITY_CROSSWALK_MANIFEST.json",
+      "sha256": "4df704e25a689890fc53c729bffca57c022b0b16ca7a8cfbb02fe18022ac96ab",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/02_input_authority/BIOLOGICAL_CONTEXT_CROSSWALK_DATASET_SUMMARY.tsv",
+      "sha256": "1c552be589e044b4d24ce978be51968c200e24a1c67ae9f6c4f9773d49625cbc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/02_input_authority/BIOLOGICAL_CONTEXT_KEY_MAP.tsv",
+      "sha256": "e8277b4d8941e4b8d0541b7f90cfdb7fb0d012b234ec2a866717a0300409efbb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/02_input_authority/DATASET_AUTHORITY_WITH_H5AD.tsv",
+      "sha256": "aef1a1e723049d5b20424f31fed602382cb54896f1dd867d9bd4312f15e07655",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/02_input_authority/DATASET_PATH_RESOLUTION.tsv",
+      "sha256": "4a816eab0f4e3da88efcc239c50c966f5095a866049bd0e510579944a3d755ef",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/02_input_authority/RESPONSE_ATOM_AUTHORITY.tsv",
+      "sha256": "3b35fcb0aa16d95fc3958508480f530314381914f7312fb79e5ee8d36b5d2f49",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/NUISANCE_HIERARCHY_PREFLIGHT.tsv",
+      "sha256": "c64989f1ead9d08e222b819d6b2b4ded9db050544566314a0e831369e43c0fbf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/NUISANCE_HIERARCHY_SELECTION.tsv",
+      "sha256": "1332ab3032b12bf41482e8baebf16f26f3922c8495c30da0ae67970b4ffba31b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/RESPONSE_ATOM_AUDIT.tsv",
+      "sha256": "9e78e0f95444a9be9c8dd28dc99c72c4300e9155a68b7a45a7edc59382fe9e31",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/RESPONSE_ATOM_AUDIT_MANIFEST.json",
+      "sha256": "f8a8a57655636e7617bbca76a8b86fa5464b9b608ca6eeabf6f06da99073a53c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/RESPONSE_ATOM_DATASET_SUMMARY.tsv",
+      "sha256": "b5c1a9fd6f407c4526704810bbbb14cc3ef35395e0f2e3ece4de87890be63d05",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/RESPONSE_ATOM_FIELD_AUDIT.tsv",
+      "sha256": "fe7fc9720488d109b6709f46aca13dc1faf86c983e26db1232b04c0c875a0d61",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/RESPONSE_ATOM_NUISANCE_MATCH_AUDIT.tsv",
+      "sha256": "ca1964e74fedae70e2254a65a12a7d14f0df28ecb8bde32f8f8977c089c04f0b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/_superseded_path_resolution_attempt/RESPONSE_ATOM_AUDIT.tsv",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/_superseded_path_resolution_attempt/RESPONSE_ATOM_AUDIT_MANIFEST.json",
+      "sha256": "d3db6947bec3588e6b33fca977b3ee37a43efb1ef84328eb93028a88e82d2b10",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/_superseded_path_resolution_attempt/RESPONSE_ATOM_DATASET_SUMMARY.tsv",
+      "sha256": "3afd19c55e5940e7dc3a64bf7163b0ca41486837d4d47a027ccbbe3750febf1d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/_superseded_path_resolution_attempt/RESPONSE_ATOM_FIELD_AUDIT.tsv",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/03_response_atom_audit/_superseded_path_resolution_attempt/RESPONSE_ATOM_NUISANCE_MATCH_AUDIT.tsv",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/00_preflight/MEASURED_RESPONSE_EFFECT_PREFLIGHT.tsv",
+      "sha256": "f1a3ed4a2326af1148927ecfef4c0ebb51962c6814a2596ea88da4134472cd3b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/00_preflight/MEASURED_RESPONSE_EFFECT_PREFLIGHT_MANIFEST.json",
+      "sha256": "dd954ae25233285d19984ba695c19f27265fe187a5a30bfcb014762b6d40a7d6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/MEASURED_RESPONSE_EFFECT_AUDIT.tsv",
+      "sha256": "9ce5ba0d2864bea05ddb620815eddb4f9d5abc5f94cfcd4c056b5c594baee9af",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/MEASURED_RESPONSE_EFFECT_MANIFEST.json",
+      "sha256": "c5d212543033e8600f7f9b8630f6990953671ae5329bfa60d1163b8805b5863b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/combo_sciplex/DONE.json",
+      "sha256": "83b9e16996f232fc145f6dc6a436a8fc44754e0237cfd2393777dd3c5d73ead3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/combo_sciplex/control_plan.tsv",
+      "sha256": "ee0dce094116b4c281f66b28cfa139353f15241c1eb293c80bfb38e34616ac7a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/combo_sciplex/effect_qc.tsv",
+      "sha256": "658629d33d3d3e9e2d81417a4736b31c63886cc898b96af9834d530d3c9c22e0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/combo_sciplex/expression_qc.json",
+      "sha256": "bf8cbcdef3bc7d1cc9fab07cce2d4e1f14e97465a875c60476957051bd96fb0e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/combo_sciplex/hvg_genes.tsv",
+      "sha256": "fb4fb816c5953998224334c8043123d5a7039e0a2bea63363bfc3564637b681a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/combo_sciplex/response_atom_index.tsv",
+      "sha256": "53add3d7de62cfe77f300472b4812625e02ab0d51e169d72d75b554770c4a478",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/kaggle_cross_patient/DONE.json",
+      "sha256": "53f39ed94d89fd1f50cc1c79bfb783fc9e64bc9079f22d30d27a6fb3f76bce3b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/kaggle_cross_patient/control_plan.tsv",
+      "sha256": "bac6a8da55da970b9f6610bc2ee36d87f6a96229e06c87973ad1a375d2a93948",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/kaggle_cross_patient/effect_qc.tsv",
+      "sha256": "750ba9ae22965bb9447e7d6ac8c6899e0a1c696c72ecd97a986cd1a3fbbf2bfd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/kaggle_cross_patient/expression_qc.json",
+      "sha256": "09de2c445a13f62ccad3394afcc54b07e533b46ac1b4ce007e6d90d205616a2f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/kaggle_cross_patient/hvg_genes.tsv",
+      "sha256": "d499688b5abbd457b11f78fd16e4623a43d27c1a9f298cfbefd17314f0c44b63",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/kaggle_cross_patient/response_atom_index.tsv",
+      "sha256": "3e274dc96a6cfecc13d712a2310a7cd4ccb63112fd84a44fa3dcd84b1fe02f06",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/mcfarland_2020/DONE.json",
+      "sha256": "736cacbe6a429dc47576fe2d6136ede2a2d204f68e077e498090a81aeb2aca63",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/mcfarland_2020/control_plan.tsv",
+      "sha256": "85713eb2137e5061ff3f81858048305edf1d4b18651a8e27b49ffb25d62bff72",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/mcfarland_2020/effect_qc.tsv",
+      "sha256": "5de4646a8e2d07ded42c49e66fe05e829d550a1c1d17e86ff4a920c8ca2f11dc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/mcfarland_2020/expression_qc.json",
+      "sha256": "305f0e063036aa8265a00a935fb1ee87f0be344f9cce627b740792012b344387",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/mcfarland_2020/hvg_genes.tsv",
+      "sha256": "62f8bdc876cb870e4546f82ef07e334da7a3352916a47d6f1daf875dcc5e4b98",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/mcfarland_2020/response_atom_index.tsv",
+      "sha256": "6772f77422b7ca911e685fc31c13675b6a901431b3a10b6d15f8d9a1266ca4fe",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/norman_2019/DONE.json",
+      "sha256": "06f1e918dd1d03958e37c860a2c8e2d9eafb0a51e1239d6385169d755bbf8881",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/norman_2019/control_plan.tsv",
+      "sha256": "cecf2690b01e56b138400cde69bc963582483cfc9861c512f7d05bfa4b4f2b59",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/norman_2019/effect_qc.tsv",
+      "sha256": "c04d778371dab46ff99038c3de631935761f684ab8c128826eab12813233e5a8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/norman_2019/expression_qc.json",
+      "sha256": "0ebc4015431c9f5bc3340ebe46089c844f51a769cb7dccf88b9ab6213180dcb5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/norman_2019/hvg_genes.tsv",
+      "sha256": "d848f871da6dfb9496ec2cebef4aaeadcea5a74f9eb96fa32f747177714a987f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/norman_2019/response_atom_index.tsv",
+      "sha256": "855817d7a5fdfaf7e5729f16b8af5826b71bfc0c2ffdf45fa7d5184b481dd0cd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_k562_essential/DONE.json",
+      "sha256": "d3943ecf147d1b758cc0676281b5ac819f14e76a375ae5eda91027207d9e001f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_k562_essential/control_plan.tsv",
+      "sha256": "bc326cb269ceeae9ec65e8412da5e61be62af2134e4f7c439f1dfe9ca90caad9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_k562_essential/effect_qc.tsv",
+      "sha256": "b1182217411f71220c51b1d8a49cd35d7985a58613edf76be853aa2dae618ad4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_k562_essential/expression_qc.json",
+      "sha256": "ef5a21ed350ba6de59f85db3caaa5f1c66811ebbaf545c8f002bd81adca8074e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_k562_essential/hvg_genes.tsv",
+      "sha256": "85ee16c9579baec61d23f0d61a18305070485377b690ab3f6bdc81167b0c90a8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_k562_essential/response_atom_index.tsv",
+      "sha256": "fa1b8be69a9746d57eb293996575004a7c5f7f0849160218dec0f571ee3b12a0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_rpe1/DONE.json",
+      "sha256": "cd82ca2963da5eb37d89ef379b0655913e500bb3f4b4cd6a2fdc90c193312e98",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_rpe1/control_plan.tsv",
+      "sha256": "b17ab9b5ebfa50c42601e923552e0373d2b8f497ff6864bef4598ba39faae09e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_rpe1/effect_qc.tsv",
+      "sha256": "dd3d82246be16bd40958f2d4ef8e10159d959c2c8c20275ae2a83a8b672de014",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_rpe1/expression_qc.json",
+      "sha256": "d26ea3ac03bf6a91172ae7e574f69a980e728bbe1cd0c38755a1e5b4a993b5c6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_rpe1/hvg_genes.tsv",
+      "sha256": "6be9cba52d09b06fa79214e81ff5e72ff7d02b1ad5aa3b3c18cd4d387b9b8c83",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/replogle_rpe1/response_atom_index.tsv",
+      "sha256": "c86712042ea282aaa0bff0c8b9e6c05c7fd4405416677e3ab8c2e8d76435a607",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/srivatsan_sciplex3/DONE.json",
+      "sha256": "70c346aad06fcd6d4bace8896851a10d43d4423918f989b2a72230b439caf31d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/srivatsan_sciplex3/control_plan.tsv",
+      "sha256": "4704439624c4a3c93ddc78c6ce2e9216aaa84573e345dbd4acb732cb25cb2787",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/srivatsan_sciplex3/effect_qc.tsv",
+      "sha256": "3a2b4775a029c758561511d1f523ddd8a7325f509cffef6f835fde035c14c032",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/srivatsan_sciplex3/expression_qc.json",
+      "sha256": "81ee9890d2cf11138ea57106011bf411505e7c59b971473d65f8ab481d8893b0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/srivatsan_sciplex3/hvg_genes.tsv",
+      "sha256": "9865acf231a61b6436513f83e48c2c24cfa627f934ee45b2f5a5f427e0c58189",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/srivatsan_sciplex3/response_atom_index.tsv",
+      "sha256": "a284d1b980a6080d25bf7e94fec35012cc047803f9c3f8fb09999d0f68db6305",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_activation/DONE.json",
+      "sha256": "85d31be8c45c5a082d3e0ec83350b8875095eca8ee2f7e55f23c2f49ede14e46",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_activation/control_plan.tsv",
+      "sha256": "3b6972343cfcefd7a124030287e48fe211fe6e1e25013a5a94e29ce2be0174f2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_activation/effect_qc.tsv",
+      "sha256": "8d053c79758f3af719aeb455c4487b17cd9b7d3505b6040d48b971642bfa7d37",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_activation/expression_qc.json",
+      "sha256": "ff063290618584523cf75ed2709a8876b25409365b883585d5b0c708628410d6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_activation/hvg_genes.tsv",
+      "sha256": "384ac30ad9da8ae1b1c3dbc659f8b87599c3ea26bcd6f515d52789f6bdddaaa3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_activation/response_atom_index.tsv",
+      "sha256": "1ccf7ed9a0519725fa3514aa0c1a96f09bf81360d4bff5d6a4e8fcd021b931c7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_inhibition/DONE.json",
+      "sha256": "f751dcd97d90c35a6bc37c1a864b97774e25471b25b02907839285036adecafc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_inhibition/control_plan.tsv",
+      "sha256": "82a770b29229d703f1200ff55f9d41ff0dc365f1282cd25559e6e92fc996c152",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_inhibition/effect_qc.tsv",
+      "sha256": "ac541208f25e6132be84dda698c997d03f76b81cf00eef26058d5095ab36b264",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_inhibition/expression_qc.json",
+      "sha256": "b402df8d105ec956deb222f45a367cfc24c67ed810454ddc9566b1ffda20c582",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_inhibition/hvg_genes.tsv",
+      "sha256": "ba0198561f0ec354e720544b9aa6cf9b418529df9a9c469b4626bbce89f422c5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/01_effect/tian_inhibition/response_atom_index.tsv",
+      "sha256": "6bb44cf74855d64a71531ed84239c66439423341177ed59843c9d9f9a19e7637",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/RESPONSE_SIMILARITY_AUDIT.tsv",
+      "sha256": "0f26a54b10a7128b9fbcbd26bd2146c551979d5035ac2b0fff88f4b0bd49e676",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/RESPONSE_SIMILARITY_MANIFEST.json",
+      "sha256": "934f16b9db7bd7e3213d7e816c74a5e44fe183fb63d7881a809363b278ed8aba",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/combo_sciplex/DONE.json",
+      "sha256": "665689ad401754a5285e835d1505378be5bbb957e44d6d45444e141e3151c199",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/combo_sciplex/response_similarity_index.tsv",
+      "sha256": "480021ee3dc65254148516bb0c4679dcbb2c302a4bb387edc5bd6a3d901e619d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/combo_sciplex/response_similarity_qc.json",
+      "sha256": "1976b7facc7ecb9653946bbb64cfc51d7fd68e4607dc9036a8a10127e3be321d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/kaggle_cross_patient/DONE.json",
+      "sha256": "847c3c7b1095f4b9b739554f34ff38ec07baa655e8712d4e1e3c54a46d75a30b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/kaggle_cross_patient/response_similarity_index.tsv",
+      "sha256": "33517a3dfe7e3cc37fdd4a4fe4a8fd408de30be33e6c912a90921af772ce37f1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/kaggle_cross_patient/response_similarity_qc.json",
+      "sha256": "dca3c786a7e25b034dfc76f7a2238903b03140677ff6fb8bd778cfe51aede8e9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/mcfarland_2020/DONE.json",
+      "sha256": "5aef5bc31efdbce4d64eeb15def476535e846944f1cbc2c0ee614548457a6fe2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/mcfarland_2020/response_similarity_index.tsv",
+      "sha256": "9463049867efeac5c54e9a45572c038377a7dad08f0b7b6c5c4f8e7476bf1276",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/mcfarland_2020/response_similarity_qc.json",
+      "sha256": "f8efd855ae2574ee7512aec60ddea96e70a6e2975326ad9ddbecd0bf4317bede",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/norman_2019/DONE.json",
+      "sha256": "15bd9a42054727d0cf5c71c3c6f668e6124994b9745c21fa2add7d697b9e7e38",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/norman_2019/response_similarity_index.tsv",
+      "sha256": "843cbb112d947c2139d049ebf10ccaff7b2e8eb3e2cee3547f22d33a66a8823f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/norman_2019/response_similarity_qc.json",
+      "sha256": "2c3744037042788908773fc590bf6d7851f160db408d89820fb93fb9445bacd7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/replogle_k562_essential/DONE.json",
+      "sha256": "ece3285735bf9138e88b56fd63956e366fb15cd3257c81be5efbeb61f092d547",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/replogle_k562_essential/response_similarity_index.tsv",
+      "sha256": "648b85790ec64a31cb06dacb6cbf7f9cff9c11998d8f7696ebd0f22d30ec5b2c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/replogle_k562_essential/response_similarity_qc.json",
+      "sha256": "0deaf5fe0ec1c2af7e2612f59a43ee8cbe33ac05c3f699f56de7c75e66462d3a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/replogle_rpe1/DONE.json",
+      "sha256": "0a1c4a5b2c0a85d000cf4a7489bf4054f18b5d5fa5c0b3aba2dd1e7faaf18260",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/replogle_rpe1/response_similarity_index.tsv",
+      "sha256": "fa301b2248b76777c7ae0ceb705e5c4b27ec6bd42a87682578740b5641d302d9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/replogle_rpe1/response_similarity_qc.json",
+      "sha256": "21cff20d25893618ada90acfd0289f1a605fb9f0a4502eb043549c51e5aaa22d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/srivatsan_sciplex3/DONE.json",
+      "sha256": "5b0e535a5b3ed426654813502965081dc785685bd336297e9b1cc7a7db6060ba",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/srivatsan_sciplex3/response_similarity_index.tsv",
+      "sha256": "b1b752fa689a96f03b9ba844deefe3bb9e5fced10172f807696b01a1f86156ef",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/srivatsan_sciplex3/response_similarity_qc.json",
+      "sha256": "4377b5c85c24dae347cc2c2d7e8f26824d1b61f5e6880d9047f618ed0e9404ba",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/tian_activation/DONE.json",
+      "sha256": "f4ad5d38efb4ab47d58e635b0555d17f7f1cfb804818bf0b634efffc3136b1ce",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/tian_activation/response_similarity_index.tsv",
+      "sha256": "ecf0e28b152af38f72b18c6b228be3fb01c2ad5d00826f148743bef08b167260",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/tian_activation/response_similarity_qc.json",
+      "sha256": "3d730d34e022782e8bdb58ebef9d224daf27b91d45b589db9d5f3aa078a223b5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/tian_inhibition/DONE.json",
+      "sha256": "ce57dbd53ae411bc8c4f029d8113a911ffe97a1b915791fa02279278f1cbecbd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/tian_inhibition/response_similarity_index.tsv",
+      "sha256": "551c2c983f03ccdc6d48a130f581ca3fd0345f9663c0c0859ce7852424f79b43",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/04_response_geometry/02_similarity/tian_inhibition/response_similarity_qc.json",
+      "sha256": "dcf892e280d2b7a5cf3c17b640ccd792bb3dee2c6f82b885517d814533f5a0d1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/RESPONSE_ALIGNED_TEXT_EMBEDDING_AUDIT.tsv",
+      "sha256": "386cc9d2d4ee94ce5126e835a0af0f846fb698c2a7b7dd8d2dcaf21dfc650871",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/RESPONSE_ALIGNED_TEXT_EMBEDDING_MANIFEST.json",
+      "sha256": "efd2be5885a8028f8b4fd8b56f2629245fc08457dc1b352ccc04f3c0a17e48b7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/RESPONSE_ATOM_EMBEDDING_INDEX.tsv",
+      "sha256": "574141d58f9d0d4a8aecf9c638ed16d14359e3dd9ba9da24c73ce8909d61dec2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/TEXT_EMBEDDING_MODEL_SPECS.tsv",
+      "sha256": "8fa5ebbefa4e8c29ca6b10d4887659f739bfce4a0474296a5d2c93af1d48c881",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/bge_m3/aggregate_DONE.json",
+      "sha256": "1326e02c2f8b740ac4cfa2cae667a97b6a14b7f3a530d7b1fe9fb0797e408fdb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/bge_m3/text_DONE.json",
+      "sha256": "e93f6ed30f057abbca6a50882a755a05574992a15b3db83f2868886f13af52c1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/bge_m3/text_progress.json",
+      "sha256": "97aece22cbceb5a03758328d830a2b180b24379bfb355bb89abc3df59c8c76e2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/biomedbert/aggregate_DONE.json",
+      "sha256": "3d821cec8e18ba32f860409e5c9ae69d2105c7b1fd863a3814e78a1ff07a410a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/biomedbert/text_DONE.json",
+      "sha256": "c5769e7452f6455f4241385612d2d04d5242a5499e3a3d7ef28f367d2c7eb735",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/biomedbert/text_progress.json",
+      "sha256": "b134c12289a5bfdaa55bcf335e1124d21cf32dd4e14537c6dfa0d5ef6cb86c72",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/medcpt_article/aggregate_DONE.json",
+      "sha256": "26bd8eff5ab9545fb267af986abb82dde0e8b4959ccaf3e72f899ef4d4e87f4c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/medcpt_article/text_DONE.json",
+      "sha256": "5920a694548a29956694d31f30c05dc92a643cc3f55a7262ae9aeeae2579226e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/medcpt_article/text_progress.json",
+      "sha256": "a8af4260ac093e7b120f72d4e7e35270097b93c33b9c9bc644158a871bb80042",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/medcpt_query/aggregate_DONE.json",
+      "sha256": "51a099840d27cc926cd3039b1fcb062e7381f9916ba20813b688ca8067bf3637",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/medcpt_query/text_DONE.json",
+      "sha256": "c1d30d0d4bda936d88f16b3991b065a5f748535bc8a7078d669652b0d00e7f70",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/medcpt_query/text_progress.json",
+      "sha256": "69b342ef7aef26a1da8f6aa54929e3b886e4dfd2ddc45c824f616da049b3fcd6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/qwen3_0_6b/aggregate_DONE.json",
+      "sha256": "24460a65ded6870a6a6b637588339a347ccf1716ea09de186f5722820481d485",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/qwen3_0_6b/text_DONE.json",
+      "sha256": "939f0d907ea1000f28ef4fe906ede5711cea2a7b1057ead78c569614f6651b2d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/qwen3_0_6b/text_progress.json",
+      "sha256": "3e810c1072191038cbc3c90fff57bd49e8504c4fda626052556db32fdca7446e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/sapbert/aggregate_DONE.json",
+      "sha256": "c423f68b6b22aea77cf1c704b9020e26f2f8f36b4b2fa8322d31208b88234e26",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/sapbert/text_DONE.json",
+      "sha256": "49bab6f21c7a2e16fb04c0d603a92f39fb3da0611bc313e98c00b5a9508aae61",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/02_embeddings/sapbert/text_progress.json",
+      "sha256": "df1b40b23d3c23e076c836429f8125f49dcc4cd036a0203fc498dca9a3b0ce46",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/RESPONSE_ALIGNED_COMPONENT_PROMPTS.tsv.gz",
+      "sha256": "f2a8cd4aafd8bfffc5a6bb300d9bb1acdecdd495edb1a4ab30f2a448fc9a98db",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/RESPONSE_ALIGNED_TEXT_AUTHORITY.tsv",
+      "sha256": "a2b616512760ff274cf97ed87a8e08e9a433516042c278535ab7635bf4d38a84",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/RESPONSE_ALIGNED_TEXT_AUTHORITY_MANIFEST.json",
+      "sha256": "1b7dc77d1a23ad81ffa99039503489dbab5b96d1dacfaa4ce049cc820e0535ad",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/RESPONSE_ALIGNED_TEXT_CATALOG.tsv.gz",
+      "sha256": "58ce87256f7b50c4481fc78294fb6aed5f2643ea559b56f65cc355144eba1241",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/05_response_aligned_text/RESPONSE_ALIGNED_TEXT_DATASET_SUMMARY.tsv",
+      "sha256": "376366a177449717715be6ee683c0ea6f8388f43cfbce98ba1b16dcbdcfae04c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/01_primary/PRIMARY_ALIGNMENT_BY_DATASET.tsv",
+      "sha256": "393ed46c25d263bd38eccf7479463a8143d837b7041405447d09a785f8a95763",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/01_primary/PRIMARY_ALIGNMENT_MANIFEST.json",
+      "sha256": "909691c3347864fb564a55f80e052d4421bb6e3be1e561f1729f1b13ad760f44",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/01_primary/PRIMARY_ALIGNMENT_MODEL_SUMMARY.tsv",
+      "sha256": "42ca3982c010d891111ef026cfc5ae129228973910fc06716932d052f02fd40d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/ALL_METHOD_ALIGNMENT_BY_DATASET.tsv",
+      "sha256": "be4de5ea0fcd6979753b004a0d653434a5c0f7dc7f10da00eb3bfc6618bdddcf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/ALL_METHOD_ALIGNMENT_SUMMARY.tsv",
+      "sha256": "811028c3f127cdb158ae674274349f860661c174cdccca6cdd667a613e8447a7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/BASELINE_ALIGNMENT_BY_DATASET.tsv",
+      "sha256": "75e91fdf9d9dbafbb1d3411951e4a269a1b3a7fc014a01af41d645994dbc7014",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/EXACT_UNIFORM_EXCESS_NDCG_SENSITIVITY_MATRIX.tsv",
+      "sha256": "ed0ac9d0937ef5badc9ae24c889dc4d4ca11a902296c35b3d33ad6613c628180",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/FIG1D_NDCG_GAIN_MATCHED_RANDOM_MATRIX.tsv",
+      "sha256": "ca0d716bf85b1ea3cce507c2b61012c3a72d396113d3599ab8b22773e0a2b264",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/FIG1D_RAW_NDCG_MATRIX.tsv",
+      "sha256": "24562d96d825cff4116b96f9219fc31f6a900d044b4ac76e7cc79752f81d74be",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/FIG1D_RSA_MATRIX.tsv",
+      "sha256": "3dbb5c8eccae85013b459240435fff415ee163fe3be21338e25c7c3f93fd242b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/LANGUAGE_MODEL_STABILITY.tsv",
+      "sha256": "5ffcfb5f62d1832d8b992d08b42379449ea3e4c7a25654dda5e49e14b82284b7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/LANGUAGE_PAIRWISE_CLOSURE.tsv",
+      "sha256": "af2d0e5388a98086a0ae91d2b107b90fbf5325104d7395c3f03cc2058d36cab6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/LANGUAGE_RANK_CONCORDANCE_BY_DATASET.tsv",
+      "sha256": "3f8088f7228824fe9d3c407f79a432f8a2b478a1ed6f233a66ef895447dd51a4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/MODEL_GROUP_DESCRIPTIVE_BY_DATASET.tsv",
+      "sha256": "5e950e541956550824a9262df93673ca68948bc4bc3cbf7206b3d7289dde5271",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/MODEL_GROUP_DESCRIPTIVE_SUMMARY.tsv",
+      "sha256": "ab43c9b45f7b6e0e21e42ab1fded73aa584560889b595e51ae465c5bff6c8ef6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/PRIMARY_PAPER_CLOSURE_MANIFEST.json",
+      "sha256": "d2c2239ef5ee217a32aa783af15100e2f1c9b32a99fedf268186d36bc40b8589",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/RESPONSE_ALIGNED_P1P4_COMPONENT_TEXTS.tsv.gz",
+      "sha256": "6b31a2b00c0266ebbd387455a0d9f6285a7b57ac064a9f76d65fccf308587b0e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/RESPONSE_ALIGNED_P1P4_TEXT_CATALOG.tsv.gz",
+      "sha256": "4f58151b4d3c21359bfd703094f7b618bd4d65519ac7fa621e88d429248948a8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/TFIDF_SPEC_SENSITIVITY.tsv",
+      "sha256": "b958c45a31b9f4f025e1657c7dbba6601775d99a38b943650468bd7101493cfd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/baselines/metadata_onehot/contract.json",
+      "sha256": "82ceb12bce7205d4a5ce3a6f89f190f61f80e07d5dddc49678ca4a5053a464bb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/baselines/metadata_onehot/feature_names.tsv",
+      "sha256": "0515648aa90414e0d72bcb3f6551f5dfce7fbcb2e06ae46a44ebd249bf903646",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/baselines/tfidf_frozen_r1/contract.json",
+      "sha256": "b5b2ae5cf8778d2916f7dfee8da237502593d6553fddb760d8234ce649c6ccad",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/02_paper_closure/baselines/tfidf_manuscript/contract.json",
+      "sha256": "50c1bfb0cb69d909f0058d572bfa4860e96b6c29f845968321e4efc37a8dbaed",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/CORRECTED_P1_P4_ABLATION_MANIFEST.json",
+      "sha256": "28f99772cbfb108ff3d00a4204a4254a951e6fd9b7ad86f0b0b1c64687237798",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/P1P4_ABSOLUTE_SUMMARY.tsv",
+      "sha256": "db266127d033fda6e6b61cdfdc31e2c98a59bafadb0c142d72e05c0915d834f0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/P1P4_ALIGNMENT_BY_DATASET.tsv",
+      "sha256": "69d6c42b6046ef19bee1f0769880ac0db62fe4ca80a4478fc69f038077525d8a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/P1P4_DELTA_BY_DATASET.tsv",
+      "sha256": "567c29d5db9835c28a90fa626e939d516b923c30b857a7ebf84ae75313ca7897",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/P1P4_DELTA_SUMMARY.tsv",
+      "sha256": "f442fe51da35bafc88be405ddb998596e613ddf22ad87ace43b8518e8b6ce198",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/P4_EMBEDDING_REPRODUCTION.tsv",
+      "sha256": "8fa71b2f40bb7c6ce568c8b61a2798d21cb144a11e03ab1b4ec9ee912b2683da",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/bge_m3/P1_aggregate_DONE.json",
+      "sha256": "9c507cadaf8062699efd97f327e4b0c66e8dc922e9c94275e9dcabef6cd82bdb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/bge_m3/P2_aggregate_DONE.json",
+      "sha256": "63f3a42a5b8c294bcad0ab2bdbfa2299f12b30b3d8de6ca415bf8ce29fab858f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/bge_m3/P3_aggregate_DONE.json",
+      "sha256": "95431ad9864a8c747e5cc1df7c9052584847cc44fdbc52161b1f68239e30a749",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/bge_m3/P4_aggregate_DONE.json",
+      "sha256": "e2cf9c5ee5a3b2912666ffcc1cb09fe1036bbdcb77bf98bfa4cef888065e80fe",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/bge_m3/text_DONE.json",
+      "sha256": "59aecdfb143c206f2fb7fb72a99db57abe9c7257fdab49032ed513dc375dae0c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/biomedbert/P1_aggregate_DONE.json",
+      "sha256": "ff0e24dd46206294e49f491e7bafebb1abf4747c5d87d61ee0cf747256ff1ce7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/biomedbert/P2_aggregate_DONE.json",
+      "sha256": "b71efe9da87a6984cc59ee056f8f502a8d89a932171799a84b49bfe3761b1d36",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/biomedbert/P3_aggregate_DONE.json",
+      "sha256": "8cd5321121f668f2b6de9b23f69c5cefbbf4c94024aeb47639300ff47ac10690",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/biomedbert/P4_aggregate_DONE.json",
+      "sha256": "bd3bd732f575eb9df6f910a499502b7a0487cf62cc4e7d1a95ec871767d23234",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/biomedbert/text_DONE.json",
+      "sha256": "6f67bb005f5ce856d566eee44d906e15190906de539326db9bf6f6f6a92d5f0f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_article/P1_aggregate_DONE.json",
+      "sha256": "5d0bf65b166f6c60f3478398293e1854ddfe5bb9030844c1c1c48ef2e67cfc42",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_article/P2_aggregate_DONE.json",
+      "sha256": "ab436896abcb2e60eb5020c4b6fa33e698c7bfbf404cada3ac347924a7009601",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_article/P3_aggregate_DONE.json",
+      "sha256": "ea146b798733494ac196e7663479c4b512a19714ec1d75a85fc4b272746e70a3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_article/P4_aggregate_DONE.json",
+      "sha256": "2b6d822a3a14185a795ec73862881695b5145891a98ee9bd68ad631aeea273c7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_article/text_DONE.json",
+      "sha256": "afe08af546b27cd1835ce2f6f1f2c81316890ccd66209e03a5312146627ffaeb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_query/P1_aggregate_DONE.json",
+      "sha256": "63c53c5a2a33045ea538d4e3ec8279a6de63f02708453441399cfba9d0fb4d0d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_query/P2_aggregate_DONE.json",
+      "sha256": "0fd69793b88b85c42d59e9d5bedd8a522ebe3cb759ff3d101e6643518d1df850",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_query/P3_aggregate_DONE.json",
+      "sha256": "3e339f218eeab07095571a4d639ab6311def99a7a3cd4663150fae6d3103a3e3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_query/P4_aggregate_DONE.json",
+      "sha256": "ad4955ee3d3b9c87c6f6399c4558ef06d8fe3fcad075f0c02969a04142634080",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/medcpt_query/text_DONE.json",
+      "sha256": "fbee0543d51a9c888c54c3354ea0067d3a359499399f84ca75057e3e2629d26d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/qwen3_0_6b/P1_aggregate_DONE.json",
+      "sha256": "2eb837c757f202cb157aa25955f6ffdfecf6214c2bae607ee4f67f17b103c4d9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/qwen3_0_6b/P2_aggregate_DONE.json",
+      "sha256": "8a0ab94466f3045a83642ecd044d894586f4c720027879e24b82dfe231c4cd0c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/qwen3_0_6b/P3_aggregate_DONE.json",
+      "sha256": "ddbdd5990f71d0725f065db3256ef6d58f3dd7d62c9d0dbcf49efff9ef40249d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/qwen3_0_6b/P4_aggregate_DONE.json",
+      "sha256": "3e97d260b53888ec652f46b6212b7d18ad00cffbeffdc74584c247ef88977784",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/qwen3_0_6b/text_DONE.json",
+      "sha256": "a912460147b5979da01dd09a66b7486c7dfd5fef017837b12eb20963f413ad30",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/sapbert/P1_aggregate_DONE.json",
+      "sha256": "4798bfde176f5ff164d5b22c8cea7ea766f1456e72facfdffe38be373557fa2e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/sapbert/P2_aggregate_DONE.json",
+      "sha256": "0664c6dc39a653d40e750196f7a98c8bd02750eb14acb94ae8039c176bd622d0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/sapbert/P3_aggregate_DONE.json",
+      "sha256": "cea952bef82fee81fad3bf78153052a767db528d48d0e79faa549b6b6e42263a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/sapbert/P4_aggregate_DONE.json",
+      "sha256": "85cb1eb8657a7949ff6b83f213fed599bd157d2af4ea78e9758e1d4195be0870",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/06_alignment_metrics/03_p1_p4_ablation/embeddings/sapbert/text_DONE.json",
+      "sha256": "cbdff616d06c8b9104fc184821e8d97b6082b371d1d2f85e9abcd591e4f373a7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/00_feasibility_audit/WITHIN_CONDITION_CONTEXT_FIELD_VARIATION.tsv",
+      "sha256": "1b7872d15a0d20d7fe0959966120a462e408d74246ec0b36e446bfbbe67e1e6d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/00_feasibility_audit/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "sha256": "7402708a48dd7ab098e4d47debac0ad310bc82465906f8f4f1a6dc6791c61436",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/00_feasibility_audit/WITHIN_CONDITION_CROSS_CONTEXT_FEASIBILITY_MANIFEST.json",
+      "sha256": "d170400a150361f0465193904587d6f4553cd1852871d93dc917de0569087970",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/00_feasibility_audit/WITHIN_CONDITION_CROSS_CONTEXT_GROUPS.tsv",
+      "sha256": "de3402043242b19a30ecc8282761e098f699e6e7a76d9cdfcf469ebd63e91200",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/00_feasibility_audit/WITHIN_CONDITION_CROSS_CONTEXT_PAIRS.tsv.gz",
+      "sha256": "77f505c86946cdd95e79532b3a37cbb92fac46f147c163c6a27e289e27db8732",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/00_feasibility_audit/WITHIN_CONDITION_TEXT_INVARIANCE.tsv",
+      "sha256": "0929d9cae07d698c6fd65fc17a7a610c7350ec4ed9d9c499ca40e5331ccacc07",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/01_pair_authority/CROSS_CONTEXT_PAIR_AUTHORITY_MANIFEST.json",
+      "sha256": "b9fe70932fdbc2e9974d96b1a49968ddb0e4c57e52d469d5f59ea51297edbc65",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_DATASET_SUMMARY.tsv",
+      "sha256": "7402708a48dd7ab098e4d47debac0ad310bc82465906f8f4f1a6dc6791c61436",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_GROUPS.tsv",
+      "sha256": "de3402043242b19a30ecc8282761e098f699e6e7a76d9cdfcf469ebd63e91200",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_CROSS_CONTEXT_PAIRS.tsv.gz",
+      "sha256": "77f505c86946cdd95e79532b3a37cbb92fac46f147c163c6a27e289e27db8732",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/01_pair_authority/WITHIN_CONDITION_TEXT_INVARIANCE.tsv",
+      "sha256": "0929d9cae07d698c6fd65fc17a7a610c7350ec4ed9d9c499ca40e5331ccacc07",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/02_alignment/CROSS_CONTEXT_CONDITION_METRICS.tsv.gz",
+      "sha256": "bc6b20f3bcae5817df5252ba991ddcfd027988692c643994c60c14d461ad24ec",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/02_alignment/CROSS_CONTEXT_DATASET_MODEL_VIEW_SUMMARY.tsv",
+      "sha256": "d30e36516f1a465673e12590573d77cb6ed08c43277d6ac45426742cb8f1d6ad",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/02_alignment/CROSS_CONTEXT_MODEL_MACRO_DESCRIPTIVE.tsv",
+      "sha256": "47b22696ecc547b6c1694872b0766a5cb6cfc871a436e036197012b1d79b3e1e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/02_alignment/CROSS_CONTEXT_P4_MINUS_P2.tsv",
+      "sha256": "b4f9886037186fe7fe9193ff08c49fd7f993a2f1f2a001bea2dde0060e62118a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/02_alignment/CROSS_CONTEXT_PAIR_POOLED_SECONDARY.tsv",
+      "sha256": "0985c1d96d59e1ad930d4234105d4ae876c5de4a5d1618aacb0920a706f4d09e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/02_alignment/WITHIN_CONDITION_CROSS_CONTEXT_ALIGNMENT_MANIFEST.json",
+      "sha256": "05ed375566172c56c32101a514b09f2a9e084968a32c6f8199387e59ecc144a5",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/03_context_only_control/CROSS_CONTEXT_CONTEXT_ONLY_CONDITION_METRICS.tsv.gz",
+      "sha256": "1152443f99ce941d146520a19375cecf6b1e6be34dcd348e0fe09d0ad346d890",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/03_context_only_control/CROSS_CONTEXT_CONTEXT_ONLY_CONTROL_MANIFEST.json",
+      "sha256": "b7005543d6881fd142c1a2c10a3026eeabc928a5460e9b9d24173b6ccfbaa94a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/03_context_only_control/CROSS_CONTEXT_CONTEXT_ONLY_SUMMARY.tsv",
+      "sha256": "1bb0f91df206cdb3368b0695ded4fe4a8f974bcc4d4f53aaaf680615f4055ea7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/03_context_only_control/CROSS_CONTEXT_CONTEXT_ONLY_TEXT_AUTHORITY.tsv.gz",
+      "sha256": "022d6d349fcb37e701e1a8a004c9847088ddf914e5dcf0d7929c05cd8caf58e2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/07_cross_context/03_context_only_control/CROSS_CONTEXT_IDENTITY_CONDITIONING_GAIN.tsv",
+      "sha256": "9830ac9e4cbcfe6e89b34c98b56f3b246f6ba02fdb0fa335968b5b87d5e71d74",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/00_authority/CORRECTED_P5A_ATOM_INDEX.tsv",
+      "sha256": "61eb2eb38e9b263176db6df65234ed5052b76e8a9475c5579a8140f2e2f32e53",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/00_authority/CORRECTED_P5A_COMPONENT_MAPPING_AUDIT.tsv",
+      "sha256": "cc7b6a4f5b3ba8039fd6b5fa0ddf5c9de0263d6578726f66f3d5eba0a26cb34e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/00_authority/CORRECTED_P5A_COMPONENT_PROMPTS.tsv.gz",
+      "sha256": "579d781e4ecea47ea823b8be45fa81151b9fafc14022d1772107c1f9d3b0742b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/00_authority/CORRECTED_P5A_ELIGIBLE_ATOM_COUNT_AUDIT.tsv",
+      "sha256": "66ec7cceeec57622a5a50696b571e1283dacecd277f7496406e4b85489cff74e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/01_embeddings/bge_m3/DONE.json",
+      "sha256": "8043258bf46b41b8795cac385e819474c38f5d41d399dfd41d95caa151067a9a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/01_embeddings/biomedbert/DONE.json",
+      "sha256": "a856e17c4bc62f7af715597f4363977e09a4e53f79682f67ce61c3266bc826ee",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/01_embeddings/medcpt_article/DONE.json",
+      "sha256": "130c2b4e8f1c400ef3678c5cefa6dc14a8b6be71eab31d59457610d379884100",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/01_embeddings/medcpt_query/DONE.json",
+      "sha256": "5f3f1fc12ed278bb48f2a572c82e88e4e6d3e9024a39cf1ff6abe00313f63178",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/01_embeddings/qwen3_0_6b/DONE.json",
+      "sha256": "059c3950727bcbe63ad7d3c012260fb3c26d59741d7b99036242551d7a4d1e06",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/01_embeddings/sapbert/DONE.json",
+      "sha256": "78ff85a0dd7981353c4b1f05b5f19c9259283e2ce3a3076f70281a7448fab3db",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/02_metrics/CORRECTED_P5A_ALIGNMENT_BY_DATASET.tsv",
+      "sha256": "a2a4cd9c5b02add004b91f45a04006ed0a823fb155136c421d37c1b4b0583aaa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/02_metrics/CORRECTED_P5A_DELTA_SUMMARY.tsv",
+      "sha256": "75cdfee0e7a0c6f84f37791379fc6464416b5c603fa27e617c9e95f5281d1338",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/03_corrected_p5a/CORRECTED_P5A_MANIFEST.json",
+      "sha256": "98e8fe2cb82d627447a3a6fb27b836452f84d62e072f1aa428cab1e89ad9eee1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/04_corrected_native_fusion/CORRECTED_NATIVE_FUSION_BY_COMPARISON.tsv",
+      "sha256": "e711dad84bb9e1c18a16555f5c6290b39ed7820861e7cb6dfd7e7cb10018e24f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/04_corrected_native_fusion/CORRECTED_NATIVE_FUSION_MANIFEST.json",
+      "sha256": "bc1add54cbc5f6f9f528ebb4b8c5796953d090aedcde5c781fb683598e9aafc3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/04_corrected_native_fusion/CORRECTED_NATIVE_FUSION_SUMMARY.tsv",
+      "sha256": "0c611190ff730797c78667b063995121851e366df1f901558c027c4fb2ac9665",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/05_paper_conclusion_audit/KNOWLEDGE_NATIVE_PAPER_CONCLUSION_MANIFEST.json",
+      "sha256": "1ffe2fbfd28bc0dc8b3690d5426d7da4a3fd5b61faf7cf92a139554a35e93b99",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/05_paper_conclusion_audit/NATIVE_FUSION_CORRECTED_CONCLUSION.tsv",
+      "sha256": "1f738f451a8fbd90bcf2bd853050c03d6812089dfd00f70cc5b9b8133011f50a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "records/response_correspondence/08_knowledge_native/05_paper_conclusion_audit/P5A_CORRECTED_MODEL_CONCLUSION.tsv",
+      "sha256": "189bb609ddf81e024e7555095194e29f29f04d735b3393f9710c4d8ed1a5b294",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/frozen_macro_reproduction.tsv",
+      "sha256": "c8678b40baeb3e3d8755e7e018fc6f94a3e0b02ff2d6172cbb7cc4cae7545263",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/input_manifest.tsv",
+      "sha256": "bea27fdd73b630ec476fa102de390fc2316c58165ead43701e068a5d996b3cd4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+      "sha256": "47dcdb6890694937ca2e80d7bf9f9a7d16f964c0129b793a6561a6b94c04b0bc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/per_condition_metrics.tsv",
+      "sha256": "1546a94aa3e164c18784ddb19ef935d908fedd6d8c8aad5efe217a3b0dc58223",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/per_gene_metrics.tsv",
+      "sha256": "1ded3be10411592439c227a849cade83e25c712205af7984dbc526ecf0f3c82b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/per_task_metrics.tsv",
+      "sha256": "20c156a37fe5bc5318fbe26297feb742035eeb674ec52dde1f385571c9270c44",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/positive_lambda_rank_invariance.tsv",
+      "sha256": "a01afbef15e5b99fa23059e5f52ec6f6109304df72df2df67f5fcc7269948845",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/precalibration_input_manifest.tsv",
+      "sha256": "d8ef7cfebb5893a756d9541f64b8831358623e1b1e350367775659b52c7545ad",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/protocol.json",
+      "sha256": "cda84473696cb7511368c028e3c5930eae0f4bebfabe913d211c63f8d559ed67",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/selected_lambdas.tsv",
+      "sha256": "2337e1a503441379dd1bf5a23145e03d1eb75a2c657642f1bdb6dd9448019aa2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/source_baseline_reconstruction.tsv",
+      "sha256": "c08c368625619d4da261b82dfad54826607fc213c3820cb32c8b374e53d706c8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/source_calibration_scores.tsv",
+      "sha256": "d6030db8559d072b99f245f34db953c92577667b86e76567c56b98421d55240d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/01_OP3_shrinkage/type_summary.tsv",
+      "sha256": "bb713a292d395616b81a267118552171f4c1bd8db9077773332310d4c58e0187",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/additive_fit_condition_diagnostics.tsv",
+      "sha256": "6cc175556a948663e508bfec211c736152b52342e267af9d935c29b9f39cb016",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/additive_fit_summary.tsv",
+      "sha256": "abe6f94423b36c2c8785e19736ff7e36070b38c9a5d34a7fd294cb0e0f13fca1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/cohort.tsv",
+      "sha256": "84efabe8db2643a05c1d082a7807f368fed0d4a8bbd0cd8bc738d34d158eb8bf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/drug_label_mismatch.tsv",
+      "sha256": "26ab48c15d998f8832208a9a96c5e8300c3a7e5f172aaf43a6ec2d733167346c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/drug_subset_stability.tsv",
+      "sha256": "23ac44b3619c019d12eb0bb5f37801744599a7b49532117233afa97d922011e4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/gene_axis.tsv",
+      "sha256": "f88f13c4f332dca77f9064d4ac8fe0c9bb19bb80a971d3c7abdc559e75938813",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/macro_summary.tsv",
+      "sha256": "9f2b4231b7a77b8dde7a7e40a0bf26b7d1448e36fab6a2c54a0b30b2d24101df",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/per_contrast_rsa.tsv",
+      "sha256": "d13ba4084f9f0f509649965e65f0fee6cc3084054e69ba562bb6d5f4898f9949",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/protocol.json",
+      "sha256": "bf06b6dc48742c6b08b04151376dbf379699b88759836b7cc02035bf664dd229",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/response_interaction_reliability.tsv",
+      "sha256": "7b0d85a7df33e0e7cfacae887163b85c65c06fc666e09b9c7329f2ba9224da86",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/context_insight/02_context_interaction/shift_amplitude.tsv",
+      "sha256": "9b1bfde3db5840d65f502acb769fdc96f0708b9fd81faa2891291d1a65f2c8e0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_anonymous_dose_changes.tsv",
+      "sha256": "a5a94c6d9f0ddd2fefdf0d5156ee69fca299c336c27a6bbd2dc2ea6161626009",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_anonymous_retrieval.tsv",
+      "sha256": "d157fcc38634ae49f96dc9f9bf7a7a1bf522b9d0773bd228846476acea27a845",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_base_metrics.tsv",
+      "sha256": "45dac6fb59c60735816bfb43ca73afe3787e5157e69b14c5667ad59f148703dc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_baseline_readout.tsv",
+      "sha256": "aaf07b3f59b387741c76808606a81568afafbe268e3696d27facc66ae5b4a8c0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_complete_dose_accuracy.tsv",
+      "sha256": "94b95913e64c041131d8ac64bc4119ec24f2366c459f731d1c94f114f4b13b5b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_dose_fold_points.tsv",
+      "sha256": "fa7b09660fb5057e1b27b5dafcc974ee973e54f56ea9d7613ff89cb3dc415318",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_dose_recall.tsv",
+      "sha256": "ab2f2e14d33215d9490493c5f60ec63544dbc60e6a9b42fd6bfa0c166551c770",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s1_entity_retrieval.tsv",
+      "sha256": "bf14f0becef62646190d320a41b0e7a31868d11d0763c21096ef9dd138933716",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s2_baseline_geometry.tsv",
+      "sha256": "fd7d165a1ed8bed4ca89654cdd89f8ac8d633338a81a986f2db4cbb73cdd9249",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s2_global_rsa.tsv",
+      "sha256": "adf9ad7b66c718faa362be16477d9b15c3b9f2718367f0ce6a9674eee530fd5d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s2_local_rsa.tsv",
+      "sha256": "60f9df984b590309725dde48f8bd025daa5f5629c495671b7c23df28fb154d4c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/inherited/s6_jq1_gene.tsv",
+      "sha256": "a3873d903781bdadf3114d62fe89f1a299f796a8056d97fb674750f40e842009",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/classification_macro.tsv",
+      "sha256": "73b0e3329d857115fdc34ec30bc4d1dab67501963709d64f25caa1b3fbe4f6a0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/context_model_views.tsv",
+      "sha256": "75341d3aed5c99d3166acc35554726cf3fc2c7644908dbdfddd9a262a4ae6d21",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/context_only_views.tsv",
+      "sha256": "d8e4051c6260b9819f0dae0ab5e7e76fc052c58bdfbd538ddc18be33461e90f3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/exposure_paired_changes.tsv",
+      "sha256": "13e2ea34630cc3b8e11bb619f1008406759523b70c1385a22d0ab8c04b40632f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/mechanism_geometry.tsv",
+      "sha256": "0b77686cb06a893e68b734c0eaf0a174f370e1fb3e102ea07011f6469317a024",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/mechanism_prediction.tsv",
+      "sha256": "9dd480c85f5d5fe37dd8a2051bb446547d13680e4bcac465471f0770e700994c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/prediction_summary.tsv",
+      "sha256": "1db4dd8a2338932e8b85ae34aa4c1afae3a7d7a06afeef527f4f9de64c746132",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/response_ndcg_matrix.tsv",
+      "sha256": "ca0d716bf85b1ea3cce507c2b61012c3a72d396113d3599ab8b22773e0a2b264",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/response_rsa_matrix.tsv",
+      "sha256": "3dbb5c8eccae85013b459240435fff415ee163fe3be21338e25c7c3f93fd242b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/retrieval_macro.tsv",
+      "sha256": "2d2fcbaf11a540dfc4c93b0e7f17e570150bcda21ef2ee8ea64a354fd2fe0f11",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/sciplex_dose_accuracy.tsv",
+      "sha256": "41418f98796f849822d4decad097431ef6e0614752e1fc0b57877d424644cd6a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/sciplex_identity_retrieval.tsv",
+      "sha256": "7f8570ad278f90ed5cd496f5ada6d833d597c92149af719c722b7fa0aaf4bfbd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/main/task_concordance.tsv",
+      "sha256": "71de76bc9fc7c31828b9d228b6f38c356891f1d2b243a04bbc757eb84d6c4f6f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S2_aggregation_equal.tsv",
+      "sha256": "30666bba730328041a96f01c42d84601450c9714191c80e324e8cc18f41c98bf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S2_aggregation_lodo.tsv",
+      "sha256": "f8767e402c8c6b59a08313e973fd27b4db9a2e9718d41e5f8b2c02ea75c2c2c0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S2_aggregation_weighted.tsv",
+      "sha256": "a453c6b2bce900c848527382fa28c32f94e2806755f20c1f2d470d867814c976",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S2_context_augmentation.tsv",
+      "sha256": "567c29d5db9835c28a90fa626e939d516b923c30b857a7ebf84ae75313ca7897",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S2_replicate_geometry.tsv",
+      "sha256": "b05e321835eceba0ff6cd58fb3c3b33d8a493d796164e7a55a4177e26027eb66",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S2_replicate_neighbour_queries.tsv",
+      "sha256": "e170cb371a1bbb419cd54a618c340b4e03f58cbb665eb0d1c83a651f9bee0e8c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S2_replicate_neighbour_summary.tsv",
+      "sha256": "5dd20006b42705a25b9e0b8f2dd28052ce6722dc6a2fe1ddc738f956027427f6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S3_context_only.tsv",
+      "sha256": "1bb0f91df206cdb3368b0695ded4fe4a8f974bcc4d4f53aaaf680615f4055ea7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S3_context_views.tsv",
+      "sha256": "d30e36516f1a465673e12590573d77cb6ed08c43277d6ac45426742cb8f1d6ad",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S3_identity_gain.tsv",
+      "sha256": "9830ac9e4cbcfe6e89b34c98b56f3b246f6ba02fdb0fa335968b5b87d5e71d74",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_control_global_geometry.tsv",
+      "sha256": "8be6f74e07b4df551cea4e8f504d7dc6937ba7607cf71bde614499e485c352cf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_control_global_prediction.tsv",
+      "sha256": "f5eaf02f9251daf8fc44d4af6f7b8099ab801341718f8fbe465a36d8ca8160f9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_control_length_geometry.tsv",
+      "sha256": "ee62f8a369e8ac0dbc2f2852508509adb293ef33f9ebdeb48c9153f3e3c1fda8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_control_length_prediction.tsv",
+      "sha256": "0022932a205659940bfdc215e28055fcd9d342cac3cd4af4efc3bb07cbc509fb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_knowledge_by_dataset.tsv",
+      "sha256": "a2a4cd9c5b02add004b91f45a04006ed0a823fb155136c421d37c1b4b0583aaa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_mechanism_by_condition.tsv",
+      "sha256": "438249545fa14ffe448da5344c01ab916061ae9c9ac4e6c02033022bd44e8140",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_mechanism_group_changes.tsv",
+      "sha256": "438249545fa14ffe448da5344c01ab916061ae9c9ac4e6c02033022bd44e8140",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_native_prior.tsv",
+      "sha256": "e711dad84bb9e1c18a16555f5c6290b39ed7820861e7cb6dfd7e7cb10018e24f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S4_prediction_gain_plane.tsv",
+      "sha256": "fe8edc60a849b76fcb64ab2826eb9d640a2ce6f3a35d9278c39159d345cf6bbf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S5_baseline_differences.tsv",
+      "sha256": "1716a2b3a1ed375483f2ea6e6c412c5d19d846b6f2dd35a2b648e43fa7361f76",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S5_baseline_l2.tsv",
+      "sha256": "22454ef5c9d88240d681ad2146d9f7c89a3b4b2ef9c8d7cbbd74fd9d61101022",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S5_l2_l3_join.tsv",
+      "sha256": "b31a5aa6d606b1c7a9a8da71ce86a70b51098b167f111929617287c5468e661f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S5_l3_tasks.tsv",
+      "sha256": "fd49eac68675a852f7a2e18031606e4fa2ba6a12002924d3798d7bb9da94553b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S5_loco_folds.tsv",
+      "sha256": "70d78c739abb8eeb9452f2c6d54499c937f82397acdd9c8eff7101846645a841",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S5_loco_macro.tsv",
+      "sha256": "f6b17012019338839297bb4093a5a4a376bf5eafd34132dac51bd17abd76bcaa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S6_state_op3.tsv",
+      "sha256": "dca8b37f6ce25daf508dfb07b85fc989a55414c42040c7edd1b71dd5fe923497",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S6_state_sciplex.tsv",
+      "sha256": "61ba70bcc0eb7aebb6e376b7ebdbf6a9aac830964f282f338d602d0da30eba7f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign_Review_Data",
+      "path": "source_data/supplement/S6_unseen.tsv",
+      "sha256": "655eabf5d65d916680504fac29a524f51d8a4ffcf9a209113fc7ceb2403e6331",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "demo_expected_output/demo_report.json",
+      "sha256": "fa0034368a824baf94f0b930a22d7949c0077d715f306bd46c2668e39300118d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "demo_expected_output/manuscript_results.json",
+      "sha256": "b64d07049f0fe554cab710ac013a6eca7423cb29c1c00802b3a891ebe0b20f6d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "demo_expected_output/manuscript_results.log",
+      "sha256": "4e3f7a40eeb107e45a8d4cf875187ebb3f4b7ad4368b6e7d42b32ca471585c5c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "demo_expected_output/public_tests.log",
+      "sha256": "e6789215731ce720bfc11d19eff4560b05c10a283dbf811770b5206423a26af9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "demo_expected_output/summary_replay.json",
+      "sha256": "0d3959eba4e5c72bbfb762c2304d19f0bc767a11c04aa238376aadba385eb79c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "demo_expected_output/summary_replay.log",
+      "sha256": "0d3959eba4e5c72bbfb762c2304d19f0bc767a11c04aa238376aadba385eb79c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/Figure1_source/README.md",
+      "sha256": "55fe6ff86f4233838a3b78e2a134993b50b5529bd5160a63447d8cdb8cb3939b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/Figure1_source/audit_panel_alignment.py",
+      "sha256": "43958e6b49d897f326ff64e73cbed0bf057e17c06533b5b57d3dededf8111e76",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/Figure1_source/draw_figure1.py",
+      "sha256": "0ab1eb2a27bb3aa9fa209b04d29a061ab75bf1b85c0ee8d4d7916b945a9bd376",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/blacken_s4_axes.py",
+      "sha256": "5f6147ca1437b6861e3379c7e4620ca8408998064e7154bc8877a2732c7c9834",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/compose_figures.py",
+      "sha256": "2295069586deb84dc610956af738082803d4e57f594f04a55a22702bcab027aa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/compose_s5_onepage.py",
+      "sha256": "74430ce543c9b3321a66c24d864ada44102c0821144ae3a31b91c039db2bb85a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/normalize_panel_labels.py",
+      "sha256": "8e4666a69b3bfc3d28adfd6cb896f858904babd2d91975543ed62f3cd621a1bc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/plot_s5_onepage.py",
+      "sha256": "1263a9889f73a94dbf29d9009ad8bb272f2dca45686e295003c2cff0cdcff34a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/qa_tools/audit_panel_alignment.py",
+      "sha256": "43958e6b49d897f326ff64e73cbed0bf057e17c06533b5b57d3dededf8111e76",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/S5_loco_folds.tsv",
+      "sha256": "70d78c739abb8eeb9452f2c6d54499c937f82397acdd9c8eff7101846645a841",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/S6_state_op3.tsv",
+      "sha256": "dca8b37f6ce25daf508dfb07b85fc989a55414c42040c7edd1b71dd5fe923497",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/S6_state_sciplex.tsv",
+      "sha256": "61ba70bcc0eb7aebb6e376b7ebdbf6a9aac830964f282f338d602d0da30eba7f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/S6_unseen.tsv",
+      "sha256": "655eabf5d65d916680504fac29a524f51d8a4ffcf9a209113fc7ceb2403e6331",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/macro_summary.tsv",
+      "sha256": "47dcdb6890694937ca2e80d7bf9f9a7d16f964c0129b793a6561a6b94c04b0bc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/manifest.json",
+      "sha256": "d6a98838998c87e3ef96688e1c73db17c3962c8e1fcb456664e0d827de4a49fc",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/per_task_metrics.tsv",
+      "sha256": "20c156a37fe5bc5318fbe26297feb742035eeb674ec52dde1f385571c9270c44",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/selected_lambdas.tsv",
+      "sha256": "2337e1a503441379dd1bf5a23145e03d1eb75a2c657642f1bdb6dd9448019aa2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/figure_sources/s5_frozen_data/source_calibration_scores.tsv",
+      "sha256": "d6030db8559d072b99f245f34db953c92577667b86e76567c56b98421d55240d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_1.pdf",
+      "sha256": "69d7b3dd02a8641fe9e0ad8ff26a0d46055204b7a28c7795039c60ff07fa3290",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_2.pdf",
+      "sha256": "929edcd655653b4c08b8af4a766e84874d3643f3f5529defb85099a232d1c358",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_S1.pdf",
+      "sha256": "430f0bec28af4c56b58c9297ef48a9c9004a1170f4d4cb4da0f90ba122865419",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_S2.pdf",
+      "sha256": "076837b012faf4027c098ce8dcfe1ad87385022a901da7cdf3fcf21fe9c0332d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_S3.pdf",
+      "sha256": "9f30adf2f6afc0fdfd95abfd458ec1f689498e9aa5fa1ff57d19b9640b2f71fe",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_S4.pdf",
+      "sha256": "bf6a721a8bf35303c97cc069734f68d334f5ab9a274d7f1ffaf2c8c5a47f0ae6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_S5.pdf",
+      "sha256": "49c101d7343f78f245f405dbe706503048194aecf04742ce8d127c697be66c74",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "figure_assets/current_release/original_figure_archive/Figure_S6.pdf",
+      "sha256": "ed61d653a68872e389d0e53da6e3bdf9ab5dc05d71212d4d267073001afe7e39",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/frozen/README.md",
+      "sha256": "87bad8a51783cc8d417ebfdfd4433c477cb46ef464c5f1987f1a3a530fa7693a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/frozen/fine_models/model_snapshot_file_sha256_public.tsv",
+      "sha256": "204fc89c8510b812783835fc2cc148089de4386e9d69dc0482dd7dac5d8ad703",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/frozen/fine_models/model_snapshot_manifest_public.tsv",
+      "sha256": "18299eb9a20387f84d786c753d9410e42d9c3cf8bec2077974d7df52600c451f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/frozen/phase_ab/PHASE_AB_FREEZE_PUBLIC_MANIFEST.json",
+      "sha256": "f2176505289a5f8d006712153f485fad706e42b59b7ce81aa9edd15f644d5fc7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/frozen/result2/configs/result2_dataset_catalog.tsv",
+      "sha256": "1f703a2753ffabf8690f9422343b67e307dfb92f4ba31c3591892fd686f74b93",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/frozen/result2/configs/result2_effect_cache_config.yaml",
+      "sha256": "65a4a157a03e484996765261ffff3d7491ff78dd9935ae56a58c7990b4b86596",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/mechanism_controls/mechanism_length_balanced/PUBLIC_TEXT_TRANSFORM.json",
+      "sha256": "9a3337fea9ac46d59b28c349f567d64abde1cd1896803785e71deaa8bb2af215",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/mechanism_controls/mechanism_length_balanced/length_balanced_permutation_manifest_public.tsv",
+      "sha256": "df0e97f38a0ef59b3bde5a0ee889c800e5c41136b3b9b5d471f68168feb8f683",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/mechanism_controls/mechanism_length_balanced/length_balanced_permutation_quality.tsv",
+      "sha256": "3b66c6ed0a4f5b6da932bd79653187e0e8b9b933e54a17d01dea6f9d9309b36b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/mechanism_controls/mechanism_length_balanced/mechanism_corpus_public.tsv",
+      "sha256": "55f6dab958d69c74b526616f91bac5c0f2d39b56ceb72ef81ea770bfd45444fe",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "inputs/mechanism_controls/mechanism_length_balanced/preflight_audit.json",
+      "sha256": "1fba17d6ef219620736ac26a5a2bd57f9f100353bc208c0d4c00f1f0f1af7dca",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/baseline_geometry/BASELINE_PRODUCER_RECOVERY_AUDIT.json",
+      "sha256": "403c7e6754f3dd20978929725a3d435b5b0b750a526f441f5a72f10eb17a2679",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/matched_prediction/execution_seal_public.json",
+      "sha256": "69089a6bb09f39ebb65e4d8fa48231848263936d322e2ff05dac12ea8e5aa91a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/matched_prediction/frozen_config_public.json",
+      "sha256": "d166028715fe01376055cccea22789447ab1ed896d8f7071df745af8d372965c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/matched_prediction/input_manifest_public.json",
+      "sha256": "95790348eb0222476066c7c0e7906b689c01edc82d40cd754f167a7e6a7efb60",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/matched_prediction/output_manifest.json",
+      "sha256": "ad98d46d949f724d6cdbbe5a255b4ff9be4c6adc4365ffd94fae90fb1080c416",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/e08/run_e08_prediction.py",
+      "sha256": "94a5b71c8bfe73e37c67cfad76432514047ec4c897175f86088ea0238e125ad9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/fine_code/effect_alignment_metrics.py",
+      "sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/fine_code/encode_clean_views.py",
+      "sha256": "8bb2df4b1774338f89d74015d2d8b07a9a50344215431179aba30b09d5ecf409",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/fine_code/encode_clean_views_v2.py",
+      "sha256": "b53a24f201f85227b4c91c6553b6742e2fb50d51392ea79da83bdb4b9c35b7b0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/fine_code/landmark_decoder.py",
+      "sha256": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/fine_code/run_effect_alignment_v1.py",
+      "sha256": "cf802067764510e41390e5b2c74ea9fe2c9c4f2d481f1e45767f01ed4c4841d3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/fine_code/run_information_fidelity_v1.py",
+      "sha256": "9532ec8d0e80eb3471ebb71b5254763a1b5742bb2b862741ec14b2cbc920a660",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/native_snapshots/matched_prediction/run_matched_prediction.py",
+      "sha256": "9237155f6b85dbbb5fc96ea026e05444f7bb6dea32afc6a6850c568d451553cb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "provenance/public_source_bindings.json",
+      "sha256": "664e675f0f708ab71b4cd47c91d0538b440371618e70c301fd3d57955fb90942",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context/patch_bgem3_p4_context.py",
+      "sha256": "48354f96994cff5ae9a54459a2eb0f6047e76db48b46bf93c36256c6bed2ef6f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context/preprocess_embedding_bgem3_p4_context_instance.py",
+      "sha256": "dceb6851609c839680157ed5d55ca0042d02c446cf92d8cf507eccfe7d4d8937",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context_insight/README.md",
+      "sha256": "c3316c40ef84705d82dece0b8beec21cde1d7784ec0b92e7b5ead6a6df217a59",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context_insight/context_interaction.py",
+      "sha256": "af6fa1ca00d83cd5dc1ae5ef15df3b77041e6ac5f91df5a17c832dd8ad019592",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context_insight/op3_shrinkage.py",
+      "sha256": "ec633962ee3479390bf952c38942a33dccf2c5d2bd953d2085e1411fbcba191d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context_insight/run_all.py",
+      "sha256": "ec0a72d925b955d893fe5de667cb896cdf597a100ebe788ee7e3fb34e9762f14",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context_insight/sciplex_cache.py",
+      "sha256": "54e76783b72b581bff7be9daf1bc2b468675b6eee483016512dec41df0b9788a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/context_retention/context_retention_pipeline.py",
+      "sha256": "eaad685c0f4bbe4207dcf92aaff150a8f4a0f6cbb45a665a0a0f58dff026031c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/downstream/task_concordance/README.md",
+      "sha256": "1ef75c1d41430965a31273a1af7845ecfd354fd401b66c3d79b4d3c0119e5b67",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/downstream/task_concordance/run_op3_task_level_concordance.py",
+      "sha256": "4e1813afae881f2ea8e2923637d51b0eeb3416a7ef6033bc9f4454a2c5138c7b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/build_kaggle_atomic_effects.py",
+      "sha256": "23e799954fe6fd766c77586742136c996763dbcf7c2ee92b31c415a83aaa25ab",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/build_kaggle_morgan.py",
+      "sha256": "aaf1ae3607d60d106d17b8c146b8e85782fe24bef471a972d24ff100561b34d7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/build_local_response_display.py",
+      "sha256": "804912ffa7446c2c16532fe1355c061eb2e9a8e6190ed6c892a6e92147f7f171",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/build_morgan_prior.py",
+      "sha256": "c39488742959b9e554b09cd68b3ca6d2a7eb38080977e14f714005020fa33a9d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/build_sciplex_atomic_effects.py",
+      "sha256": "10483ac93d98c8ef4d703c711ef5eafdd05e10f6152d0a6926ebeb98f046e21b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/effect_alignment_metrics.py",
+      "sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/encode_clean_views_additional.py",
+      "sha256": "25c1e7677542c6c40b36e729898c1ca15e3bb74f9790ccea37e4537ea4e0ae2c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/encode_clean_views_anonymous.py",
+      "sha256": "cdb080b7a713cd648b7e637507b82e17a342477c73ca96cbb32545796b30b1d8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/encode_clean_views_primary.py",
+      "sha256": "590df1d77a9f6de589653ea31595acb6b008e3daa76a4a06a728b12bf1f772c7",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/encode_knowledge_views.py",
+      "sha256": "bb897d45cd06f5a0b86d3249c2fbfe197c752a9bed7031e9fca27b30931578d8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/inspect_sciplex_expression_sample.py",
+      "sha256": "f37364a4b01d7b7450d7a64f05dad674c1dfe906984ee1497b307ba5726d29e0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/landmark_decoder.py",
+      "sha256": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/prediction_metrics.py",
+      "sha256": "690d8d09711db134e9747c25517fd66d8d1d5454253613409905262844b56b75",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/prepare_clean_views.py",
+      "sha256": "ffa6186bc8299514c4e6eeb3f8ffa741ddc8d142c01095813590e8ae48677ef2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/prepare_encode_kaggle_clean_views.py",
+      "sha256": "63507499a6a8b537d51378a1a560ce8229345a22f9dcc82768c0b7ab2f4e3dcf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/prepare_kaggle_atomic_metadata.py",
+      "sha256": "f36c21f1388d59200ee39c80d6b68e2e895312d5fcfbde6613fe2faa45864820",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/prepare_kaggle_task_support.py",
+      "sha256": "bd1403488e3563dcc41d3a518b71e06666d5f7ed24671a1cf07f48bd1c9bf59f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/prepare_knowledge_inputs.py",
+      "sha256": "821907d26aa0eb9b316ccd40cc65fa79d1061897e17d7d4677f943d6ef78e792",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/prepare_sciplex_metadata.py",
+      "sha256": "149210e8497c9558f5c62d07a9fdd5abbc5cdf42cf31da75cf12feb351efe829",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/public_source_bindings.py",
+      "sha256": "dd45a8afec34ac29fbc00f945d8092f7affb9ffdf8a5abc530deb9ee6c07d6e6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_anonymous_e01_e02.py",
+      "sha256": "b35717d153be9e8bd542b9bea7968c7290f97eb4abc63991a57d6c704e1c0793",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_effect_alignment.py",
+      "sha256": "cf802067764510e41390e5b2c74ea9fe2c9c4f2d481f1e45767f01ed4c4841d3",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_information_fidelity.py",
+      "sha256": "d3ba5ea7519360c876e09c9ac6e60c7d0bc763e757425f0190c94a31636fdb07",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_kaggle_prediction.py",
+      "sha256": "4405f6e2cee7f000be7127a122557d5e15f97098f8334227747b50e4ee45c5fa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_knowledge_alignment.py",
+      "sha256": "8484ff3e2727ea08ee3712843185a1ad59005262ab05dda4eb6f6dc2d3a53279",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_response_diagnostics.py",
+      "sha256": "108421cca1da1ef97f015ba2993526945347e5c50e6b4630bae4f7d7aeccfa03",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_sciplex_minimal_context_controls.py",
+      "sha256": "a49d53e60b1e24d11fbed3316163ae297ae0d2d8976087ee20ee498e9b5294fa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_sciplex_prediction.py",
+      "sha256": "5f357ff6cb0f1899f57647aeb92fe4d4119ca736437aad7fcf87abe9a55ee391",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_sciplex_prediction_reference.py",
+      "sha256": "a4d21d6c0999fcf237cbddbcb860e365ba6f94ae812ae7125c602952913c7487",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/run_sciplex_unseen_entity.py",
+      "sha256": "083e81b01b5ab1fcd46c4e62aa5ed64d061dbdc701a89de7927f1441a55b2566",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/code/verify_sciplex_sources.py",
+      "sha256": "811e27bf8778f86aff36a00cca8ca27efab3824e0edf37672b462cb424976501",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/anonymous_e01_e02.json",
+      "sha256": "99a9cccaa066a2533b2bb4bd26e29c30be2a5a7adf195bd4dde6bdcfefc2e88b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/effect_alignment.json",
+      "sha256": "fec2fd937848e3ca589ed9a040bc4cb8d261215892db452fd2fce077e4e2e3b0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/effect_prediction.json",
+      "sha256": "83dab3b08d404870a90eaa244a0fc8e12ef13a8c72e92f9e75f4a59efe6cad26",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/encoding.json",
+      "sha256": "6803fa48451b71e095e107ea6100788c9fd188f5329628e1f8aee021494c77c1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/encoding_additional_four.json",
+      "sha256": "daa04dafa8b27274bd7556e76bbb78cb0514b45e73f91d6a8a77f9a3e448cdd4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/encoding_anonymous.json",
+      "sha256": "e688dc024d3de7c918e46a0d91e02062980424ec7fd49cb055584fa50f3d9f50",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/information_fidelity.json",
+      "sha256": "1ffd9761f4f4973747eb6587f3148ecb81e82af8147912cc8c26b6ac27d91537",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/kaggle_effects.json",
+      "sha256": "95ccd53473bde8566b0677f7b404dbdcae03fa8768a3305303a9ea957e14b575",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/kaggle_encoding.json",
+      "sha256": "41ecd5a6a1a6ce263ce55ffd7f29faccec541b12d5572be92dad4af584d16011",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/kaggle_independent_study_contract.json",
+      "sha256": "e3b8635d1ab2cf0303a7d237dccde07b25556abf5f52cfbe7d127858ce063e1e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/kaggle_prediction.json",
+      "sha256": "994915c8faf8c5c5d62a0d8fd036c9794e2304d591c57979e970595be28a3bd4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/knowledge_admission.json",
+      "sha256": "0f574b3f04fbaedbb38abbac8c3f6a739750d4011c205504ce83e0e8f0c6aae4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/knowledge_alignment.json",
+      "sha256": "3f84b67abc7d4b0efbb5d32286116c2ad0f114b5da7bdc51e0564fd5fe854f56",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/knowledge_encoding.json",
+      "sha256": "4de0133f258a48058a0fc40f1bb9fc4ff848a5cf9b72c559714d13980910934b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/local_response_display.json",
+      "sha256": "28c80e6c89f3f74aaebf73a35c22142bb0f76aeee8839d045eb8fd25f1a4f955",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/minimal_context_controls.json",
+      "sha256": "a8a6de4e7479c184a08a5f5713c3b28649ac7d304b1bbcad7a900dac0e4e33eb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/prediction.json",
+      "sha256": "2e043bf6f8f932c51a22d0fd0cd7e5cfd0d5ab9328b070df7c43e71b6c9ed0fd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/prediction_six_encoder.json",
+      "sha256": "b2293a99931e16c612a1d10990ca65a3554e89bc01e5ff1d62bb8aca9942533a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/response_diagnostics.json",
+      "sha256": "86466e4b30a85fa330a5d8b41d02313b05e9e86d20233bba9ce85f45c2c7ebaf",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/stage1_contract.json",
+      "sha256": "d8c2acfd7fe7a1dd3ddd582769c4dd2f575fe85abb3918072984399758d10b91",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/configs/unseen_entity.json",
+      "sha256": "e98249d5abaccad3b33688b61364c5a0c3a7c7aca8f5bd7d47f34eed8735b39a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/experiments/matched_prediction/config.json",
+      "sha256": "de9e9db339cfa9bab543137f23de3a678b2afdc8e5cebf9bd700d128ccf05536",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/extensions/matched_prediction/OUTPUT_SCHEMA.md",
+      "sha256": "d6efbbbd1eb2185c4e9c0c831028cfcc9f41058c1dfad50e34b2ae99f1db88d6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/extensions/matched_prediction/run_matched_prediction.py",
+      "sha256": "bbf782d82cb3c7e6fc393621f50eb0a0b66ec9d69401659253c8d2884f6b4482",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/extensions/matched_prediction/test_matched_prediction.py",
+      "sha256": "9cf826216898a6ee9e4c583540a464b844a2c45e6cbca2d86105a51fc2b576ae",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/reports/matched_prediction_design_review.md",
+      "sha256": "aab906955b26f5638e2ab30505958ad67cde1b29f02cacdefd2fd5fcb6757002",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/tests/test_kaggle_clean_encoding.py",
+      "sha256": "2c227645ea63a8599d175a01d19c98dde18e6285a6581d0a29bfa0294084fc7b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/tests/test_kaggle_prediction.py",
+      "sha256": "4f7d3c5a22bd318d9eda750e81162fc70bd53f46165a53efdb4bc635e120e06c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/tests/test_knowledge_encoding_v1.py",
+      "sha256": "7b33424234040ae5360fe5933e35a5a4f052a36e45bb0c9f772ac65965e268ca",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/fine/tests/test_minimal_context_controls.py",
+      "sha256": "d3d4875b32d651ae961f13bfd168b9d5b48813aa68f12263ccc93d130add2264",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_baseline_geometry/FIGURE_CONTRACT.md",
+      "sha256": "03eb5079f9dcff99596d8a1e7bb6cf253741108903318f23ca1179b437a5553b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_baseline_geometry/README.md",
+      "sha256": "98d3b50e03a1ae5d1e8ba51416e0ab76844184658c890da35159c2192cc76df8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_baseline_geometry/compute_baseline_geometry.py",
+      "sha256": "f5eecd7d0adc8238778afe4cc505051805a1b79386d9c7402a4ae740b7004949",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_baseline_geometry/frozen_geometry.py",
+      "sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_baseline_geometry/independent_qa.py",
+      "sha256": "2d63f2fca95dc92dd1d766434836bf96069762c109bcd9300162ec035284a546",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/evidence/BUILD_VALIDATION.json",
+      "sha256": "1d46045d21072224dece102f8245bd3b700b9e9241de0f24ed4405cfbe1c3925",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/evidence/CAPTURE_STATUS.json",
+      "sha256": "8dc13062ccdc59ae95667b84f315472c5886be5c8410f907556269bd0fbae5be",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/common.py",
+      "sha256": "7c83663de1eedbe86ad931dd7882501ced2a8846dfbeb0cda97df077935765d8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/fixtures.py",
+      "sha256": "30e9a35485223d855aed2e774942edf42b9815f19fe758877cbad5c4768dbc9c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/frozen_geometry.py",
+      "sha256": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/frozen_prediction.py",
+      "sha256": "690d8d09711db134e9747c25517fd66d8d1d5454253613409905262844b56b75",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/independent.py",
+      "sha256": "9ab7204534a12f4577f5ab6afed2224f108604eea3c22e6818bdf989b53cf685",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/pins.json",
+      "sha256": "dc2eeebdf079c61cd5f3c7a0a8c7c6da16c06bd7035e44dfaa96cde0db04d0eb",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/producer.py",
+      "sha256": "5a9b55e13f96a0a13679d05bf3af0b2d761afa03d58b9b90e79e7bb89010335f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/report.py",
+      "sha256": "b8176cab6310b34cd52d3e808fa72c7ce410a608658c5d2513909260fba27b4f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/kaggle_matched/code/prediction_app/runtime.py",
+      "sha256": "ecb582b072ecdea740387087914c8cc43b30a56a744a5a4af6dec1e0ca9fc051",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/matched_readout/EXECUTION_CONTRACT.md",
+      "sha256": "5282e4d638bbd7ad0ff92aef22644f6777853a2ab0550b307b48483fede7a19b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/matched_readout/code/run_r1.py",
+      "sha256": "954173b1904fd92d632d13fda8111408f69b921b1904eea068febeb3f7e0352e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/matched_readout/code/summarize_r1.py",
+      "sha256": "1ae2c3fb7925d57fd890397ed71786c8761bfec14e2051775c91908cc590e10c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/matched_readout/execution_contract.json",
+      "sha256": "197aee14a1b9731fb9809e114c0df1e183e5ca3951ea4621c258427c815bf48d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/matched_readout/qa/check_r1_independent.py",
+      "sha256": "e0ce49f0383a01f6c4f779beb4c01ede32acf286939d333533a579834159501c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/repeat_reference/EXECUTION_CONTRACT.md",
+      "sha256": "0411bbdd852a8153df5b1e89fed59704830c072e10417b483dbf7579d06502da",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/repeat_reference/code/run_r2.py",
+      "sha256": "cdfb89bb63b4b2aa6c5e99411ba7f55bc755eaa1a71e5e1db4b9e7a8a5ab4605",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/repeat_reference/execution_contract.json",
+      "sha256": "e51fa2864df1d88248ff2b5c8c4c7333a8931f45014961f61567643349b225a4",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/paper/repeat_reference/qa/check_r2_independent.py",
+      "sha256": "22053d977cf1500152fd650f0c5e7c1b5f9a301ba02a862699d652bf0329910c",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/alignment/run_corrected_p1_p4_ablation.py",
+      "sha256": "2b6628e6fe8aa5b2960d4102d834c4df15a10565a3f6d97cc5b4495390237107",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/alignment/run_cross_context_context_only_control.py",
+      "sha256": "b3f27af68f5dea43e16ccb6b081170c4ec65237000bc92e1dc2fb8dfd8823faa",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/alignment/run_primary_paper_closure.py",
+      "sha256": "1dbe15fb32db451f3667ae4d01fe87f1af474a5571946a6b979800193ab130ff",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/alignment/run_text_response_alignment_metrics.py",
+      "sha256": "9fd9e688dc7a1219db17657ce424b5207dc587d1ed452d286f4a361b644c3b16",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/alignment/run_within_condition_cross_context_alignment.py",
+      "sha256": "ae0dcb8c5b0f24012ab6fe4e0d55db0c49c94fab0b4cf201a5a591c2edeb0495",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/knowledge_native/run_corrected_native_fusion.py",
+      "sha256": "06f9d9a68ef709dd2918bcbb7ddf61c3a10cd024e1b2ebe9154afb90ffa30e13",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/knowledge_native/run_corrected_p5a.py",
+      "sha256": "a51e987abccb81153f9483c5cd5b8f6b6b4285964f6ab5827008335fd5987b98",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/response_geometry/preflight_measured_response_effect.py",
+      "sha256": "46e04172444f91ee96f197e42ae718c7567da1736c2a15e1c642074c75be51ec",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/response_geometry/run_measured_response_effect_directh5.py",
+      "sha256": "a98d2f0d2e7dd76ee6293c264383a8054293fa484db544f2f4b6f34e3bdcad8d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/response_geometry/run_response_similarity.py",
+      "sha256": "b16d535f19985178c34cf2d4579d1b1bda018e135e97d3763b9b6c50313cab0f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/response_correspondence/text_representation/run_response_aligned_text_embedding.py",
+      "sha256": "d034e660858eb0e902e366afb42c51e1e1abc39ceefeb3481cfaa90806f3cfa6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/aggregation_sensitivity/README.md",
+      "sha256": "e4ca16935c3e9730bc5ef3488647978d470306f093e067626cf38a385fc4917a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/aggregation_sensitivity/run_aggregation_sensitivity.py",
+      "sha256": "dba5f0d8ed701270401dfa0a87ec9f7a667e6a49f015fdb4d26d69a8a4d8fa61",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/mechanism_length_balanced_control/README.md",
+      "sha256": "84e897f309a0137658e0a0de262cb5ded6e5d0be5e47b31bb02b44a77444d6b9",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/mechanism_length_balanced_control/generate_length_balanced_derangements.py",
+      "sha256": "61e2561aadcadb22fff67c92111bdbd249a438663d89ccc758338691091c9946",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/mechanism_length_balanced_control/mechanism_length_balanced_control.py",
+      "sha256": "41db714530f4573611948f4b5795c08a4f688e435aa34575f832fbc20b21b1c1",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/mechanism_shuffled_control/README.md",
+      "sha256": "0f3dbe2b180ec817690a809588697101b1179e0b64c323d9c51e7923ccb1f7b6",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/mechanism_shuffled_control/mechanism_shuffled_control.py",
+      "sha256": "9a7fef149d6149aa39485bdc94c667a504b3e00fce5627b4b61a22df2e813ca8",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/robustness/mechanism_shuffled_control/worker.sh",
+      "sha256": "d8d541272fefa035a3cd9d55d924a4c2dd504cb129a762476058717687f8adbe",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/vendor/result_helpers/__init__.py",
+      "sha256": "f3d082da5e41283b96fc05825fb2041a3b570ea11617c35d43c785272f91e8dd",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "src/vendor/result_helpers/similarity.py",
+      "sha256": "b611e3fd1737ffcb0055602d1d215d2ce124a0d12d3dce42bef8e1aad17ae697",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tests/test_analysis_only_release.py",
+      "sha256": "3ffadb10a06265da407f22f0745c5fc9086a33426961e11c41c168229fa27135",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tests/test_generator_authority.py",
+      "sha256": "538c48f4d4b53dc272344493c7659f21415b1689b4a17d4501a2eeb54499400b",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tests/test_metric_contracts.py",
+      "sha256": "caad4164feb60e6bc71a28d56432c33546cfc30bb62167028c40cf95c74db4b0",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tests/test_public_config_contracts.py",
+      "sha256": "7d2fcf1c6ab996d0cf8b81f320626ff3ba2f73b3ecbb702b7b2fff95bfe5613d",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tests/test_public_source_bindings.py",
+      "sha256": "e67adccdedba0e64ed5c73dc4c5d823b7ddcf10859e0c19770ef324b56dceb81",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tools/configure.py",
+      "sha256": "409d94a5894fae6804bf27c63c504238c34cd5481238d252aa8c8a29977b689f",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tools/preflight_inputs.py",
+      "sha256": "13fe98392ffdbef5f1a0b632b3b6b1d486f3cf4395593fa523b42cef77aefc9e",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tools/rebuild_merged_pdf.py",
+      "sha256": "933ac6a6364e18fb7090221acccc099710a03c9bd885c9ed0d5eee6bffc37a0a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tools/verify_current_bundle.py",
+      "sha256": "3b2eafee7f047254012adf8cad87bf6b6cb9357c36900d77d7aa33ed604a854a",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tools/verify_manuscript_results.py",
+      "sha256": "5a33394f6c20baf6e168da6f923a02fdb0c0bc7e5b527571980ce2b1bd773bd2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tools/verify_release.py",
+      "sha256": "78191dc55d8e78c9a01a07e3417c6501611c4913141812a8235e54a6b32694a2",
+      "unchanged": true
+    },
+    {
+      "archive_root": "PerturbContextAlign",
+      "path": "tools/verify_summary_derivations.py",
+      "sha256": "5028581b71ee6e9d8d7c62ffb6f6d0273185693b974dceac12b0710d2c72096e",
+      "unchanged": true
+    }
+  ]
+}

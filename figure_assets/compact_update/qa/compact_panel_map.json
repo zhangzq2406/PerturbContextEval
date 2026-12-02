@@ -1,0 +1,113 @@
+[
+  {
+    "figure": "Figure_2",
+    "panel": "a",
+    "content": "Centered context-shift RSA and 500 synchronized mismatches",
+    "source": "sources/02_context_interaction/macro_summary.tsv; drug_label_mismatch.tsv"
+  },
+  {
+    "figure": "Figure_2",
+    "panel": "b",
+    "content": "Within-space residual/raw context-shift energy fraction",
+    "source": "sources/02_context_interaction/shift_amplitude.tsv"
+  },
+  {
+    "figure": "Figure_2",
+    "panel": "c",
+    "content": "MAE-DrugOrder with source-only SameDrug shrinkage",
+    "source": "sources/01_OP3_shrinkage/macro_summary.tsv"
+  },
+  {
+    "figure": "Figure_2",
+    "panel": "d",
+    "content": "Per-task best text/constant MAE minus shrunk SameDrug MAE",
+    "source": "sources/01_OP3_shrinkage/per_task_metrics.tsv"
+  },
+  {
+    "figure": "Figure_S3",
+    "panel": "a",
+    "content": "Full context deltaRSA and delta-nearest-context gain",
+    "source": "input/FigS3c.pdf",
+    "input_sha256": "5aeb46b9b9232839899d19c9fda3ccbc132401f690d8890267912376892cd226"
+  },
+  {
+    "figure": "Figure_S3",
+    "panel": "b",
+    "content": "Residual RSA across contrasts and separate response-repeat diagnostic",
+    "source": "sources/02_context_interaction/per_contrast_rsa.tsv; response_interaction_reliability.tsv"
+  },
+  {
+    "figure": "Figure_S3",
+    "panel": "c",
+    "content": "Full cohort, subset empirical 5-95 ranges and normalized text-only additive reference",
+    "source": "sources/02_context_interaction/macro_summary.tsv; drug_subset_stability.tsv"
+  },
+  {
+    "figure": "Figure_S4",
+    "panel": "a",
+    "content": "Mechanism alignment",
+    "source": "input/legacy_panels/main/panels/Fig2a/Fig2a.pdf",
+    "input_sha256": "457394831e2a2fa428d0d7b8ce199c0eb75da5ada00daa3781bf431f332c0a95"
+  },
+  {
+    "figure": "Figure_S4",
+    "panel": "b",
+    "content": "Mechanism prediction",
+    "source": "input/legacy_panels/main/panels/Fig2b/Fig2b.pdf",
+    "input_sha256": "f55c9ee8cb1cccb744837c0d8fd500f95727bdce2aeb8dbfc87fb9a8f74ce2c3"
+  },
+  {
+    "figure": "Figure_S4",
+    "panel": "c",
+    "content": "Eight dataset knowledge text",
+    "source": "input/legacy_panels/supplement/panels/FigS4a/FigS4a.pdf",
+    "input_sha256": "ca147d8498b3076313bd397a9a45f052db0fd7e0b9ec15ea992ddbde512b3f19"
+  },
+  {
+    "figure": "Figure_S4",
+    "panel": "d",
+    "content": "33 prior comparisons",
+    "source": "input/legacy_panels/supplement/panels/FigS4b/FigS4b.pdf",
+    "input_sha256": "7c2b3ac073854e835eb73e2bd6ca23627a39ce88768d2d76bbeff2a4ac17a330"
+  },
+  {
+    "figure": "Figure_S5",
+    "panel": "a",
+    "content": "Source-only reciprocal calibration: NK/CD4 subaxes",
+    "source": "sources/01_OP3_shrinkage/source_calibration_scores.tsv; selected_lambdas.tsv"
+  },
+  {
+    "figure": "Figure_S5",
+    "panel": "b",
+    "content": "Across-drug SD ratio: 14 methods, six tasks and macro",
+    "source": "sources/01_OP3_shrinkage/per_task_metrics.tsv; macro_summary.tsv"
+  },
+  {
+    "figure": "Figure_S5",
+    "panel": "c",
+    "content": "Alignment-endpoint concordance",
+    "source": "input/Fig2d.pdf",
+    "input_sha256": "66bef40547be46d693c82a053aa4b60bbd62bb2165b80f9683ad31b363f5f64f"
+  },
+  {
+    "figure": "Figure_S6",
+    "panel": "a",
+    "content": "LOCO prediction",
+    "source": "input/legacy_panels/supplement/panels/FigS5c/FigS5c.pdf",
+    "input_sha256": "d184cacc7dba1c4a930de496dfd6b7d50c7be3ec599ea881544ac7ddf3797494"
+  },
+  {
+    "figure": "Figure_S6",
+    "panel": "b",
+    "content": "Unseen drug/drug-by-cell-line holdouts",
+    "source": "input/legacy_panels/supplement/panels/FigS6a/FigS6a.pdf",
+    "input_sha256": "8a15c26f25578471535c7b8c30a045db3fbfc60207343dffa94fba52aa0f11a5"
+  },
+  {
+    "figure": "Figure_S6",
+    "panel": "c",
+    "content": "Unperturbed control-state ablation",
+    "source": "input/legacy_panels/supplement/panels/FigS6b/FigS6b.pdf",
+    "input_sha256": "02f30c4c0cb1f547b01096b5737e2cd66d54de1d096a78aa74a85312e62d9d4a"
+  }
+]

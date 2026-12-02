@@ -1,0 +1,1985 @@
+{
+  "status": "PASS_EXPORTED_TABLE_ARITHMETIC_AND_RECORDED_LINEAGE_REVIEW",
+  "created_utc": "2026-10-09T22:34:24.716202+00:00",
+  "scope": "Independent read-only audit; no producer module imported, no arrays rerun, no new biological experiment",
+  "input_root": "<WORKSPACE_ROOT>/work/insight_results/02_context_interaction",
+  "n_checks": 186,
+  "checks": [
+    {
+      "check": "fixed protocol 187 drugs, 1uM/24h, P4/source_name, 2099 genes",
+      "status": "PASS"
+    },
+    {
+      "check": "protocol specifies 500 synchronized mismatches,100 no-replacement subsets of150",
+      "status": "PASS"
+    },
+    {
+      "check": "table cardinalities",
+      "status": "PASS"
+    },
+    {
+      "check": "unique model-contrast grid",
+      "status": "PASS"
+    },
+    {
+      "check": "mismatch unique500x6x3 and subset unique100x6",
+      "status": "PASS"
+    },
+    {
+      "check": "RSA entries finite and valid, drug/pair count frozen, pair nonindependence preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "per-contrast observed-minus-reference",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: residual_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: additive_reference_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: observed_minus_additive_reference",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: mismatch_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: mismatch_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: observed_minus_mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: mismatch_descriptive_fraction_at_or_above_observed",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: subset_stability_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: subset_stability_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: n_valid_subsets",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: n_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3: n_additive_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: residual_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: additive_reference_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: observed_minus_additive_reference",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: mismatch_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: mismatch_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: observed_minus_mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: mismatch_descriptive_fraction_at_or_above_observed",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: subset_stability_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: subset_stability_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: n_valid_subsets",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: n_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert: n_additive_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: residual_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: additive_reference_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: observed_minus_additive_reference",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: observed_minus_mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_descriptive_fraction_at_or_above_observed",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: subset_stability_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: subset_stability_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: n_valid_subsets",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: n_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b: n_additive_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: residual_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: additive_reference_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: observed_minus_additive_reference",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: mismatch_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: mismatch_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: observed_minus_mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: mismatch_descriptive_fraction_at_or_above_observed",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: subset_stability_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: subset_stability_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: n_valid_subsets",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: n_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert: n_additive_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: residual_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: additive_reference_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: observed_minus_additive_reference",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: mismatch_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: mismatch_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: observed_minus_mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: mismatch_descriptive_fraction_at_or_above_observed",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: subset_stability_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: subset_stability_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: n_valid_subsets",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: n_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article: n_additive_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: residual_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: additive_reference_rsa_mean_three",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: observed_minus_additive_reference",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: mismatch_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: mismatch_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: observed_minus_mismatch_mean",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: mismatch_descriptive_fraction_at_or_above_observed",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: subset_stability_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: subset_stability_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: n_valid_subsets",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: n_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query: n_additive_contrasts_valid",
+      "status": "PASS"
+    },
+    {
+      "check": "all subset records use150 drugs and have finite macroRSA",
+      "status": "PASS"
+    },
+    {
+      "check": "all macro valid3 contrasts and valid100 subsets",
+      "status": "PASS"
+    },
+    {
+      "check": "amplitude complete15x3 grid, no nearzero vectors",
+      "status": "PASS"
+    },
+    {
+      "check": "residual/raw energy ratios",
+      "status": "PASS"
+    },
+    {
+      "check": "residual trace = n*rms_norm^2",
+      "status": "PASS"
+    },
+    {
+      "check": "within-space centered energy bounded by raw energy",
+      "status": "PASS"
+    },
+    {
+      "check": "repeat reliability fixed3 backgrounds with187x2099",
+      "status": "PASS"
+    },
+    {
+      "check": "fit diagnostics complete6x187x3, no fitted raw zero, scales not at lower",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: mean_scale",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: scale_min",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: scale_max",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: scale_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: scale_median",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: scale_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: mean_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: max_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fit: mean_unit_chord_error",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 angle-to-chord identity",
+      "status": "PASS"
+    },
+    {
+      "check": "bge_m3 fitted raw norm above fixed threshold",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: mean_scale",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: scale_min",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: scale_max",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: scale_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: scale_median",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: scale_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: mean_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: max_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fit: mean_unit_chord_error",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert angle-to-chord identity",
+      "status": "PASS"
+    },
+    {
+      "check": "sapbert fitted raw norm above fixed threshold",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: mean_scale",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_min",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_max",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_median",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: mean_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: max_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fit: mean_unit_chord_error",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b angle-to-chord identity",
+      "status": "PASS"
+    },
+    {
+      "check": "qwen3_0_6b fitted raw norm above fixed threshold",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: mean_scale",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: scale_min",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: scale_max",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: scale_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: scale_median",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: scale_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: mean_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: max_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fit: mean_unit_chord_error",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert angle-to-chord identity",
+      "status": "PASS"
+    },
+    {
+      "check": "biomedbert fitted raw norm above fixed threshold",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: mean_scale",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: scale_min",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: scale_max",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: scale_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: scale_median",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: scale_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: mean_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: max_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fit: mean_unit_chord_error",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article angle-to-chord identity",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_article fitted raw norm above fixed threshold",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: mean_scale",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: scale_min",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: scale_max",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: scale_p05",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: scale_median",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: scale_p95",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: mean_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: max_angular_error_degrees",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fit: mean_unit_chord_error",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query angle-to-chord identity",
+      "status": "PASS"
+    },
+    {
+      "check": "medcpt_query fitted raw norm above fixed threshold",
+      "status": "PASS"
+    },
+    {
+      "check": "cohort unique187x3 full grid, exact drug/cell order",
+      "status": "PASS"
+    },
+    {
+      "check": "cohort frozen exposure/support and original index constraints",
+      "status": "PASS"
+    },
+    {
+      "check": "gene axis2099 unique sorted integer IDs with unique union positions",
+      "status": "PASS"
+    },
+    {
+      "check": "provenance identifies atomic_effects_v1 original B-reference config",
+      "status": "PASS"
+    },
+    {
+      "check": "provenance minimum selected atom count",
+      "status": "PASS"
+    },
+    {
+      "check": "provenance exact fixed cohort, original main2250; rep1/2",
+      "status": "PASS"
+    },
+    {
+      "check": "recorded remote source manifest24 unique SHA256 records",
+      "status": "PASS"
+    },
+    {
+      "check": "recorded lineage effects/atomic_effects_v1/arrays.npz",
+      "status": "PASS"
+    },
+    {
+      "check": "recorded lineage effects/atomic_effects_v1/measurement_means.npz",
+      "status": "PASS"
+    },
+    {
+      "check": "recorded lineage effects/atomic_effects_v1/control_partition.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "six frozen source_name P4 models expecteddimensions and encodingverified lineage",
+      "status": "PASS"
+    },
+    {
+      "check": "SUCCESS and text seal bind exact protocol bytes",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/SUCCESS.json",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/SUMMARY_CN.txt",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/additive_fit_condition_diagnostics.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/additive_fit_summary.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/cache_provenance.json",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/cohort.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/drug_label_mismatch.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/drug_subset_stability.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/gene_axis.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/macro_summary.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/per_contrast_rsa.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/protocol.json",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/response_interaction_reliability.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/shift_amplitude.tsv",
+      "status": "PASS"
+    },
+    {
+      "check": "export SHA 02_context_interaction/text_reference_seal.json",
+      "status": "PASS"
+    }
+  ],
+  "numeric_comparisons": [
+    {
+      "check": "per-contrast observed-minus-reference",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: residual_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: additive_reference_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: observed_minus_additive_reference",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: mismatch_mean",
+      "max_abs_error": 1.0842021724855044e-19
+    },
+    {
+      "check": "bge_m3: mismatch_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: mismatch_p95",
+      "max_abs_error": 3.469446951953614e-18
+    },
+    {
+      "check": "bge_m3: observed_minus_mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: mismatch_descriptive_fraction_at_or_above_observed",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: subset_stability_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: subset_stability_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: n_valid_subsets",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: n_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3: n_additive_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: residual_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: additive_reference_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: observed_minus_additive_reference",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: mismatch_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: mismatch_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: observed_minus_mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: mismatch_descriptive_fraction_at_or_above_observed",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: subset_stability_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: subset_stability_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: n_valid_subsets",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: n_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert: n_additive_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: residual_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: additive_reference_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: observed_minus_additive_reference",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_mean",
+      "max_abs_error": 2.795208725939191e-20
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: observed_minus_mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: mismatch_descriptive_fraction_at_or_above_observed",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: subset_stability_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: subset_stability_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: n_valid_subsets",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: n_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b: n_additive_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: residual_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: additive_reference_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: observed_minus_additive_reference",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: mismatch_p05",
+      "max_abs_error": 1.734723475976807e-18
+    },
+    {
+      "check": "biomedbert: mismatch_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: observed_minus_mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: mismatch_descriptive_fraction_at_or_above_observed",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: subset_stability_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: subset_stability_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: n_valid_subsets",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: n_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert: n_additive_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: residual_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: additive_reference_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: observed_minus_additive_reference",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: mismatch_mean",
+      "max_abs_error": 5.421010862427522e-20
+    },
+    {
+      "check": "medcpt_article: mismatch_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: mismatch_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: observed_minus_mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: mismatch_descriptive_fraction_at_or_above_observed",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: subset_stability_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: subset_stability_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: n_valid_subsets",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: n_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article: n_additive_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: residual_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: additive_reference_rsa_mean_three",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: observed_minus_additive_reference",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: mismatch_p05",
+      "max_abs_error": 1.734723475976807e-18
+    },
+    {
+      "check": "medcpt_query: mismatch_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: observed_minus_mismatch_mean",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: mismatch_descriptive_fraction_at_or_above_observed",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: subset_stability_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: subset_stability_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: n_valid_subsets",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: n_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query: n_additive_contrasts_valid",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "residual/raw energy ratios",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "residual trace = n*rms_norm^2",
+      "max_abs_error": 1.4551915228366852e-11
+    },
+    {
+      "check": "bge_m3 fit: mean_scale",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: scale_min",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: scale_max",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: scale_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: scale_median",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: scale_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: mean_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: max_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 fit: mean_unit_chord_error",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "bge_m3 angle-to-chord identity",
+      "max_abs_error": 1.0505485370515544e-14
+    },
+    {
+      "check": "sapbert fit: mean_scale",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: scale_min",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: scale_max",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: scale_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: scale_median",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: scale_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: mean_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: max_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert fit: mean_unit_chord_error",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "sapbert angle-to-chord identity",
+      "max_abs_error": 3.8441472227646045e-15
+    },
+    {
+      "check": "qwen3_0_6b fit: mean_scale",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_min",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_max",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_median",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: scale_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: mean_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: max_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b fit: mean_unit_chord_error",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "qwen3_0_6b angle-to-chord identity",
+      "max_abs_error": 9.818534874028728e-15
+    },
+    {
+      "check": "biomedbert fit: mean_scale",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: scale_min",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: scale_max",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: scale_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: scale_median",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: scale_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: mean_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: max_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert fit: mean_unit_chord_error",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "biomedbert angle-to-chord identity",
+      "max_abs_error": 1.0732994354389902e-13
+    },
+    {
+      "check": "medcpt_article fit: mean_scale",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: scale_min",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: scale_max",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: scale_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: scale_median",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: scale_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: mean_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: max_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article fit: mean_unit_chord_error",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_article angle-to-chord identity",
+      "max_abs_error": 2.294345269326925e-14
+    },
+    {
+      "check": "medcpt_query fit: mean_scale",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: scale_min",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: scale_max",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: scale_p05",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: scale_median",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: scale_p95",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: mean_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: max_angular_error_degrees",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query fit: mean_unit_chord_error",
+      "max_abs_error": 0.0
+    },
+    {
+      "check": "medcpt_query angle-to-chord identity",
+      "max_abs_error": 7.639722188201858e-15
+    },
+    {
+      "check": "provenance minimum selected atom count",
+      "max_abs_error": 0.0
+    }
+  ],
+  "maximum_aggregation_abs_error": 1.4551915228366852e-11,
+  "cohort": {
+    "all_atoms": 2256,
+    "published_primary_atoms": 2250,
+    "dose_nM": 1000,
+    "time_h": 24,
+    "drug_n": 187,
+    "cell_lines": [
+      "A549",
+      "K562",
+      "MCF7"
+    ],
+    "atom_n": 561,
+    "gene_n": 2099,
+    "min_atom_treated_cells": 35,
+    "min_selected_measurement_cells": 8,
+    "selected_measurements_below20": 4,
+    "n_selected_measurements": 1122
+  },
+  "actual_effect_source": "<PROJECT_ROOT>/analysis/benchmark_context_v2_20260914/effects/atomic_effects_v1",
+  "control_definition": {
+    "effect_definition": "log2((equal-replicate mean treated normalized counts + 1)/(equal-replicate mean matched B-control normalized counts + 1))",
+    "effect_pseudocount": 1.0,
+    "control_partition": "within each plate, lexical well-name order: first=A state input, second=B scoring reference",
+    "control_matching": [
+      "cell_line",
+      "time",
+      "replicate",
+      "plate"
+    ]
+  },
+  "model_metrics": [
+    {
+      "model": "bge_m3",
+      "residual_rsa_mean_three": 0.014632265582054502,
+      "additive_reference_rsa_mean_three": 0.009507647147356189,
+      "observed_minus_additive_reference": 0.005124618434698313,
+      "mismatch_mean": -8.730495859116115e-05,
+      "mismatch_p05": -0.008836251931466392,
+      "mismatch_p95": 0.012185932328932352,
+      "observed_minus_mismatch_mean": 0.014719570540645663,
+      "mismatch_descriptive_fraction_at_or_above_observed": 0.032,
+      "subset_stability_p05": 0.004123810727967238,
+      "subset_stability_p95": 0.027351698040849748,
+      "n_valid_subsets": 100,
+      "n_contrasts_valid": 3,
+      "n_additive_contrasts_valid": 3,
+      "n_mismatches_at_or_above_observed": 16,
+      "observed_above_mismatch_p95": true,
+      "subset_min": -0.0006215933839698757,
+      "subset_max": 0.03590863204904144,
+      "n_nonpositive_subsets": 1,
+      "n_positive_full_contrasts": 3,
+      "per_contrast_rsa": {
+        "A549->K562": 0.018114206542226237,
+        "A549->MCF7": 0.004883561344766092,
+        "K562->MCF7": 0.020899028859171175
+      },
+      "per_contrast_observed_minus_reference": {
+        "A549->K562": 0.004774648509969861,
+        "A549->MCF7": 0.001996432698461655,
+        "K562->MCF7": 0.008602774095663422
+      }
+    },
+    {
+      "model": "sapbert",
+      "residual_rsa_mean_three": 0.027182700738929744,
+      "additive_reference_rsa_mean_three": 0.027920210918598077,
+      "observed_minus_additive_reference": -0.0007375101796683325,
+      "mismatch_mean": -0.00029834492001166925,
+      "mismatch_p05": -0.010202773641253854,
+      "mismatch_p95": 0.01028834186035637,
+      "observed_minus_mismatch_mean": 0.027481045658941414,
+      "mismatch_descriptive_fraction_at_or_above_observed": 0.002,
+      "subset_stability_p05": 0.013773098000788962,
+      "subset_stability_p95": 0.03950680203991305,
+      "n_valid_subsets": 100,
+      "n_contrasts_valid": 3,
+      "n_additive_contrasts_valid": 3,
+      "n_mismatches_at_or_above_observed": 1,
+      "observed_above_mismatch_p95": true,
+      "subset_min": 0.009422899561197915,
+      "subset_max": 0.04602341780100164,
+      "n_nonpositive_subsets": 0,
+      "n_positive_full_contrasts": 3,
+      "per_contrast_rsa": {
+        "A549->K562": 0.03481297849279432,
+        "A549->MCF7": 0.016153774240573553,
+        "K562->MCF7": 0.03058134948342136
+      },
+      "per_contrast_observed_minus_reference": {
+        "A549->K562": 0.006413751626518499,
+        "A549->MCF7": -0.002543160740236583,
+        "K562->MCF7": -0.006083121425286921
+      }
+    },
+    {
+      "model": "qwen3_0_6b",
+      "residual_rsa_mean_three": 0.017838330478461076,
+      "additive_reference_rsa_mean_three": 0.009888784561839949,
+      "observed_minus_additive_reference": 0.007949545916621127,
+      "mismatch_mean": -5.797148241121014e-06,
+      "mismatch_p05": -0.008558393129888625,
+      "mismatch_p95": 0.01178253204161982,
+      "observed_minus_mismatch_mean": 0.0178441276267022,
+      "mismatch_descriptive_fraction_at_or_above_observed": 0.014,
+      "subset_stability_p05": 0.006941296742142834,
+      "subset_stability_p95": 0.030015878543034953,
+      "n_valid_subsets": 100,
+      "n_contrasts_valid": 3,
+      "n_additive_contrasts_valid": 3,
+      "n_mismatches_at_or_above_observed": 7,
+      "observed_above_mismatch_p95": true,
+      "subset_min": -0.0031977752869320076,
+      "subset_max": 0.04206733092284961,
+      "n_nonpositive_subsets": 1,
+      "n_positive_full_contrasts": 3,
+      "per_contrast_rsa": {
+        "A549->K562": 0.022733250841846395,
+        "A549->MCF7": 0.0056643996140407545,
+        "K562->MCF7": 0.02511734097949608
+      },
+      "per_contrast_observed_minus_reference": {
+        "A549->K562": 0.006063048022066742,
+        "A549->MCF7": 0.006121751772815998,
+        "K562->MCF7": 0.011663837954980638
+      }
+    },
+    {
+      "model": "biomedbert",
+      "residual_rsa_mean_three": 0.01928114832001297,
+      "additive_reference_rsa_mean_three": 0.011177139773845268,
+      "observed_minus_additive_reference": 0.0081040085461677,
+      "mismatch_mean": -5.36047842174317e-05,
+      "mismatch_p05": -0.008970514869184956,
+      "mismatch_p95": 0.01166480543238585,
+      "observed_minus_mismatch_mean": 0.019334753104230402,
+      "mismatch_descriptive_fraction_at_or_above_observed": 0.012,
+      "subset_stability_p05": 0.006876135353587195,
+      "subset_stability_p95": 0.030958728505070022,
+      "n_valid_subsets": 100,
+      "n_contrasts_valid": 3,
+      "n_additive_contrasts_valid": 3,
+      "n_mismatches_at_or_above_observed": 6,
+      "observed_above_mismatch_p95": true,
+      "subset_min": 0.0032792801070586435,
+      "subset_max": 0.041183626954508105,
+      "n_nonpositive_subsets": 0,
+      "n_positive_full_contrasts": 3,
+      "per_contrast_rsa": {
+        "A549->K562": 0.022949183121130513,
+        "A549->MCF7": 0.012675084218737274,
+        "K562->MCF7": 0.022219177620171112
+      },
+      "per_contrast_observed_minus_reference": {
+        "A549->K562": 0.00889601921442199,
+        "A549->MCF7": 0.006620093642846261,
+        "K562->MCF7": 0.008795912781234842
+      }
+    },
+    {
+      "model": "medcpt_article",
+      "residual_rsa_mean_three": 0.018285042822652583,
+      "additive_reference_rsa_mean_three": 0.009600293236147405,
+      "observed_minus_additive_reference": 0.008684749586505178,
+      "mismatch_mean": 0.00011316488091115469,
+      "mismatch_p05": -0.0102061302924157,
+      "mismatch_p95": 0.011982440836798511,
+      "observed_minus_mismatch_mean": 0.018171877941741427,
+      "mismatch_descriptive_fraction_at_or_above_observed": 0.012,
+      "subset_stability_p05": 0.007073610400534813,
+      "subset_stability_p95": 0.029197013936588006,
+      "n_valid_subsets": 100,
+      "n_contrasts_valid": 3,
+      "n_additive_contrasts_valid": 3,
+      "n_mismatches_at_or_above_observed": 6,
+      "observed_above_mismatch_p95": true,
+      "subset_min": 0.0015638693710265013,
+      "subset_max": 0.04016515286646979,
+      "n_nonpositive_subsets": 0,
+      "n_positive_full_contrasts": 3,
+      "per_contrast_rsa": {
+        "A549->K562": 0.02009341275467921,
+        "A549->MCF7": 0.005366958850060841,
+        "K562->MCF7": 0.02939475686321769
+      },
+      "per_contrast_observed_minus_reference": {
+        "A549->K562": 0.006526602233964009,
+        "A549->MCF7": -0.0033498901585857516,
+        "K562->MCF7": 0.02287753668413727
+      }
+    },
+    {
+      "model": "medcpt_query",
+      "residual_rsa_mean_three": 0.026206586586993732,
+      "additive_reference_rsa_mean_three": 0.018017324156892778,
+      "observed_minus_additive_reference": 0.008189262430100954,
+      "mismatch_mean": -0.000341953845257746,
+      "mismatch_p05": -0.008839234868773098,
+      "mismatch_p95": 0.012289693498302752,
+      "observed_minus_mismatch_mean": 0.026548540432251477,
+      "mismatch_descriptive_fraction_at_or_above_observed": 0.006,
+      "subset_stability_p05": 0.014577243414754653,
+      "subset_stability_p95": 0.03940995906504137,
+      "n_valid_subsets": 100,
+      "n_contrasts_valid": 3,
+      "n_additive_contrasts_valid": 3,
+      "n_mismatches_at_or_above_observed": 3,
+      "observed_above_mismatch_p95": true,
+      "subset_min": 0.008719876163934043,
+      "subset_max": 0.05149201616003116,
+      "n_nonpositive_subsets": 0,
+      "n_positive_full_contrasts": 3,
+      "per_contrast_rsa": {
+        "A549->K562": 0.029275547986137605,
+        "A549->MCF7": 0.03028411618148589,
+        "K562->MCF7": 0.019060095593357692
+      },
+      "per_contrast_observed_minus_reference": {
+        "A549->K562": 0.013546503512518106,
+        "A549->MCF7": 0.008235887758189925,
+        "K562->MCF7": 0.0027853960195948213
+      }
+    }
+  ],
+  "response_repeat_metrics": [
+    {
+      "contrast": "A549->K562",
+      "interaction_repeat_rsa": 0.6905145803119779,
+      "n_drugs": 187,
+      "n_genes": 2099,
+      "endpoint": "centered context-shift geometry; not an alignment ceiling"
+    },
+    {
+      "contrast": "A549->MCF7",
+      "interaction_repeat_rsa": 0.6381776769720275,
+      "n_drugs": 187,
+      "n_genes": 2099,
+      "endpoint": "centered context-shift geometry; not an alignment ceiling"
+    },
+    {
+      "contrast": "K562->MCF7",
+      "interaction_repeat_rsa": 0.6252978934845577,
+      "n_drugs": 187,
+      "n_genes": 2099,
+      "endpoint": "centered context-shift geometry; not an alignment ceiling"
+    }
+  ],
+  "amplitude_metrics": [
+    {
+      "space": "response",
+      "per_contrast_fraction": {
+        "A549->K562": 0.8829047445659873,
+        "A549->MCF7": 0.8896560015053208,
+        "K562->MCF7": 0.8886492070288509
+      },
+      "fraction_min": 0.8829047445659873,
+      "fraction_max": 0.8896560015053208,
+      "equal_contrast_mean_fraction": 0.8870699843667197,
+      "fraction_of_summed_energy": 0.8865375313686127,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "rep1",
+      "per_contrast_fraction": {
+        "A549->K562": 0.8882244670577313,
+        "A549->MCF7": 0.8899536301840434,
+        "K562->MCF7": 0.885680445769141
+      },
+      "fraction_min": 0.885680445769141,
+      "fraction_max": 0.8899536301840434,
+      "equal_contrast_mean_fraction": 0.8879528476703052,
+      "fraction_of_summed_energy": 0.8880958998707936,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "rep2",
+      "per_contrast_fraction": {
+        "A549->K562": 0.8812273807861112,
+        "A549->MCF7": 0.8899444228919756,
+        "K562->MCF7": 0.8815162042638188
+      },
+      "fraction_min": 0.8812273807861112,
+      "fraction_max": 0.8899444228919756,
+      "equal_contrast_mean_fraction": 0.8842293359806352,
+      "fraction_of_summed_energy": 0.8835135217377428,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "bge_m3",
+      "per_contrast_fraction": {
+        "A549->K562": 0.08632080876534971,
+        "A549->MCF7": 0.07622846179091991,
+        "K562->MCF7": 0.07048808255345987
+      },
+      "fraction_min": 0.07048808255345987,
+      "fraction_max": 0.08632080876534971,
+      "equal_contrast_mean_fraction": 0.07767911770324316,
+      "fraction_of_summed_energy": 0.07646964320579495,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "sapbert",
+      "per_contrast_fraction": {
+        "A549->K562": 0.19289291962962943,
+        "A549->MCF7": 0.19078386480775078,
+        "K562->MCF7": 0.1959309333603106
+      },
+      "fraction_min": 0.19078386480775078,
+      "fraction_max": 0.1959309333603106,
+      "equal_contrast_mean_fraction": 0.19320257259923027,
+      "fraction_of_summed_energy": 0.19319359765877347,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "qwen3_0_6b",
+      "per_contrast_fraction": {
+        "A549->K562": 0.10050160742417562,
+        "A549->MCF7": 0.10272791567036406,
+        "K562->MCF7": 0.0918189647960946
+      },
+      "fraction_min": 0.0918189647960946,
+      "fraction_max": 0.10272791567036406,
+      "equal_contrast_mean_fraction": 0.09834949596354475,
+      "fraction_of_summed_energy": 0.09807096957431875,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "biomedbert",
+      "per_contrast_fraction": {
+        "A549->K562": 0.08477841141588659,
+        "A549->MCF7": 0.09487212939496292,
+        "K562->MCF7": 0.08052493226693726
+      },
+      "fraction_min": 0.08052493226693726,
+      "fraction_max": 0.09487212939496292,
+      "equal_contrast_mean_fraction": 0.08672515769259559,
+      "fraction_of_summed_energy": 0.08614125146734951,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "medcpt_article",
+      "per_contrast_fraction": {
+        "A549->K562": 0.07587115413191198,
+        "A549->MCF7": 0.06634459117390458,
+        "K562->MCF7": 0.06865120082472856
+      },
+      "fraction_min": 0.06634459117390458,
+      "fraction_max": 0.07587115413191198,
+      "equal_contrast_mean_fraction": 0.07028898204351504,
+      "fraction_of_summed_energy": 0.07062819853186772,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "medcpt_query",
+      "per_contrast_fraction": {
+        "A549->K562": 0.04912055167556009,
+        "A549->MCF7": 0.04214151743546344,
+        "K562->MCF7": 0.05185199486695764
+      },
+      "fraction_min": 0.04214151743546344,
+      "fraction_max": 0.05185199486695764,
+      "equal_contrast_mean_fraction": 0.04770468799266039,
+      "fraction_of_summed_energy": 0.047711133150535975,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "bge_m3__additive",
+      "per_contrast_fraction": {
+        "A549->K562": 0.0183359012242122,
+        "A549->MCF7": 0.018926751302668327,
+        "K562->MCF7": 0.018384329743034937
+      },
+      "fraction_min": 0.0183359012242122,
+      "fraction_max": 0.018926751302668327,
+      "equal_contrast_mean_fraction": 0.01854899408997182,
+      "fraction_of_summed_energy": 0.018551192071209286,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "sapbert__additive",
+      "per_contrast_fraction": {
+        "A549->K562": 0.037434599608482465,
+        "A549->MCF7": 0.037766699961862375,
+        "K562->MCF7": 0.038121597694380185
+      },
+      "fraction_min": 0.037434599608482465,
+      "fraction_max": 0.038121597694380185,
+      "equal_contrast_mean_fraction": 0.037774299088241675,
+      "fraction_of_summed_energy": 0.03777389467425014,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "qwen3_0_6b__additive",
+      "per_contrast_fraction": {
+        "A549->K562": 0.04487481969625351,
+        "A549->MCF7": 0.04708013205639665,
+        "K562->MCF7": 0.044575977290976385
+      },
+      "fraction_min": 0.044575977290976385,
+      "fraction_max": 0.04708013205639665,
+      "equal_contrast_mean_fraction": 0.045510309681208845,
+      "fraction_of_summed_energy": 0.04551786807670713,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "biomedbert__additive",
+      "per_contrast_fraction": {
+        "A549->K562": 0.015583300196102346,
+        "A549->MCF7": 0.015153802464952116,
+        "K562->MCF7": 0.01555666291487937
+      },
+      "fraction_min": 0.015153802464952116,
+      "fraction_max": 0.015583300196102346,
+      "equal_contrast_mean_fraction": 0.015431255191977945,
+      "fraction_of_summed_energy": 0.015450417301489886,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "medcpt_article__additive",
+      "per_contrast_fraction": {
+        "A549->K562": 0.006608560995875223,
+        "A549->MCF7": 0.006404196249730931,
+        "K562->MCF7": 0.006436758907761068
+      },
+      "fraction_min": 0.006404196249730931,
+      "fraction_max": 0.006608560995875223,
+      "equal_contrast_mean_fraction": 0.006483172051122407,
+      "fraction_of_summed_energy": 0.006489187651531364,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    },
+    {
+      "space": "medcpt_query__additive",
+      "per_contrast_fraction": {
+        "A549->K562": 0.010333775270040146,
+        "A549->MCF7": 0.010006564127907907,
+        "K562->MCF7": 0.010760531125650157
+      },
+      "fraction_min": 0.010006564127907907,
+      "fraction_max": 0.010760531125650157,
+      "equal_contrast_mean_fraction": 0.010366956841199404,
+      "fraction_of_summed_energy": 0.010356785428834,
+      "interpretation": "fraction of squared context-shift vector energy retained after removing the across-drug mean in this space; not explained biological variance"
+    }
+  ],
+  "reference_fit_metrics": [
+    {
+      "model": "bge_m3",
+      "mean_scale": 0.999999999999998,
+      "scale_min": 0.7662483429096228,
+      "scale_max": 1.4057349962683143,
+      "scale_p05": 0.827079174774501,
+      "scale_median": 0.9773520000360412,
+      "scale_p95": 1.2423418979177066,
+      "mean_angular_error_degrees": 2.444271799442908,
+      "max_angular_error_degrees": 4.60913601907152,
+      "mean_unit_chord_error": 0.04265709433521301,
+      "interaction_relative_reconstruction_error": 0.8758896437903729,
+      "relative_context_shift_reconstruction_error": {
+        "A549->K562": 0.8784201731119281,
+        "A549->MCF7": 0.8683970520975934,
+        "K562->MCF7": 0.880406465191422
+      },
+      "converged": true,
+      "n_scale_at_lower": 0
+    },
+    {
+      "model": "sapbert",
+      "mean_scale": 1.0000000000000004,
+      "scale_min": 0.6582040948205671,
+      "scale_max": 1.5688905775347888,
+      "scale_p05": 0.7620837309816613,
+      "scale_median": 0.9169403438440311,
+      "scale_p95": 1.4106451248059861,
+      "mean_angular_error_degrees": 6.63752102989517,
+      "max_angular_error_degrees": 10.775212838719227,
+      "mean_unit_chord_error": 0.11577602461047468,
+      "interaction_relative_reconstruction_error": 0.9310934210962657,
+      "relative_context_shift_reconstruction_error": {
+        "A549->K562": 0.9173095004908007,
+        "A549->MCF7": 0.9328557898562394,
+        "K562->MCF7": 0.942922840800342
+      },
+      "converged": true,
+      "n_scale_at_lower": 0
+    },
+    {
+      "model": "qwen3_0_6b",
+      "mean_scale": 1.0000000000000002,
+      "scale_min": 0.6286828414854537,
+      "scale_max": 1.6120297273711524,
+      "scale_p05": 0.7065755296323647,
+      "scale_median": 0.9454595860757659,
+      "scale_p95": 1.432939435153994,
+      "mean_angular_error_degrees": 2.5932202268116864,
+      "max_angular_error_degrees": 4.806390682249046,
+      "mean_unit_chord_error": 0.045255954670332256,
+      "interaction_relative_reconstruction_error": 0.7425752712348833,
+      "relative_context_shift_reconstruction_error": {
+        "A549->K562": 0.748552676413607,
+        "A549->MCF7": 0.757317743610812,
+        "K562->MCF7": 0.7215895405134155
+      },
+      "converged": true,
+      "n_scale_at_lower": 0
+    },
+    {
+      "model": "biomedbert",
+      "mean_scale": 1.0000000000000009,
+      "scale_min": 0.7376647472691195,
+      "scale_max": 1.6195392430313178,
+      "scale_p05": 0.8434378398206387,
+      "scale_median": 0.9535952926979265,
+      "scale_p95": 1.2515778704822724,
+      "mean_angular_error_degrees": 0.321756722690678,
+      "max_angular_error_degrees": 0.7105391814668995,
+      "mean_unit_chord_error": 0.005615705395068148,
+      "interaction_relative_reconstruction_error": 0.9076464131989701,
+      "relative_context_shift_reconstruction_error": {
+        "A549->K562": 0.903025325826228,
+        "A549->MCF7": 0.9270112342202326,
+        "K562->MCF7": 0.8938951500815203
+      },
+      "converged": true,
+      "n_scale_at_lower": 0
+    },
+    {
+      "model": "medcpt_article",
+      "mean_scale": 1.0000000000000009,
+      "scale_min": 0.823657615782865,
+      "scale_max": 1.3065657547717977,
+      "scale_p05": 0.8928271257551015,
+      "scale_median": 0.9876390443663908,
+      "scale_p95": 1.1672644490865587,
+      "mean_angular_error_degrees": 1.7669032191893963,
+      "max_angular_error_degrees": 5.2412490108548955,
+      "mean_unit_chord_error": 0.030836733153589476,
+      "interaction_relative_reconstruction_error": 0.9609192016089935,
+      "relative_context_shift_reconstruction_error": {
+        "A549->K562": 0.956088290415913,
+        "A549->MCF7": 0.9668339843035355,
+        "K562->MCF7": 0.9619780971081565
+      },
+      "converged": true,
+      "n_scale_at_lower": 0
+    },
+    {
+      "model": "medcpt_query",
+      "mean_scale": 0.9999999999999996,
+      "scale_min": 0.7867669933845164,
+      "scale_max": 1.363623593332082,
+      "scale_p05": 0.8573375246439795,
+      "scale_median": 0.9839667397371457,
+      "scale_p95": 1.1762526581175152,
+      "mean_angular_error_degrees": 3.088423625225656,
+      "max_angular_error_degrees": 7.18867342885158,
+      "mean_unit_chord_error": 0.05389579872494948,
+      "interaction_relative_reconstruction_error": 0.8770705708186142,
+      "relative_context_shift_reconstruction_error": {
+        "A549->K562": 0.8739900800505706,
+        "A549->MCF7": 0.875317079569097,
+        "K562->MCF7": 0.88219643141363
+      },
+      "converged": true,
+      "n_scale_at_lower": 0
+    }
+  ],
+  "verified_export_hashes": [
+    {
+      "path": "02_context_interaction/SUCCESS.json",
+      "sha256": "a6a17d310c6cf70bf32a1be998af7c1e23adcda6ee29f4d6565128af00a166ea"
+    },
+    {
+      "path": "02_context_interaction/SUMMARY_CN.txt",
+      "sha256": "b4efbc24c1c7b998f7024426dbcb0d3973fa8cff89d0d3191b362f8a5f835009"
+    },
+    {
+      "path": "02_context_interaction/additive_fit_condition_diagnostics.tsv",
+      "sha256": "6cc175556a948663e508bfec211c736152b52342e267af9d935c29b9f39cb016"
+    },
+    {
+      "path": "02_context_interaction/additive_fit_summary.tsv",
+      "sha256": "abe6f94423b36c2c8785e19736ff7e36070b38c9a5d34a7fd294cb0e0f13fca1"
+    },
+    {
+      "path": "02_context_interaction/cache_provenance.json",
+      "sha256": "7d6b1096ed1d0ac7ac43da096ba33636858b0905b14a561735ebc08ce81187d5"
+    },
+    {
+      "path": "02_context_interaction/cohort.tsv",
+      "sha256": "84efabe8db2643a05c1d082a7807f368fed0d4a8bbd0cd8bc738d34d158eb8bf"
+    },
+    {
+      "path": "02_context_interaction/drug_label_mismatch.tsv",
+      "sha256": "26ab48c15d998f8832208a9a96c5e8300c3a7e5f172aaf43a6ec2d733167346c"
+    },
+    {
+      "path": "02_context_interaction/drug_subset_stability.tsv",
+      "sha256": "23ac44b3619c019d12eb0bb5f37801744599a7b49532117233afa97d922011e4"
+    },
+    {
+      "path": "02_context_interaction/gene_axis.tsv",
+      "sha256": "f88f13c4f332dca77f9064d4ac8fe0c9bb19bb80a971d3c7abdc559e75938813"
+    },
+    {
+      "path": "02_context_interaction/macro_summary.tsv",
+      "sha256": "9f2b4231b7a77b8dde7a7e40a0bf26b7d1448e36fab6a2c54a0b30b2d24101df"
+    },
+    {
+      "path": "02_context_interaction/per_contrast_rsa.tsv",
+      "sha256": "d13ba4084f9f0f509649965e65f0fee6cc3084054e69ba562bb6d5f4898f9949"
+    },
+    {
+      "path": "02_context_interaction/protocol.json",
+      "sha256": "bf06b6dc48742c6b08b04151376dbf379699b88759836b7cc02035bf664dd229"
+    },
+    {
+      "path": "02_context_interaction/response_interaction_reliability.tsv",
+      "sha256": "7b0d85a7df33e0e7cfacae887163b85c65c06fc666e09b9c7329f2ba9224da86"
+    },
+    {
+      "path": "02_context_interaction/shift_amplitude.tsv",
+      "sha256": "9b1bfde3db5840d65f502acb769fdc96f0708b9fd81faa2891291d1a65f2c8e0"
+    },
+    {
+      "path": "02_context_interaction/text_reference_seal.json",
+      "sha256": "6dc7662f727d68adba673e932686a4659cccd1c99e6aa40ce0bd4cfebc92e8f8"
+    }
+  ],
+  "raw_arrays_present": 0,
+  "raw_rsa_recomputed_here": false,
+  "remote_input_bytes_independently_rehashed_here": false,
+  "summary_findings": {
+    "full_contrast_positive_n": 18,
+    "models_observed_above_mismatch_p95": 6,
+    "n_nonpositive_subset_model_records": 2,
+    "models_all100_subsets_positive": [
+      "sapbert",
+      "biomedbert",
+      "medcpt_article",
+      "medcpt_query"
+    ],
+    "observed_minus_reference_positive_models": 5,
+    "text_residual_raw_energy_fraction_range": [
+      0.04214151743546344,
+      0.1959309333603106
+    ],
+    "response_residual_raw_energy_fraction_range": [
+      0.8829047445659873,
+      0.8896560015053208
+    ]
+  },
+  "limitations": [
+    "Original effects, embeddings, measurements, control tables and model weights are not in this upload. Remote source bytes and raw-vector RSA cannot be independently recomputed here. This audit verifies exported table arithmetic, metadata/cohort and the recorded lineage/producer semantics.",
+    "The synchronized mapping/subset NPZ and fitted reference NPZ are omitted. The exported grids and aggregations are verified, but individual drug permutations/subset membership and normalized additive fits cannot be regenerated from supplied bytes.",
+    "Mismatch fractions are descriptive fixed-reference proportions, not formal P values; subset quantiles are empirical stability ranges, not confidence intervals.",
+    "Three cell-pair contrasts are algebraically dependent; 17391 drug pairs are not independent observations; six encoders are not biological repeats.",
+    "Rep1/rep2 response interaction RSA is within-study reproducibility, not a text-alignment noise ceiling or population replication.",
+    "All reference optimizations converged without ray lower-bound degeneracy, but interaction reconstruction relative errors are large; overall angular fidelity cannot exclude normalization explanations.",
+    "Within-space residual energy fractions depend on representation/normalization/gene-axis geometry and include measurement variation. They are not fractions of biological variance explained, mechanistic interaction, or comparable physical amplitude across text and RNA spaces.",
+    "Four selected measurements have <20 cells (minimum8); the frozen primary cohort retains them. No reliability- or score-driven exclusion was performed."
+  ]
+}

@@ -1,0 +1,1343 @@
+{
+  "status": "PASS_TABLE_LEVEL_INDEPENDENT_AUDIT",
+  "scope": "Independent reaggregation of full-precision condition/gene/calibration source outputs; no raw NPZ rerun.",
+  "input_root": "<WORKSPACE_ROOT>/work/insight_results/01_OP3_shrinkage",
+  "input_files": {
+    "SUCCESS.json": "79f40a0b08cba60d9f073915499235ab4367c42e1e5ff19ed12d0421487a7ba5",
+    "SUMMARY_CN.txt": "4b6a258a89c03e6d21288d2a9adcab291a8ec37328a4c0627d03d5c6be3e03f7",
+    "calibration_seal.json": "7a106b5d935ca9042368f7c6028ebafdda28d3ed4519b3a1e058568c08502600",
+    "frozen_macro_reproduction.tsv": "c8678b40baeb3e3d8755e7e018fc6f94a3e0b02ff2d6172cbb7cc4cae7545263",
+    "input_manifest.tsv": "cc11b1e56b49c5951c7337163fbd6a6eb88ade6dd32de6ed9f26f41969fbf1e6",
+    "macro_summary.tsv": "47dcdb6890694937ca2e80d7bf9f9a7d16f964c0129b793a6561a6b94c04b0bc",
+    "per_condition_metrics.tsv": "1546a94aa3e164c18784ddb19ef935d908fedd6d8c8aad5efe217a3b0dc58223",
+    "per_gene_metrics.tsv": "1ded3be10411592439c227a849cade83e25c712205af7984dbc526ecf0f3c82b",
+    "per_task_metrics.tsv": "20c156a37fe5bc5318fbe26297feb742035eeb674ec52dde1f385571c9270c44",
+    "positive_lambda_rank_invariance.tsv": "a01afbef15e5b99fa23059e5f52ec6f6109304df72df2df67f5fcc7269948845",
+    "precalibration_input_manifest.tsv": "d0ab1a6fb06e3842d2e5d8fee0da6b8b2dddddae018b0c6dc67b10e159c58b73",
+    "protocol.json": "cda84473696cb7511368c028e3c5930eae0f4bebfabe913d211c63f8d559ed67",
+    "selected_lambdas.tsv": "2337e1a503441379dd1bf5a23145e03d1eb75a2c657642f1bdb6dd9448019aa2",
+    "source_baseline_reconstruction.tsv": "c08c368625619d4da261b82dfad54826607fc213c3820cb32c8b374e53d706c8",
+    "source_calibration_scores.tsv": "d6030db8559d072b99f245f34db953c92577667b86e76567c56b98421d55240d",
+    "target_scoring_started.json": "d221cd5624005045aba5628366b97fd9f878c0742a84f4f31e900e7100831468",
+    "type_summary.tsv": "bb713a292d395616b81a267118552171f4c1bd8db9077773332310d4c58e0187"
+  },
+  "used_code_sha256": "ec633962ee3479390bf952c38942a33dccf2c5d2bd953d2085e1411fbcba191d",
+  "row_counts": {
+    "tasks": 6,
+    "methods": 14,
+    "task_rows": 84,
+    "condition_rows": 11340,
+    "gene_rows": 252000,
+    "source_grid_rows": 126
+  },
+  "checks": [
+    {
+      "check": "task_method_matrix",
+      "passed": true,
+      "tasks": 6,
+      "methods": 14,
+      "rows": 84
+    },
+    {
+      "check": "condition_rows",
+      "passed": true,
+      "rows": 11340
+    },
+    {
+      "check": "gene_rows",
+      "passed": true,
+      "rows": 252000
+    },
+    {
+      "check": "contexts",
+      "passed": true
+    },
+    {
+      "check": "cohort_sizes",
+      "passed": true
+    },
+    {
+      "check": "finite_condition_errors",
+      "passed": true
+    },
+    {
+      "check": "finite_nonnegative_sd",
+      "passed": true
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__zero",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__zero",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__source_median",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__source_median",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__same_drug_source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__same_drug_source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__identity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__identity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__tfidf_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__tfidf_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__morgan_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__morgan_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__bge_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__bge_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__sapbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__sapbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__qwen3_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__qwen3_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__biomedbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__biomedbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__medcpt_article_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__medcpt_article_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__medcpt_query_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__medcpt_query_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_075e9245b591d87b1e5a__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_075e9245b591d87b1e5a__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__zero",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__zero",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__source_median",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__source_median",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__same_drug_source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__same_drug_source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__identity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__identity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__tfidf_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__tfidf_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__morgan_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__morgan_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__bge_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__bge_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__sapbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__sapbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__qwen3_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__qwen3_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__biomedbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__biomedbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__medcpt_article_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__medcpt_article_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__medcpt_query_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__medcpt_query_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_21f23ee980bdee659aea__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_21f23ee980bdee659aea__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__zero",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__zero",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__source_median",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__source_median",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__same_drug_source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__same_drug_source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__identity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__identity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__tfidf_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__tfidf_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__morgan_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__morgan_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__bge_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__bge_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__sapbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__sapbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__qwen3_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__qwen3_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__biomedbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__biomedbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__medcpt_article_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__medcpt_article_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__medcpt_query_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__medcpt_query_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_9082e3fdd92c8eb20f64__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_9082e3fdd92c8eb20f64__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__zero",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__zero",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__source_median",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__source_median",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__same_drug_source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__same_drug_source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__identity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__identity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__tfidf_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__tfidf_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__morgan_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__morgan_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__bge_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__bge_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__sapbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__sapbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__qwen3_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__qwen3_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__biomedbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__biomedbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__medcpt_article_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__medcpt_article_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__medcpt_query_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__medcpt_query_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_c85a4378b5936096736f__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_c85a4378b5936096736f__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__zero",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__zero",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__source_median",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__source_median",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__same_drug_source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__same_drug_source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__identity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__identity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__tfidf_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__tfidf_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__morgan_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__morgan_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__bge_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__bge_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__sapbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__sapbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__qwen3_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__qwen3_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__biomedbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__biomedbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__medcpt_article_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__medcpt_article_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__medcpt_query_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__medcpt_query_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_cc0a8fe7ba0f19cf9691__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_cc0a8fe7ba0f19cf9691__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__zero",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__zero",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__source_median",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__source_median",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__same_drug_source_mean",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__same_drug_source_mean",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__identity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__identity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__tfidf_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__tfidf_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__morgan_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__morgan_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__bge_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__bge_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__sapbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__sapbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__qwen3_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__qwen3_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__biomedbert_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__biomedbert_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__medcpt_article_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__medcpt_article_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__medcpt_query_entity_exposure",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__medcpt_query_entity_exposure",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "rank_status__kt_d54f075599c244d42b1b__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true
+    },
+    {
+      "check": "sd_ratios__kt_d54f075599c244d42b1b__same_drug_source_mean__source_calibrated_zero_shrink",
+      "passed": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "check": "shared_task_axes_and_truth_sd",
+      "passed": true
+    },
+    {
+      "check": "positive_lambda_gene_ranks_exact",
+      "passed": true,
+      "task_details": [
+        {
+          "task_id": "kt_075e9245b591d87b1e5a",
+          "lambda_value": 0.1,
+          "rank_exact": true,
+          "sd_scaling_max_abs_difference": 5.551115123125783e-17
+        },
+        {
+          "task_id": "kt_21f23ee980bdee659aea",
+          "lambda_value": 0.1,
+          "rank_exact": true,
+          "sd_scaling_max_abs_difference": 8.326672684688674e-17
+        },
+        {
+          "task_id": "kt_9082e3fdd92c8eb20f64",
+          "lambda_value": 0.1,
+          "rank_exact": true,
+          "sd_scaling_max_abs_difference": 4.163336342344337e-17
+        },
+        {
+          "task_id": "kt_c85a4378b5936096736f",
+          "lambda_value": 0.15,
+          "rank_exact": true,
+          "sd_scaling_max_abs_difference": 1.1102230246251565e-16
+        },
+        {
+          "task_id": "kt_cc0a8fe7ba0f19cf9691",
+          "lambda_value": 0.15,
+          "rank_exact": true,
+          "sd_scaling_max_abs_difference": 1.1102230246251565e-16
+        },
+        {
+          "task_id": "kt_d54f075599c244d42b1b",
+          "lambda_value": 0.15,
+          "rank_exact": true,
+          "sd_scaling_max_abs_difference": 1.3877787807814457e-16
+        }
+      ]
+    },
+    {
+      "check": "positive_lambda_sd_scaling",
+      "passed": true
+    },
+    {
+      "check": "rank_invariance_report_matches",
+      "passed": true
+    },
+    {
+      "check": "task_metrics_reaggregation",
+      "passed": true,
+      "max_abs_differences": {
+        "mae_mean": 1.1102230246251565e-16,
+        "gene_spearman_mean": 0.0,
+        "sd_ratio_of_gene_means": 0.0,
+        "mean_gene_sd_ratio_nonconstant_truth": 0.0
+      }
+    },
+    {
+      "check": "type_summary_reaggregation",
+      "passed": true,
+      "max_abs_differences": {
+        "mae_mean": 1.1102230246251565e-16,
+        "gene_spearman_mean": 0.0,
+        "sd_ratio_of_gene_means": 0.0,
+        "mean_gene_sd_ratio_nonconstant_truth": 0.0
+      }
+    },
+    {
+      "check": "macro_hierarchy_reaggregation",
+      "passed": true,
+      "max_abs_differences": {
+        "mae_mean": 1.1102230246251565e-16,
+        "gene_spearman_mean": 0.0,
+        "sd_ratio_of_gene_means": 0.0,
+        "mean_gene_sd_ratio_nonconstant_truth": 0.0
+      }
+    },
+    {
+      "check": "all_six_new_rank_coverage",
+      "passed": true
+    },
+    {
+      "check": "constant_rank_NA",
+      "passed": true
+    },
+    {
+      "check": "source_grid_argmin__kt_075e9245b591d87b1e5a",
+      "passed": true
+    },
+    {
+      "check": "source_grid_argmin__kt_21f23ee980bdee659aea",
+      "passed": true
+    },
+    {
+      "check": "source_grid_argmin__kt_9082e3fdd92c8eb20f64",
+      "passed": true
+    },
+    {
+      "check": "source_grid_argmin__kt_c85a4378b5936096736f",
+      "passed": true
+    },
+    {
+      "check": "source_grid_argmin__kt_cc0a8fe7ba0f19cf9691",
+      "passed": true
+    },
+    {
+      "check": "source_grid_argmin__kt_d54f075599c244d42b1b",
+      "passed": true
+    },
+    {
+      "check": "source_calibration_rows",
+      "passed": true
+    },
+    {
+      "check": "selected_lambda_by_type",
+      "passed": true
+    },
+    {
+      "check": "calibration_seal_hash_bindings",
+      "passed": true
+    },
+    {
+      "check": "target_marker_and_success_hash_bindings",
+      "passed": true
+    },
+    {
+      "check": "recorded_stage_order",
+      "passed": true
+    },
+    {
+      "check": "precalibration_manifest_excludes_target_truth",
+      "passed": true
+    },
+    {
+      "check": "source_baseline_reconstruction_record",
+      "passed": true
+    },
+    {
+      "check": "log_source_then_target",
+      "passed": true
+    },
+    {
+      "check": "audited_code_logical_read_stage",
+      "passed": true
+    },
+    {
+      "check": "original_release_13_method_macro_within_1e7",
+      "passed": true,
+      "max_abs_differences": {
+        "mae_mean": 5.551115123125783e-17,
+        "gene_spearman_mean": 1.3877787807814457e-17
+      },
+      "original_release_sha256": "f1a1949a969ad9f31f8950a71439c4b65d9262208f3b35cb2e4bbe99012afd75"
+    },
+    {
+      "check": "frozen_reproduction_report",
+      "passed": true
+    },
+    {
+      "check": "wins_six_text_five_constant",
+      "passed": true,
+      "task_details": [
+        {
+          "task_id": "kt_075e9245b591d87b1e5a",
+          "cell_type": "NK cells",
+          "donor_id": "donor_2",
+          "lambda_value": 0.1,
+          "shrink_mae": 0.31637442734317817,
+          "best_text_method": "biomedbert_entity_exposure",
+          "best_text_mae": 0.34089662828188166,
+          "shrink_minus_best_text": -0.024522200938703498,
+          "best_constant_method": "zero",
+          "best_constant_mae": 0.31829360103926646,
+          "shrink_minus_best_constant": -0.0019191736960882944,
+          "shrink_drug_order": 0.07828405554535603
+        },
+        {
+          "task_id": "kt_21f23ee980bdee659aea",
+          "cell_type": "NK cells",
+          "donor_id": "donor_1",
+          "lambda_value": 0.1,
+          "shrink_mae": 0.380806050511476,
+          "best_text_method": "biomedbert_entity_exposure",
+          "best_text_mae": 0.3917116699095958,
+          "shrink_minus_best_text": -0.010905619398119848,
+          "best_constant_method": "source_median",
+          "best_constant_mae": 0.38279889170342946,
+          "shrink_minus_best_constant": -0.001992841191953476,
+          "shrink_drug_order": 0.09579986214831897
+        },
+        {
+          "task_id": "kt_9082e3fdd92c8eb20f64",
+          "cell_type": "NK cells",
+          "donor_id": "donor_0",
+          "lambda_value": 0.1,
+          "shrink_mae": 0.4154519655660716,
+          "best_text_method": "biomedbert_entity_exposure",
+          "best_text_mae": 0.42043989323361053,
+          "shrink_minus_best_text": -0.004987927667538916,
+          "best_constant_method": "source_mean",
+          "best_constant_mae": 0.41504074685908826,
+          "shrink_minus_best_constant": 0.0004112187069833517,
+          "shrink_drug_order": 0.09618972092988129
+        },
+        {
+          "task_id": "kt_c85a4378b5936096736f",
+          "cell_type": "T cells CD4+",
+          "donor_id": "donor_1",
+          "lambda_value": 0.15,
+          "shrink_mae": 0.2747032604040024,
+          "best_text_method": "biomedbert_entity_exposure",
+          "best_text_mae": 0.2855405669527167,
+          "shrink_minus_best_text": -0.010837306548714287,
+          "best_constant_method": "source_median",
+          "best_constant_mae": 0.2791654454935451,
+          "shrink_minus_best_constant": -0.004462185089542714,
+          "shrink_drug_order": 0.1353912491252442
+        },
+        {
+          "task_id": "kt_cc0a8fe7ba0f19cf9691",
+          "cell_type": "T cells CD4+",
+          "donor_id": "donor_0",
+          "lambda_value": 0.15,
+          "shrink_mae": 0.27733548926816054,
+          "best_text_method": "biomedbert_entity_exposure",
+          "best_text_mae": 0.2829675587255612,
+          "shrink_minus_best_text": -0.005632069457400635,
+          "best_constant_method": "source_median",
+          "best_constant_mae": 0.27987103205384695,
+          "shrink_minus_best_constant": -0.0025355427856864066,
+          "shrink_drug_order": 0.14990232030260453
+        },
+        {
+          "task_id": "kt_d54f075599c244d42b1b",
+          "cell_type": "T cells CD4+",
+          "donor_id": "donor_2",
+          "lambda_value": 0.15,
+          "shrink_mae": 0.27166900991040843,
+          "best_text_method": "biomedbert_entity_exposure",
+          "best_text_mae": 0.27961313343494454,
+          "shrink_minus_best_text": -0.007944123524536106,
+          "best_constant_method": "source_mean",
+          "best_constant_mae": 0.2740313028504252,
+          "shrink_minus_best_constant": -0.0023622929400167747,
+          "shrink_drug_order": 0.13683466547153794
+        }
+      ]
+    }
+  ],
+  "source_grid": [
+    {
+      "task_id": "kt_075e9245b591d87b1e5a",
+      "cell_type": "NK cells",
+      "query_donor": "donor_2",
+      "lambda_value": 0.1,
+      "unique_minimum": true,
+      "source_objective": 0.39958112843393556,
+      "source_objective_at_zero": 0.4027175968524057,
+      "source_objective_at_one": 0.5339210754735438,
+      "neighbor_below_gap": 0.0010351672339092843,
+      "neighbor_above_gap": 2.8873691248709754e-05
+    },
+    {
+      "task_id": "kt_21f23ee980bdee659aea",
+      "cell_type": "NK cells",
+      "query_donor": "donor_1",
+      "lambda_value": 0.1,
+      "unique_minimum": true,
+      "source_objective": 0.36865119100012733,
+      "source_objective_at_zero": 0.3700989031968094,
+      "source_objective_at_one": 0.506084939145867,
+      "neighbor_below_gap": 0.00019115512846129556,
+      "neighbor_above_gap": 0.0008474458854566547
+    },
+    {
+      "task_id": "kt_9082e3fdd92c8eb20f64",
+      "cell_type": "NK cells",
+      "query_donor": "donor_0",
+      "lambda_value": 0.1,
+      "unique_minimum": true,
+      "source_objective": 0.3519320827376,
+      "source_objective_at_zero": 0.3529454781748951,
+      "source_objective_at_one": 0.4822482707553632,
+      "neighbor_below_gap": 2.6778224569590225e-05,
+      "neighbor_above_gap": 0.0009254393399614202
+    },
+    {
+      "task_id": "kt_c85a4378b5936096736f",
+      "cell_type": "T cells CD4+",
+      "query_donor": "donor_1",
+      "lambda_value": 0.15,
+      "unique_minimum": true,
+      "source_objective": 0.2773012934234823,
+      "source_objective_at_zero": 0.28157530488629157,
+      "source_objective_at_one": 0.36384873682235386,
+      "neighbor_below_gap": 0.0006615842814231554,
+      "neighbor_above_gap": 8.276548739416523e-05
+    },
+    {
+      "task_id": "kt_cc0a8fe7ba0f19cf9691",
+      "cell_type": "T cells CD4+",
+      "query_donor": "donor_0",
+      "lambda_value": 0.15,
+      "unique_minimum": true,
+      "source_objective": 0.2766404946567736,
+      "source_objective_at_zero": 0.2791399543874825,
+      "source_objective_at_one": 0.36732945704073816,
+      "neighbor_below_gap": 0.00010818926553290975,
+      "neighbor_above_gap": 0.0006120267507392918
+    },
+    {
+      "task_id": "kt_d54f075599c244d42b1b",
+      "cell_type": "T cells CD4+",
+      "query_donor": "donor_2",
+      "lambda_value": 0.15,
+      "unique_minimum": true,
+      "source_objective": 0.2778672592014775,
+      "source_objective_at_zero": 0.28150697195060664,
+      "source_objective_at_one": 0.36455061018536805,
+      "neighbor_below_gap": 0.00046145242090145366,
+      "neighbor_above_gap": 0.00026607697072905667
+    }
+  ],
+  "task_wins": [
+    {
+      "task_id": "kt_075e9245b591d87b1e5a",
+      "cell_type": "NK cells",
+      "donor_id": "donor_2",
+      "lambda_value": 0.1,
+      "shrink_mae": 0.31637442734317817,
+      "best_text_method": "biomedbert_entity_exposure",
+      "best_text_mae": 0.34089662828188166,
+      "shrink_minus_best_text": -0.024522200938703498,
+      "best_constant_method": "zero",
+      "best_constant_mae": 0.31829360103926646,
+      "shrink_minus_best_constant": -0.0019191736960882944,
+      "shrink_drug_order": 0.07828405554535603
+    },
+    {
+      "task_id": "kt_21f23ee980bdee659aea",
+      "cell_type": "NK cells",
+      "donor_id": "donor_1",
+      "lambda_value": 0.1,
+      "shrink_mae": 0.380806050511476,
+      "best_text_method": "biomedbert_entity_exposure",
+      "best_text_mae": 0.3917116699095958,
+      "shrink_minus_best_text": -0.010905619398119848,
+      "best_constant_method": "source_median",
+      "best_constant_mae": 0.38279889170342946,
+      "shrink_minus_best_constant": -0.001992841191953476,
+      "shrink_drug_order": 0.09579986214831897
+    },
+    {
+      "task_id": "kt_9082e3fdd92c8eb20f64",
+      "cell_type": "NK cells",
+      "donor_id": "donor_0",
+      "lambda_value": 0.1,
+      "shrink_mae": 0.4154519655660716,
+      "best_text_method": "biomedbert_entity_exposure",
+      "best_text_mae": 0.42043989323361053,
+      "shrink_minus_best_text": -0.004987927667538916,
+      "best_constant_method": "source_mean",
+      "best_constant_mae": 0.41504074685908826,
+      "shrink_minus_best_constant": 0.0004112187069833517,
+      "shrink_drug_order": 0.09618972092988129
+    },
+    {
+      "task_id": "kt_c85a4378b5936096736f",
+      "cell_type": "T cells CD4+",
+      "donor_id": "donor_1",
+      "lambda_value": 0.15,
+      "shrink_mae": 0.2747032604040024,
+      "best_text_method": "biomedbert_entity_exposure",
+      "best_text_mae": 0.2855405669527167,
+      "shrink_minus_best_text": -0.010837306548714287,
+      "best_constant_method": "source_median",
+      "best_constant_mae": 0.2791654454935451,
+      "shrink_minus_best_constant": -0.004462185089542714,
+      "shrink_drug_order": 0.1353912491252442
+    },
+    {
+      "task_id": "kt_cc0a8fe7ba0f19cf9691",
+      "cell_type": "T cells CD4+",
+      "donor_id": "donor_0",
+      "lambda_value": 0.15,
+      "shrink_mae": 0.27733548926816054,
+      "best_text_method": "biomedbert_entity_exposure",
+      "best_text_mae": 0.2829675587255612,
+      "shrink_minus_best_text": -0.005632069457400635,
+      "best_constant_method": "source_median",
+      "best_constant_mae": 0.27987103205384695,
+      "shrink_minus_best_constant": -0.0025355427856864066,
+      "shrink_drug_order": 0.14990232030260453
+    },
+    {
+      "task_id": "kt_d54f075599c244d42b1b",
+      "cell_type": "T cells CD4+",
+      "donor_id": "donor_2",
+      "lambda_value": 0.15,
+      "shrink_mae": 0.27166900991040843,
+      "best_text_method": "biomedbert_entity_exposure",
+      "best_text_mae": 0.27961313343494454,
+      "shrink_minus_best_text": -0.007944123524536106,
+      "best_constant_method": "source_mean",
+      "best_constant_mae": 0.2740313028504252,
+      "shrink_minus_best_constant": -0.0023622929400167747,
+      "shrink_drug_order": 0.13683466547153794
+    }
+  ],
+  "macro": {
+    "bge_entity_exposure": {
+      "mae_mean": 0.3493820645638348,
+      "gene_spearman_mean": 0.1065639773142125,
+      "sd_ratio_of_gene_means": 0.5530601370645523,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.5608782761524389
+    },
+    "biomedbert_entity_exposure": {
+      "mae_mean": 0.33352824175638507,
+      "gene_spearman_mean": 0.07863175610385766,
+      "sd_ratio_of_gene_means": 0.3252128702421381,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.33040474920461554
+    },
+    "identity_exposure": {
+      "mae_mean": 0.3725677381998366,
+      "gene_spearman_mean": 0.11539853470726866,
+      "sd_ratio_of_gene_means": 0.7319649994644202,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.7423377311134691
+    },
+    "medcpt_article_entity_exposure": {
+      "mae_mean": 0.34329039322152505,
+      "gene_spearman_mean": 0.09783490814031015,
+      "sd_ratio_of_gene_means": 0.4658212460019131,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.47286782938136507
+    },
+    "medcpt_query_entity_exposure": {
+      "mae_mean": 0.34948156676010605,
+      "gene_spearman_mean": 0.10024605064032172,
+      "sd_ratio_of_gene_means": 0.5329642930384297,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.5409469298585768
+    },
+    "morgan_entity_exposure": {
+      "mae_mean": 0.36851364478827286,
+      "gene_spearman_mean": 0.11615856804463745,
+      "sd_ratio_of_gene_means": 0.7084801184871281,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.7179761950321063
+    },
+    "qwen3_entity_exposure": {
+      "mae_mean": 0.3492130161130874,
+      "gene_spearman_mean": 0.1064817292821214,
+      "sd_ratio_of_gene_means": 0.5542092803548817,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.5613749123009542
+    },
+    "same_drug_source_mean": {
+      "mae_mean": 0.3773397128026298,
+      "gene_spearman_mean": 0.11540031225382383,
+      "sd_ratio_of_gene_means": 0.7616090164959243,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.7724197680037082
+    },
+    "same_drug_source_mean__source_calibrated_zero_shrink": {
+      "mae_mean": 0.32272336716721617,
+      "gene_spearman_mean": 0.11540031225382383,
+      "sd_ratio_of_gene_means": 0.09524566948605942,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.09654702578530305
+    },
+    "sapbert_entity_exposure": {
+      "mae_mean": 0.34822946068034594,
+      "gene_spearman_mean": 0.09744918441716569,
+      "sd_ratio_of_gene_means": 0.5191866415738137,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.5263640873660864
+    },
+    "source_mean": {
+      "mae_mean": 0.3264083263327328,
+      "gene_spearman_mean": null,
+      "sd_ratio_of_gene_means": 0.0,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.0
+    },
+    "source_median": {
+      "mae_mean": 0.32613285490216215,
+      "gene_spearman_mean": null,
+      "sd_ratio_of_gene_means": 0.0,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.0
+    },
+    "tfidf_entity_exposure": {
+      "mae_mean": 0.3746981095648325,
+      "gene_spearman_mean": 0.11543328550900542,
+      "sd_ratio_of_gene_means": 0.7453483374300858,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.7558986922000568
+    },
+    "zero": {
+      "mae_mean": 0.3265865374838631,
+      "gene_spearman_mean": null,
+      "sd_ratio_of_gene_means": 0.0,
+      "mean_gene_sd_ratio_nonconstant_truth": 0.0
+    }
+  },
+  "improvements": {
+    "shrink_minus_same_drug": -0.05461634563541362,
+    "relative_mae_reduction_same_drug": 0.14474051837735163,
+    "shrink_minus_best_text": -0.0108048745891689,
+    "shrink_minus_best_constant_macro": -0.003409487734945982
+  },
+  "supported_claim": "A source-only zero-centered scalar amplitude control improves MAE versus every text encoder in all six fixed tasks, retaining SameDrug drug ranks. This covers the original text-versus-unscaled-SameDrug error advantage without additional semantic features.",
+  "boundaries": [
+    "Single retrospective within-study, within-cell-type seen-drug donor-transfer diagnostic; six tasks share source donors and are not independent biological replicates.",
+    "Original target outcomes were already examined. Code/log/timestamps/hash records are consistent with sealing all six calibrations before the new logical target-truth reads; they do not prove prospective blindness or enforce physical data isolation.",
+    "Raw source targets, predictions and truth NPZ are omitted. This audit cannot independently recompute per-condition MAE or per-gene Spearman from arrays, verify raw file bytes, recompute source L1 losses, or prove historical access order.",
+    "Positive scalar scaling preserves rank by construction and is verified exactly in the supplied per-gene records; it is not an independently discovered biological property.",
+    "Zero-centered shrinkage changes shared gene bias and across-drug variability together; it does not identify the internal cause of LM predictions or isolate technical noise from biological donor effects.",
+    "SD ratio is the per-task ratio of mean predicted gene SD to mean observed gene SD, then equal donor/type aggregation; it does not measure fraction of all response amplitude recovered.",
+    "One-source reciprocal calibration is applied to two-source-mean transfer; genes are fixed from both outer-source controls rather than reselected within each calibration direction.",
+    "Best text and best constant per-task values are descriptive evaluation envelopes, not target-selected deployment algorithms.",
+    "No formal p-values or independent-task uncertainty are inferred; median-centered calibration and other planned experiments are not completed by these records."
+  ]
+}

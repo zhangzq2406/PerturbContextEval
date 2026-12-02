@@ -1,0 +1,17 @@
+{
+  "historical_review_package": "2026-11-15",
+  "current_public_release": "2026.11.28-v12-compact",
+  "current_metadata": "RELEASE_VERSION.json",
+  "scientific_snapshot": "2026.11.13",
+  "remote_version_match_verified": false,
+  "historical_review_data_root": "PerturbContextAlign_Review_Data",
+  "public_data_root": "PerturbContextAlign_Figshare",
+  "historical_wrapper": "review_demo.py",
+  "historical_numeric_source_files": 77,
+  "current_numeric_source_files": 43,
+  "historical_demo_supported_by_current_data": false,
+  "license": "MIT",
+  "manuscript_title": "Benchmarking pretrained text representations of single-cell perturbation context",
+  "title_revision": "v12",
+  "scientific_content_changed_for_title_revision": false
+}

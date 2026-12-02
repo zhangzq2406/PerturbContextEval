@@ -1,0 +1,4 @@
+contrast	interaction_repeat_rsa	n_drugs	n_genes	endpoint
+A549->K562	0.69051458031197788	187	2099	centered context-shift geometry; not an alignment ceiling
+A549->MCF7	0.63817767697202754	187	2099	centered context-shift geometry; not an alignment ceiling
+K562->MCF7	0.62529789348455767	187	2099	centered context-shift geometry; not an alignment ceiling

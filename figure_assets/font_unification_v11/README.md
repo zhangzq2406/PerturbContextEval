@@ -1,0 +1,3 @@
+# Self-contained v11 font replay
+
+This minimal package preserves the original relative input layout used by the final font stage. It contains seven pre-font composition snapshots, native source panels, registered glyph masks/ROIs and the verified 93-value heatmap reference. Run the repository entry point `python figure_assets/rebuild_current.py --outdir /tmp/perturbcontextalign_v11_figures`; it works in a new copy of this directory and verifies all seven accepted page renders. The `audit/` directory contains figure-only reproducibility evidence. Historical private-machine prefixes in non-executable provenance fields have been replaced by `historical-release/`; functional replay paths remain relative.

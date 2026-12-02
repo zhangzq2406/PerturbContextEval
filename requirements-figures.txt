@@ -1,0 +1,9 @@
+# Figure reconstruction dependencies; scientific-analysis requirements are separate.
+numpy
+pandas
+scipy
+matplotlib
+PyMuPDF
+Pillow
+opencv-python-headless
+shapely

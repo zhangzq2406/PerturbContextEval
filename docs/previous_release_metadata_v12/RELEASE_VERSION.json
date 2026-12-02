@@ -1,0 +1,22 @@
+{
+  "release": "2026.11.28-v12-compact",
+  "date": "2026-11-28",
+  "scientific_snapshot": "2026.11.13",
+  "figure_layout_snapshot": "2026-11-25",
+  "typography_snapshot": "v11",
+  "remote_version_match_verified": false,
+  "license": "MIT",
+  "companion_data_root": "PerturbContextAlign_Figshare",
+  "numeric_source_files": 43,
+  "complete_figures": 7,
+  "lettered_panels": 29,
+  "source_data_scope": "Only the 43 unique files directly referenced by the current FIGURE_SOURCE_MAP.tsv",
+  "companion_contains_display_assets": false,
+  "companion_contains_full_demo_inputs": false,
+  "current_integrity_checker": "tools/verify_figure_source_tables.py",
+  "historical_full_numerical_demo": "review_demo.py",
+  "historical_full_demo_requires": "77 source_data files, supporting records and immutable manuscript table reference from the preceding full release",
+  "manuscript_title": "Benchmarking pretrained text representations of single-cell perturbation context",
+  "title_revision": "v12",
+  "scientific_content_changed_for_title_revision": false
+}

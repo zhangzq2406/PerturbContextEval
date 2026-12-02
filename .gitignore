@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+outputs/
+resolved_configs/
+*.h5ad
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.log
+*.pid
+.DS_Store
+
+# Redundant SVG figure exports
+/figure_assets/main/figures/Figure_2.svg
+/figure_assets/supplement/figures/Figure_S1.svg
+/figure_assets/supplement/figures/Figure_S3.svg
+
+# Redundant SVG figure exports
+/figure_assets/frozen/Figure_2.svg
+/figure_assets/frozen/Figure_S1.svg
+/figure_assets/frozen/Figure_S3.svg

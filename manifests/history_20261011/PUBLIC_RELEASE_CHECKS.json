@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "original_records": {
+    "github_original_analysis_config_inputs_provenance": "BYTE_IDENTICAL",
+    "figshare_original_records_and_sources": "BYTE_IDENTICAL"
+  },
+  "unit_tests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "analysis_cli_help": [
+    "run_all.py",
+    "op3_shrinkage.py",
+    "context_interaction.py"
+  ],
+  "all_public_python_ast_parse": 87,
+  "cache_free_redraw": {
+    "revised_figure_pages": 5,
+    "plot_coordinates_rows": 325,
+    "coordinates_identical_after_column_reorder": true,
+    "experiments_rerun": false
+  },
+  "current_inventory": {
+    "main_figures": 2,
+    "supplementary_figures": 6,
+    "whole_figure_formats": 24,
+    "panels": 30,
+    "panel_formats": 90,
+    "main_pdf_pages": 6,
+    "supplement_pdf_pages": 19,
+    "merged_pdf_pages": 25,
+    "merged_pdf_links": 82
+  }
+}

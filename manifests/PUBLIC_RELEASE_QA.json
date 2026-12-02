@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "version": "2026.11.28-v12-compact",
+  "prepared_date": "2026-11-28",
+  "remote_upload_performed": false,
+  "figure_source_tables": 43,
+  "figure_source_table_bytes": 2957181,
+  "display_units": 30,
+  "all_selected_source_table_bytes_unchanged": true,
+  "rows_or_columns_removed_within_selected_tables": false,
+  "scientific_code_configuration_test_input_and_binding_files_unchanged": 161,
+  "additional_MIT_license_unchanged": true,
+  "prior_full_data_checks": "214 numerical identities and full-summary replay passed on the preceding full data archive; that archive is required to run review_demo.py.",
+  "figure_reconstruction": "Seven approved v11 figures and the complete font replay tree retain their bytes. The preceding actual full replay had zero PDF-render differences at 144 dpi; not rerun for this data-subset packaging revision.",
+  "data_archive_excludes": [
+    "figures",
+    "records",
+    "audit reports",
+    "historical releases",
+    "validation logs",
+    "manuscript numerical-reference source"
+  ],
+  "model_or_statistical_rerun": false,
+  "manuscript_title": "Benchmarking pretrained text representations of single-cell perturbation context",
+  "title_revision": "v12",
+  "title_revision_scope": "Current title/citation/release metadata only; source tables, protected scientific code and artwork unchanged",
+  "inherited_v11_compact_checks": "43-table source-map/hash/size verification and 32 public code tests",
+  "current_title_checks": "CFF parse, approved-title current-entry matching, file-integrity and unchanged-content hashes",
+  "full_fonts_or_214_identity_demo_rerun_for_title_revision": false
+}

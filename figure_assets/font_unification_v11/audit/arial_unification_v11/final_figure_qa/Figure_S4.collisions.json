@@ -1,0 +1,564 @@
+{
+  "pdf": "work/arial_unification_20261127_v11/package/editable_sources/figures/supplement/Figure_S4.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 36,
+  "text_trace_count": 36,
+  "stroke_path_count": 200,
+  "filled_region_count": 200,
+  "image_region_count": 15,
+  "summary": {
+    "fail": 18,
+    "warn": 6,
+    "contained_fill_overlays": 6,
+    "contained_image_overlays": 33
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 98.7% of the smaller box",
+      "text": "GO BP",
+      "text_bbox": [
+        302.92669677734375,
+        109.17669677734375,
+        322.82470703125,
+        129.51168823242188
+      ],
+      "other_text": "(n=5)",
+      "other_bbox": [
+        308.3931884765625,
+        115.45507049560547,
+        322.911865234375,
+        129.6053466796875
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 7.7% of the smaller box",
+      "text": "GO BP",
+      "text_bbox": [
+        302.92669677734375,
+        109.17669677734375,
+        322.82470703125,
+        129.51168823242188
+      ],
+      "other_text": "Reactome",
+      "other_bbox": [
+        321.1300048828125,
+        111.00987243652344,
+        348.94317626953125,
+        133.38986206054688
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 12.3% of the smaller box",
+      "text": "(n=5)",
+      "text_bbox": [
+        308.3931884765625,
+        115.45507049560547,
+        322.911865234375,
+        129.6053466796875
+      ],
+      "other_text": "Reactome",
+      "other_bbox": [
+        321.1300048828125,
+        111.00987243652344,
+        348.94317626953125,
+        133.38986206054688
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 99.4% of the smaller box",
+      "text": "Reactome",
+      "text_bbox": [
+        321.1300048828125,
+        111.00987243652344,
+        348.94317626953125,
+        133.38986206054688
+      ],
+      "other_text": "(n=5)",
+      "other_bbox": [
+        334.51165771484375,
+        115.45507049560547,
+        349.0303039550781,
+        129.60531616210938
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 14.7% of the smaller box",
+      "text": "Reactome",
+      "text_bbox": [
+        321.1300048828125,
+        111.00987243652344,
+        348.94317626953125,
+        133.38986206054688
+      ],
+      "other_text": "STRING PPI",
+      "other_bbox": [
+        344.8660888671875,
+        108.83627319335938,
+        375.0615539550781,
+        135.60707092285156
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 28.7% of the smaller box",
+      "text": "(n=5)",
+      "text_bbox": [
+        334.51165771484375,
+        115.45507049560547,
+        349.0303039550781,
+        129.60531616210938
+      ],
+      "other_text": "STRING PPI",
+      "other_bbox": [
+        344.8660888671875,
+        108.83627319335938,
+        375.0615539550781,
+        135.60707092285156
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 99.4% of the smaller box",
+      "text": "STRING PPI",
+      "text_bbox": [
+        344.8660888671875,
+        108.83627319335938,
+        375.0615539550781,
+        135.60707092285156
+      ],
+      "other_text": "(n=5)",
+      "other_bbox": [
+        360.6300048828125,
+        115.45503997802734,
+        375.148681640625,
+        129.60531616210938
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 98.7% of the smaller box",
+      "text": "ESM2",
+      "text_bbox": [
+        383.0185241699219,
+        109.32052612304688,
+        401.1799011230469,
+        129.51162719726562
+      ],
+      "other_text": "(n=5)",
+      "other_bbox": [
+        386.7484130859375,
+        115.45500946044922,
+        401.2670593261719,
+        129.60528564453125
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.3% of the smaller box",
+      "text": "Morgan",
+      "text_bbox": [
+        404.95123291015625,
+        110.55711364746094,
+        427.2983703613281,
+        129.51161193847656
+      ],
+      "other_text": "(n=4)",
+      "other_bbox": [
+        420.02630615234375,
+        112.45309448242188,
+        447.485107421875,
+        138.58056640625
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 57.8% of the smaller box",
+      "text": "(n=4)",
+      "text_bbox": [
+        420.02630615234375,
+        112.45309448242188,
+        447.485107421875,
+        138.58056640625
+      ],
+      "other_text": "Drug targets",
+      "other_bbox": [
+        439.359130859375,
+        115.85671997070312,
+        453.4167785644531,
+        129.51161193847656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 58.5% of the smaller box",
+      "text": "(n=4)",
+      "text_bbox": [
+        420.02630615234375,
+        112.45309448242188,
+        447.485107421875,
+        138.58056640625
+      ],
+      "other_text": "(n=3)",
+      "other_bbox": [
+        438.9852294921875,
+        115.45500946044922,
+        453.50390625,
+        129.60525512695312
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 9.4% of the smaller box",
+      "text": "(n=3)",
+      "text_bbox": [
+        438.9852294921875,
+        115.45500946044922,
+        453.50390625,
+        129.60525512695312
+      ],
+      "other_text": "Drug MoA",
+      "other_bbox": [
+        452.1339111328125,
+        110.84965515136719,
+        479.5351257324219,
+        133.0064697265625
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "Drug targets",
+      "text_bbox": [
+        439.359130859375,
+        115.85671997070312,
+        453.4167785644531,
+        129.51161193847656
+      ],
+      "other_text": "(n=3)",
+      "other_bbox": [
+        438.9852294921875,
+        115.45500946044922,
+        453.50390625,
+        129.60525512695312
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 9.1% of the smaller box",
+      "text": "Drug targets",
+      "text_bbox": [
+        439.359130859375,
+        115.85671997070312,
+        453.4167785644531,
+        129.51161193847656
+      ],
+      "other_text": "Drug MoA",
+      "other_bbox": [
+        452.1339111328125,
+        110.84965515136719,
+        479.5351257324219,
+        133.0064697265625
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.6% of the smaller box",
+      "text": "Drug MoA",
+      "text_bbox": [
+        452.1339111328125,
+        110.84965515136719,
+        479.5351257324219,
+        133.0064697265625
+      ],
+      "other_text": "(n=3)",
+      "other_bbox": [
+        471.31689453125,
+        111.12847900390625,
+        501.14520263671875,
+        139.46133422851562
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 67.9% of the smaller box",
+      "text": "(n=3)",
+      "text_bbox": [
+        471.31689453125,
+        111.12847900390625,
+        501.14520263671875,
+        139.46133422851562
+      ],
+      "other_text": "Target React.",
+      "other_bbox": [
+        491.59588623046875,
+        115.85665893554688,
+        505.6535339355469,
+        129.51156616210938
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 68.3% of the smaller box",
+      "text": "(n=3)",
+      "text_bbox": [
+        471.31689453125,
+        111.12847900390625,
+        501.14520263671875,
+        139.46133422851562
+      ],
+      "other_text": "(n=3)",
+      "other_bbox": [
+        491.22198486328125,
+        115.45494842529297,
+        505.7406921386719,
+        129.605224609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 100.0% of the smaller box",
+      "text": "Target React.",
+      "text_bbox": [
+        491.59588623046875,
+        115.85665893554688,
+        505.6535339355469,
+        129.51156616210938
+      ],
+      "other_text": "(n=3)",
+      "other_bbox": [
+        491.22198486328125,
+        115.45494842529297,
+        505.7406921386719,
+        129.605224609375
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "MedCPT Article",
+      "text_bbox": [
+        19.01515007019043,
+        98.36429595947266,
+        68.56504821777344,
+        105.44674682617188
+      ],
+      "other_text": null,
+      "other_bbox": [
+        32.681739807128906,
+        18.94952392578125,
+        255.04226684570312,
+        153.3763427734375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        112000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "MedCPT Query",
+      "text_bbox": [
+        20.194364547729492,
+        115.8798599243164,
+        69.36073303222656,
+        122.96231079101562
+      ],
+      "other_text": null,
+      "other_bbox": [
+        32.681739807128906,
+        18.94952392578125,
+        255.04226684570312,
+        153.3763427734375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        112000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "BiomedBERT",
+      "text_bbox": [
+        27.48556137084961,
+        80.84874725341797,
+        70.36157989501953,
+        87.93119812011719
+      ],
+      "other_text": null,
+      "other_bbox": [
+        32.681739807128906,
+        18.94952392578125,
+        255.04226684570312,
+        153.3763427734375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        112000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Qwen3-0.6B",
+      "text_bbox": [
+        29.01355743408203,
+        45.81761932373047,
+        68.36360168457031,
+        52.90007019042969
+      ],
+      "other_text": null,
+      "other_bbox": [
+        32.681739807128906,
+        18.94952392578125,
+        255.04226684570312,
+        153.3763427734375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        112000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "Knowledge text − P4 · ΔRSA",
+      "text_bbox": [
+        102.33012390136719,
+        143.26519775390625,
+        203.5371856689453,
+        151.20611572265625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        17.035640716552734,
+        21.263778686523438,
+        252.0910186767578,
+        148.85833740234375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        4
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "Fusion − best",
+      "text_bbox": [
+        431.2882080078125,
+        35.00590896606445,
+        468.5004577636719,
+        41.18032455444336
+      ],
+      "other_text": null,
+      "other_bbox": [
+        297.81646728515625,
+        19.080612182617188,
+        466.6488037109375,
+        47.825775146484375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        10
+      ]
+    }
+  ]
+}

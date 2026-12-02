@@ -1,0 +1,73 @@
+dataset_id	model_key	view	context_rsa_macro_mean	nearest_context_hit_gain_macro_mean
+kaggle_cross_patient	bge_m3	P1		0.0
+kaggle_cross_patient	bge_m3	P2	-0.1906349206349206	-0.0565432098765431
+kaggle_cross_patient	bge_m3	P3		0.0
+kaggle_cross_patient	bge_m3	P4	-0.2857142857142857	-0.0985185185185185
+kaggle_cross_patient	qwen3_0_6b	P1		0.0
+kaggle_cross_patient	qwen3_0_6b	P2	0.0953703703703703	0.2058024691358025
+kaggle_cross_patient	qwen3_0_6b	P3		0.0
+kaggle_cross_patient	qwen3_0_6b	P4	0.1024867724867724	0.2150617283950617
+kaggle_cross_patient	sapbert	P1		0.0
+kaggle_cross_patient	sapbert	P2	-0.3099999999999999	-0.1546913580246913
+kaggle_cross_patient	sapbert	P3		0.0
+kaggle_cross_patient	sapbert	P4	-0.2188095238095237	-0.1479012345679012
+kaggle_cross_patient	biomedbert	P1		0.0
+kaggle_cross_patient	biomedbert	P2	-0.2355291005291004	-0.0071604938271604
+kaggle_cross_patient	biomedbert	P3		0.0
+kaggle_cross_patient	biomedbert	P4	-0.2717989417989417	-0.0337037037037036
+kaggle_cross_patient	medcpt_article	P1		0.0
+kaggle_cross_patient	medcpt_article	P2	0.0862698412698412	0.2119753086419753
+kaggle_cross_patient	medcpt_article	P3		0.0
+kaggle_cross_patient	medcpt_article	P4	0.0393121693121693	0.1662962962962963
+kaggle_cross_patient	medcpt_query	P1		0.0
+kaggle_cross_patient	medcpt_query	P2	-0.2367989417989418	0.0304938271604938
+kaggle_cross_patient	medcpt_query	P3		0.0
+kaggle_cross_patient	medcpt_query	P4	-0.24005291005291	0.0138271604938272
+mcfarland_2020	bge_m3	P1		0.0
+mcfarland_2020	bge_m3	P2	-0.045943233050822	0.0143496676289574
+mcfarland_2020	bge_m3	P3		0.0
+mcfarland_2020	bge_m3	P4	-0.0314372708202837	0.0086197464983406
+mcfarland_2020	qwen3_0_6b	P1		0.0
+mcfarland_2020	qwen3_0_6b	P2	-0.0137903390769227	-0.0039712930401605
+mcfarland_2020	qwen3_0_6b	P3		0.0
+mcfarland_2020	qwen3_0_6b	P4	0.010953347890909	-0.0103992803516563
+mcfarland_2020	sapbert	P1		0.0
+mcfarland_2020	sapbert	P2	0.0435901104749878	0.016978296057628
+mcfarland_2020	sapbert	P3		0.0
+mcfarland_2020	sapbert	P4	0.0669154131914999	0.0442656678395038
+mcfarland_2020	biomedbert	P1		0.0
+mcfarland_2020	biomedbert	P2	0.0828163547296504	0.0393649493312866
+mcfarland_2020	biomedbert	P3		0.0
+mcfarland_2020	biomedbert	P4	0.0964085344045508	0.0619893942370894
+mcfarland_2020	medcpt_article	P1		0.0
+mcfarland_2020	medcpt_article	P2	0.0183571232468341	-0.0002924301740225
+mcfarland_2020	medcpt_article	P3		0.0
+mcfarland_2020	medcpt_article	P4	0.0106403527292935	0.0063840213243595
+mcfarland_2020	medcpt_query	P1		0.0
+mcfarland_2020	medcpt_query	P2	-0.0300002813500276	0.0088940416265792
+mcfarland_2020	medcpt_query	P3		0.0
+mcfarland_2020	medcpt_query	P4	-0.0097646295012579	-0.0046480831549624
+srivatsan_sciplex3	bge_m3	P1		0.0
+srivatsan_sciplex3	bge_m3	P2	0.2713333333333333	0.1222222222222222
+srivatsan_sciplex3	bge_m3	P3		0.0
+srivatsan_sciplex3	bge_m3	P4	0.2626666666666666	0.1173333333333333
+srivatsan_sciplex3	qwen3_0_6b	P1		0.0
+srivatsan_sciplex3	qwen3_0_6b	P2	0.1653333333333333	0.0742222222222222
+srivatsan_sciplex3	qwen3_0_6b	P3		0.0
+srivatsan_sciplex3	qwen3_0_6b	P4	0.1673333333333333	0.0755555555555555
+srivatsan_sciplex3	sapbert	P1		0.0
+srivatsan_sciplex3	sapbert	P2	0.116	0.0511111111111111
+srivatsan_sciplex3	sapbert	P3		0.0
+srivatsan_sciplex3	sapbert	P4	-0.034	-0.0133333333333333
+srivatsan_sciplex3	biomedbert	P1		0.0
+srivatsan_sciplex3	biomedbert	P2	0.0466666666666666	0.0191111111111111
+srivatsan_sciplex3	biomedbert	P3		0.0
+srivatsan_sciplex3	biomedbert	P4	0.0053333333333333	0.0039999999999999
+srivatsan_sciplex3	medcpt_article	P1		0.0
+srivatsan_sciplex3	medcpt_article	P2	0.252	0.1115555555555555
+srivatsan_sciplex3	medcpt_article	P3		0.0
+srivatsan_sciplex3	medcpt_article	P4	0.262	0.1151111111111111
+srivatsan_sciplex3	medcpt_query	P1		0.0
+srivatsan_sciplex3	medcpt_query	P2	0.1453333333333333	0.0653333333333333
+srivatsan_sciplex3	medcpt_query	P3		0.0
+srivatsan_sciplex3	medcpt_query	P4	-0.0006666666666666	-0.0008888888888888

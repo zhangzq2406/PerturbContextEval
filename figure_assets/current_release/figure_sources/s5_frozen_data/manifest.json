@@ -1,0 +1,50 @@
+[
+  {
+    "file": "per_task_metrics.tsv",
+    "sha256": "20c156a37fe5bc5318fbe26297feb742035eeb674ec52dde1f385571c9270c44",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/context_insight/01_OP3_shrinkage/per_task_metrics.tsv",
+    "bytes": 13827
+  },
+  {
+    "file": "macro_summary.tsv",
+    "sha256": "47dcdb6890694937ca2e80d7bf9f9a7d16f964c0129b793a6561a6b94c04b0bc",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/context_insight/01_OP3_shrinkage/macro_summary.tsv",
+    "bytes": 2631
+  },
+  {
+    "file": "source_calibration_scores.tsv",
+    "sha256": "d6030db8559d072b99f245f34db953c92577667b86e76567c56b98421d55240d",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/context_insight/01_OP3_shrinkage/source_calibration_scores.tsv",
+    "bytes": 16632
+  },
+  {
+    "file": "selected_lambdas.tsv",
+    "sha256": "2337e1a503441379dd1bf5a23145e03d1eb75a2c657642f1bdb6dd9448019aa2",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/context_insight/01_OP3_shrinkage/selected_lambdas.tsv",
+    "bytes": 2366
+  },
+  {
+    "file": "S5_loco_folds.tsv",
+    "sha256": "70d78c739abb8eeb9452f2c6d54499c937f82397acdd9c8eff7101846645a841",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/supplement/S5_loco_folds.tsv",
+    "bytes": 8814
+  },
+  {
+    "file": "S6_unseen.tsv",
+    "sha256": "655eabf5d65d916680504fac29a524f51d8a4ffcf9a209113fc7ceb2403e6331",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/supplement/S6_unseen.tsv",
+    "bytes": 49139
+  },
+  {
+    "file": "S6_state_sciplex.tsv",
+    "sha256": "61ba70bcc0eb7aebb6e376b7ebdbf6a9aac830964f282f338d602d0da30eba7f",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/supplement/S6_state_sciplex.tsv",
+    "bytes": 1425
+  },
+  {
+    "file": "S6_state_op3.tsv",
+    "sha256": "dca8b37f6ce25daf508dfb07b85fc989a55414c42040c7edd1b71dd5fe923497",
+    "archive_member": "PerturbContextAlign_Figshare/source_data/supplement/S6_state_op3.tsv",
+    "bytes": 3596
+  }
+]

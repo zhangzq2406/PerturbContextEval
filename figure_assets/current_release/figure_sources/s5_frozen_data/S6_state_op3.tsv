@@ -1,0 +1,55 @@
+cell_type	heldout_donor	MAE_reduction_with_state	method
+NK cells	donor_0	0.00031209900120038325	identity_exposure
+NK cells	donor_1	-0.0007290643290741028	identity_exposure
+NK cells	donor_2	0.001757860266244582	identity_exposure
+T cells CD4+	donor_0	5.200515614622869e-05	identity_exposure
+T cells CD4+	donor_1	0.0001760860092320793	identity_exposure
+T cells CD4+	donor_2	-0.0001940976571835895	identity_exposure
+NK cells	donor_0	0.00048301432983283155	tfidf_entity_exposure
+NK cells	donor_1	0.00028123188435241753	tfidf_entity_exposure
+NK cells	donor_2	0.002019603098292133	tfidf_entity_exposure
+T cells CD4+	donor_0	0.00033549925703502126	tfidf_entity_exposure
+T cells CD4+	donor_1	0.00022394213167048482	tfidf_entity_exposure
+T cells CD4+	donor_2	0.0004242219245917944	tfidf_entity_exposure
+NK cells	donor_0	0.00033853635371849933	morgan_entity_exposure
+NK cells	donor_1	-0.0007811833162529869	morgan_entity_exposure
+NK cells	donor_2	0.001680662822186485	morgan_entity_exposure
+T cells CD4+	donor_0	2.168066928259771e-05	morgan_entity_exposure
+T cells CD4+	donor_1	0.0001511704203743247	morgan_entity_exposure
+T cells CD4+	donor_2	-0.0002159292539965496	morgan_entity_exposure
+NK cells	donor_0	0.000353949439915513	bge_entity_exposure
+NK cells	donor_1	-0.0009042479346905163	bge_entity_exposure
+NK cells	donor_2	-4.009629479995169e-05	bge_entity_exposure
+T cells CD4+	donor_0	-0.00025392476088259563	bge_entity_exposure
+T cells CD4+	donor_1	0.0003053820339806168	bge_entity_exposure
+T cells CD4+	donor_2	-0.0010873956038759958	bge_entity_exposure
+NK cells	donor_0	0.00027018061820344164	sapbert_entity_exposure
+NK cells	donor_1	-0.001183449755866206	sapbert_entity_exposure
+NK cells	donor_2	0.0013014422219145838	sapbert_entity_exposure
+T cells CD4+	donor_0	-0.00012561594706750334	sapbert_entity_exposure
+T cells CD4+	donor_1	2.1002837445771583e-05	sapbert_entity_exposure
+T cells CD4+	donor_2	-0.0005276695234597284	sapbert_entity_exposure
+NK cells	donor_0	0.00037351225320231274	qwen3_entity_exposure
+NK cells	donor_1	-0.0012646731612988016	qwen3_entity_exposure
+NK cells	donor_2	-0.0001442428786497807	qwen3_entity_exposure
+T cells CD4+	donor_0	-0.00017412293803820145	qwen3_entity_exposure
+T cells CD4+	donor_1	0.00010890290289078397	qwen3_entity_exposure
+T cells CD4+	donor_2	-0.0010099776977572916	qwen3_entity_exposure
+NK cells	donor_0	0.002730200884177192	biomedbert_entity_exposure
+NK cells	donor_1	-0.005161423179475932	biomedbert_entity_exposure
+NK cells	donor_2	-0.08312347630631989	biomedbert_entity_exposure
+T cells CD4+	donor_0	-0.0032477923060345026	biomedbert_entity_exposure
+T cells CD4+	donor_1	-4.3010802239729085e-05	biomedbert_entity_exposure
+T cells CD4+	donor_2	-0.00873142653955744	biomedbert_entity_exposure
+NK cells	donor_0	0.000683235011976091	medcpt_article_entity_exposure
+NK cells	donor_1	-0.000317585753956906	medcpt_article_entity_exposure
+NK cells	donor_2	-0.0016496042301317182	medcpt_article_entity_exposure
+T cells CD4+	donor_0	-0.00035006116407498844	medcpt_article_entity_exposure
+T cells CD4+	donor_1	0.0003770447867473825	medcpt_article_entity_exposure
+T cells CD4+	donor_2	-0.0016408400348416619	medcpt_article_entity_exposure
+NK cells	donor_0	0.0003222767204750787	medcpt_query_entity_exposure
+NK cells	donor_1	-0.0011201371695331863	medcpt_query_entity_exposure
+NK cells	donor_2	5.169580099384508e-06	medcpt_query_entity_exposure
+T cells CD4+	donor_0	-7.989182674117412e-05	medcpt_query_entity_exposure
+T cells CD4+	donor_1	0.00010826872182062575	medcpt_query_entity_exposure
+T cells CD4+	donor_2	-0.0007357383735347445	medcpt_query_entity_exposure

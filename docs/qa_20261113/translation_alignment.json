@@ -1,0 +1,25 @@
+{
+  "main": {
+    "display_formulas_equal": 0,
+    "inline_math_equal": 7,
+    "numeric_tables_equal": 0,
+    "citations_labels_refs_figure_paths_equal": true,
+    "no_cjk_in_english": true
+  },
+  "supplement": {
+    "display_formulas_equal": 24,
+    "inline_math_equal": 141,
+    "numeric_tables_equal": 6,
+    "citations_labels_refs_figure_paths_equal": true,
+    "no_cjk_in_english": true
+  },
+  "chinese_authority_unchanged": true,
+  "english_minor_review_suggestions_applied": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5"
+  ],
+  "font_and_spacing": "English uses TeX Gyre Termes/Heros, 10 pt body, standard supplementary line spacing; formulas unchanged."
+}

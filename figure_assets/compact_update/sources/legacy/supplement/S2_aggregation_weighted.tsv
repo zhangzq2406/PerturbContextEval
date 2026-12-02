@@ -1,0 +1,13 @@
+model_key	model_display	metric	aggregation	n_datasets	weight_sum	weighted_mean_score	weighted_mean_rank
+medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	response_atom_weighted	9	9054	0.08350754085106793	2.2171415948751934
+biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	response_atom_weighted	9	9054	0.07744248637544707	2.393085928871217
+bge_m3	BGE-M3	ndcg_gain_vs_matched_random	response_atom_weighted	9	9054	0.07461146780107811	2.9737132759001548
+sapbert	SapBERT	ndcg_gain_vs_matched_random	response_atom_weighted	9	9054	0.0726391325770115	4.305058537662911
+medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	response_atom_weighted	9	9054	0.06157195891508223	4.35177821957146
+qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	response_atom_weighted	9	9054	0.07125428437080947	4.7592224431190635
+bge_m3	BGE-M3	spearman_rsa	response_atom_weighted	9	9054	0.09155754916352286	2.072675060746631
+medcpt_article	MedCPT Article	spearman_rsa	response_atom_weighted	9	9054	0.08572786635131534	2.592666224872984
+biomedbert	BiomedBERT	spearman_rsa	response_atom_weighted	9	9054	0.0756325201344573	3.692180251822399
+qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	response_atom_weighted	9	9054	0.06765537359495682	3.744091009498564
+sapbert	SapBERT	spearman_rsa	response_atom_weighted	9	9054	0.06394196080815337	4.04484205875856
+medcpt_query	MedCPT Query	spearman_rsa	response_atom_weighted	9	9054	0.046135899697037144	4.853545394300862

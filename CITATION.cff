@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+message: "If you use PerturbContextEval in your research, please cite the software and the accompanying manuscript."
+title: "PerturbContextEval"
+type: software
+version: "0.1.0"
+date-released: "2026-11-29"
+
+authors:
+  - family-names: "Zhang"
+    given-names: "Zhiqiang"
+  - family-names: "Qiao"
+    given-names: "Jianbo"
+  - family-names: "Zhuang"
+    given-names: "Zhihui"
+  - family-names: "Zhu"
+    given-names: "Youzhuo"
+  - family-names: "Zhu"
+    given-names: "Hengwei"
+  - family-names: "Su"
+    given-names: "Chen"
+  - family-names: "Wei"
+    given-names: "Leyi"
+    email: "weileyi@mpu.edu.mo"
+
+repository-code: "https://github.com/zhangzq2406/PerturbContextAlign"
+url: "https://github.com/zhangzq2406/PerturbContextAlign"
+license: MIT
+
+abstract: >-
+  PerturbContextEval is a modular, condition-level evaluation framework for
+  pretrained text representations of single-cell perturbation context. It
+  separates condition information retention, correspondence with measured
+  perturbation responses, and fixed-predictor utility. ID-checked inputs,
+  explicit source/test partitions, distinct evaluation protocols and
+  reproducibility reports support reuse with supplied representations.
+  The accompanying study retains its previously frozen six-encoder,
+  nine-dataset evidence; framework implementation examples and cached-result
+  regressions have separate validation scopes.
+
+keywords:
+  - "single-cell perturbation"
+  - "single-cell RNA sequencing"
+  - "perturbation context"
+  - "pretrained text encoders"
+  - "text embeddings"
+  - "representation learning"
+  - "perturbation response"
+  - "response alignment"
+  - "drug perturbation"
+  - "genetic perturbation"
+
+preferred-citation:
+  type: article
+  title: "A unified framework for evaluating text representations of perturbation context"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Zhiqiang"
+    - family-names: "Qiao"
+      given-names: "Jianbo"
+    - family-names: "Zhuang"
+      given-names: "Zhihui"
+    - family-names: "Zhu"
+      given-names: "Youzhuo"
+    - family-names: "Zhu"
+      given-names: "Hengwei"
+    - family-names: "Su"
+      given-names: "Chen"
+    - family-names: "Wei"
+      given-names: "Leyi"
+      email: "weileyi@mpu.edu.mo"
+  year: 2026

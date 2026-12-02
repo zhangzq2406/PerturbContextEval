@@ -1,0 +1,910 @@
+[
+  {
+    "target_image": "Figure_2_xref31.png",
+    "source_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_1.pdf",
+    "words": [
+      {
+        "text": "A549",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.5,
+        "native_span_bbox_pt": [
+          290.2901306152344,
+          244.7168731689453,
+          307.8026428222656,
+          253.10186767578125
+        ],
+        "native_baseline_pt": [
+          290.2901306152344,
+          251.51187133789062
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          2419,
+          2052,
+          2562,
+          2097
+        ],
+        "template_match_coefficient": 0.8653791546821594,
+        "template_scale": 0.9000000000000001,
+        "target_ink_bbox_px": [
+          160,
+          43,
+          289,
+          84
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.9000000000000001,
+            0,
+            -2017.1000000000004
+          ],
+          [
+            0,
+            0.9000000000000001,
+            -1803.8000000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_1.pdf"
+      },
+      {
+        "text": "K562",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.5,
+        "native_span_bbox_pt": [
+          330.3057556152344,
+          244.7168731689453,
+          347.8182678222656,
+          253.10186767578125
+        ],
+        "native_baseline_pt": [
+          330.3057556152344,
+          251.51187133789062
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          2758,
+          2052,
+          2896,
+          2097
+        ],
+        "template_match_coefficient": 0.8874714374542236,
+        "template_scale": 0.9000000000000001,
+        "target_ink_bbox_px": [
+          698,
+          43,
+          822,
+          84
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.9000000000000001,
+            0,
+            -1784.2000000000003
+          ],
+          [
+            0,
+            0.9000000000000001,
+            -1803.8000000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_1.pdf"
+      },
+      {
+        "text": "MCF7",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.5,
+        "native_span_bbox_pt": [
+          370.3213806152344,
+          244.7168731689453,
+          390.73638916015625,
+          253.10186767578125
+        ],
+        "native_baseline_pt": [
+          370.3213806152344,
+          251.51187133789062
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3091,
+          2052,
+          3253,
+          2097
+        ],
+        "template_match_coefficient": 0.8800799250602722,
+        "template_scale": 0.9020000000000001,
+        "target_ink_bbox_px": [
+          1252,
+          42,
+          1398,
+          83
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.9020000000000001,
+            0,
+            -1536.0820000000003
+          ],
+          [
+            0,
+            0.9020000000000001,
+            -1808.9040000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_1.pdf"
+      },
+      {
+        "text": "Mean",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.5,
+        "native_span_bbox_pt": [
+          413.2432556152344,
+          244.7168731689453,
+          432.0007629394531,
+          253.10186767578125
+        ],
+        "native_baseline_pt": [
+          413.2432556152344,
+          251.51187133789062
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3449,
+          2053,
+          3596,
+          2097
+        ],
+        "template_match_coefficient": 0.9563769698143005,
+        "template_scale": 0.8980000000000001,
+        "target_ink_bbox_px": [
+          1893,
+          45,
+          2025,
+          85
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.8980000000000001,
+            0,
+            -1204.2020000000007
+          ],
+          [
+            0,
+            0.8980000000000001,
+            -1798.5940000000003
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_1.pdf"
+      }
+    ],
+    "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_1.pdf",
+    "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/Figure_2_xref31.png",
+    "target_image_sha256": "145d8bbde50b19dfa091ee45d5de1a25e31949601529951d032757232760d5fd"
+  },
+  {
+    "target_image": "Figure_2_xref46.png",
+    "source_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_2.pdf",
+    "words": [
+      {
+        "text": "Observed",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 6.0,
+        "native_span_bbox_pt": [
+          109.27983093261719,
+          206.91778564453125,
+          135.28982543945312,
+          213.62579345703125
+        ],
+        "native_baseline_pt": [
+          109.27983093261719,
+          212.35379028320312
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          913,
+          1733,
+          1125,
+          1771
+        ],
+        "template_match_coefficient": 0.9988558292388916,
+        "template_scale": 1.0000000000000002,
+        "target_ink_bbox_px": [
+          204,
+          32,
+          416,
+          70
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0000000000000002,
+            0,
+            -709.0000000000002
+          ],
+          [
+            0,
+            1.0000000000000002,
+            -1701.0000000000005
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_2.pdf"
+      },
+      {
+        "text": "Synchronized mismatch",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 6.0,
+        "native_span_bbox_pt": [
+          152.126708984375,
+          206.91778564453125,
+          215.81069946289062,
+          213.62579345703125
+        ],
+        "native_baseline_pt": [
+          152.126708984375,
+          212.35379028320312
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          1270,
+          1733,
+          1796,
+          1781
+        ],
+        "template_match_coefficient": 0.9989855885505676,
+        "template_scale": 1.0000000000000002,
+        "target_ink_bbox_px": [
+          561,
+          32,
+          1087,
+          80
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0000000000000002,
+            0,
+            -709.0000000000002
+          ],
+          [
+            0,
+            1.0000000000000002,
+            -1701.0000000000005
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_2.pdf"
+      }
+    ],
+    "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_2.pdf",
+    "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/Figure_2_xref46.png",
+    "target_image_sha256": "9d41ecafad93a4a33f4eba0d7ffd04de0d9170d35ba975dba9220f50aefba560"
+  },
+  {
+    "target_image": "Figure_2_xref48.png",
+    "source_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_2.pdf",
+    "words": [
+      {
+        "text": "Drug-dependent",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 6.0,
+        "native_span_bbox_pt": [
+          383.7264404296875,
+          22.19821548461914,
+          427.0824279785156,
+          28.90621566772461
+        ],
+        "native_baseline_pt": [
+          383.7264404296875,
+          27.63421630859375
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3202,
+          193,
+          3559,
+          241
+        ],
+        "template_match_coefficient": 0.9554077386856079,
+        "template_scale": 1.0020000000000002,
+        "target_ink_bbox_px": [
+          142,
+          51,
+          500,
+          99
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0020000000000002,
+            0,
+            -3066.404000000001
+          ],
+          [
+            0,
+            1.0020000000000002,
+            -142.38600000000005
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_2.pdf"
+      },
+      {
+        "text": "Shared",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/main/figures/Figure_2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 6.0,
+        "native_span_bbox_pt": [
+          444.5639343261719,
+          22.19821548461914,
+          463.9079284667969,
+          28.90621566772461
+        ],
+        "native_baseline_pt": [
+          444.5639343261719,
+          27.63421630859375
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3707,
+          193,
+          3863,
+          231
+        ],
+        "template_match_coefficient": 0.9623773694038391,
+        "template_scale": 1.0060000000000002,
+        "target_ink_bbox_px": [
+          647,
+          51,
+          804,
+          89
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0060000000000002,
+            0,
+            -3082.2420000000006
+          ],
+          [
+            0,
+            1.0060000000000002,
+            -143.15800000000004
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_2.pdf"
+      }
+    ],
+    "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_2.pdf",
+    "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/Figure_2_xref48.png",
+    "target_image_sha256": "5710c7bb3389be193132b9a1de340aa2a4b5eaf5a2a8bc9baabf6f59abbba210"
+  },
+  {
+    "target_image": "Figure_S1_xref47.png",
+    "source_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S1.pdf",
+    "words": [
+      {
+        "text": "Original",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          157.97235107421875,
+          151.20848083496094,
+          182.77635192871094,
+          159.25807189941406
+        ],
+        "native_baseline_pt": [
+          157.97235107421875,
+          157.73167419433594
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          1319,
+          1270,
+          1520,
+          1327
+        ],
+        "template_match_coefficient": 0.999260425567627,
+        "template_scale": 1.0000000000000002,
+        "target_ink_bbox_px": [
+          184,
+          62,
+          385,
+          119
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0000000000000002,
+            0,
+            -1135.0000000000002
+          ],
+          [
+            0,
+            1.0000000000000002,
+            -1208.0000000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S1.pdf"
+      },
+      {
+        "text": "Anonymous mean",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          203.11671447753906,
+          151.20848083496094,
+          261.1415100097656,
+          159.25807189941406
+        ],
+        "native_baseline_pt": [
+          203.11671447753906,
+          157.73167419433594
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          1693,
+          1272,
+          2173,
+          1327
+        ],
+        "template_match_coefficient": 0.9992059469223022,
+        "template_scale": 1.0000000000000002,
+        "target_ink_bbox_px": [
+          558,
+          64,
+          1038,
+          119
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0000000000000002,
+            0,
+            -1135.0000000000005
+          ],
+          [
+            0,
+            1.0000000000000002,
+            -1208.0000000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S1.pdf"
+      },
+      {
+        "text": "Mapping 1",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          281.7298583984375,
+          151.20848083496094,
+          315.3466491699219,
+          159.25807189941406
+        ],
+        "native_baseline_pt": [
+          281.7298583984375,
+          157.73167419433594
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          2353,
+          1270,
+          2626,
+          1327
+        ],
+        "template_match_coefficient": 0.9992464184761047,
+        "template_scale": 1.0000000000000002,
+        "target_ink_bbox_px": [
+          1218,
+          62,
+          1491,
+          119
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0000000000000002,
+            0,
+            -1135.0000000000005
+          ],
+          [
+            0,
+            1.0000000000000002,
+            -1208.0000000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S1.pdf"
+      },
+      {
+        "text": "Mapping 2",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          335.7492370605469,
+          151.20848083496094,
+          369.3660583496094,
+          159.25807189941406
+        ],
+        "native_baseline_pt": [
+          335.7492370605469,
+          157.73167419433594
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          2803,
+          1270,
+          3076,
+          1327
+        ],
+        "template_match_coefficient": 0.999201238155365,
+        "template_scale": 1.0000000000000002,
+        "target_ink_bbox_px": [
+          1668,
+          62,
+          1941,
+          119
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0000000000000002,
+            0,
+            -1135.0000000000005
+          ],
+          [
+            0,
+            1.0000000000000002,
+            -1208.0000000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S1.pdf"
+      },
+      {
+        "text": "Mapping 3",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S1.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          389.76861572265625,
+          151.20848083496094,
+          423.3854064941406,
+          159.25807189941406
+        ],
+        "native_baseline_pt": [
+          389.76861572265625,
+          157.73167419433594
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3253,
+          1270,
+          3526,
+          1327
+        ],
+        "template_match_coefficient": 0.9991775155067444,
+        "template_scale": 1.0000000000000002,
+        "target_ink_bbox_px": [
+          2118,
+          62,
+          2391,
+          119
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0000000000000002,
+            0,
+            -1135.000000000001
+          ],
+          [
+            0,
+            1.0000000000000002,
+            -1208.0000000000002
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S1.pdf"
+      }
+    ],
+    "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S1.pdf",
+    "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/Figure_S1_xref47.png",
+    "target_image_sha256": "71657958cb9aeeaf93f14fdb3713b4b6992586341516bff229475c27e1b127dd"
+  },
+  {
+    "target_image": "Figure_S1_xref84.png",
+    "source_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S2.pdf",
+    "words": [
+      {
+        "text": "\u22120.1",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          310.89959716796875,
+          177.5432891845703,
+          325.1123962402344,
+          185.59288024902344
+        ],
+        "native_baseline_pt": [
+          310.89959716796875,
+          184.0664825439453
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          2594,
+          1477,
+          2707,
+          1535
+        ],
+        "template_match_coefficient": 0.9834984540939331,
+        "template_scale": 0.794,
+        "target_ink_bbox_px": [
+          40,
+          59,
+          130,
+          105
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.794,
+            0,
+            -2019.636
+          ],
+          [
+            0,
+            0.794,
+            -1113.738
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S2.pdf",
+        "current_full_glyph_bbox_px": [
+          32,
+          72,
+          136,
+          110
+        ],
+        "roi_refinement": "Full current text ink below colorbar and its black tick; colorbar/tick excluded and preserved."
+      },
+      {
+        "text": "0.5",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          369.4557189941406,
+          177.5432891845703,
+          379.4637145996094,
+          185.59288024902344
+        ],
+        "native_baseline_pt": [
+          369.4557189941406,
+          184.0664825439453
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3081,
+          1477,
+          3160,
+          1535
+        ],
+        "template_match_coefficient": 0.9862488508224487,
+        "template_scale": 0.8150000000000001,
+        "target_ink_bbox_px": [
+          430,
+          58,
+          494,
+          105
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.8150000000000001,
+            0,
+            -2081.0150000000003
+          ],
+          [
+            0,
+            0.8150000000000001,
+            -1145.755
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S2.pdf",
+        "current_full_glyph_bbox_px": [
+          424,
+          72,
+          496,
+          110
+        ],
+        "roi_refinement": "Full current text ink below colorbar and its black tick; colorbar/tick excluded and preserved."
+      }
+    ],
+    "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S2.pdf",
+    "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/Figure_S1_xref84.png",
+    "target_image_sha256": "9698d4ea0b2b9b5d8b7c98143f5833cb6ae02a348d97f29c1e5740caa7497c7b"
+  },
+  {
+    "target_image": "Figure_S1_xref86.png",
+    "source_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S2.pdf",
+    "words": [
+      {
+        "text": "\u22120.01",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          423.0068054199219,
+          177.5432891845703,
+          441.2228088378906,
+          185.59288024902344
+        ],
+        "native_baseline_pt": [
+          423.0068054199219,
+          184.0664825439453
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3528,
+          1477,
+          3674,
+          1535
+        ],
+        "template_match_coefficient": 0.9814786911010742,
+        "template_scale": 1.0040000000000002,
+        "target_ink_bbox_px": [
+          76,
+          75,
+          223,
+          133
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0040000000000002,
+            0,
+            -3466.112000000001
+          ],
+          [
+            0,
+            1.0040000000000002,
+            -1407.9080000000004
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S2.pdf",
+        "current_full_glyph_bbox_px": [
+          72,
+          88,
+          224,
+          136
+        ],
+        "roi_refinement": "Full current text ink below colorbar and its black tick; colorbar/tick excluded and preserved."
+      },
+      {
+        "text": "0.12",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S2.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.199999809265137,
+        "native_span_bbox_pt": [
+          481.56292724609375,
+          177.5432891845703,
+          495.5741271972656,
+          185.59288024902344
+        ],
+        "native_baseline_pt": [
+          481.56292724609375,
+          184.0664825439453
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          4015,
+          1477,
+          4127,
+          1535
+        ],
+        "template_match_coefficient": 0.9817514419555664,
+        "template_scale": 1.0060000000000002,
+        "target_ink_bbox_px": [
+          563,
+          75,
+          676,
+          133
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            1.0060000000000002,
+            0,
+            -3476.090000000001
+          ],
+          [
+            0,
+            1.0060000000000002,
+            -1410.8620000000003
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S2.pdf",
+        "current_full_glyph_bbox_px": [
+          560,
+          88,
+          680,
+          136
+        ],
+        "roi_refinement": "Full current text ink below colorbar and its black tick; colorbar/tick excluded and preserved."
+      }
+    ],
+    "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S2.pdf",
+    "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/Figure_S1_xref86.png",
+    "target_image_sha256": "5158fa601808be24c22e54ba1bf8988e1cad254a47f67f669cf2568afe0669c3"
+  },
+  {
+    "target_image": "Figure_S3_xref38.png",
+    "source_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S3.pdf",
+    "words": [
+      {
+        "text": "Full cohort",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S3.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.5,
+        "native_span_bbox_pt": [
+          364.25775146484375,
+          431.7994079589844,
+          399.2677307128906,
+          440.1844177246094
+        ],
+        "native_baseline_pt": [
+          364.25775146484375,
+          438.59442138671875
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3040,
+          3609,
+          3327,
+          3656
+        ],
+        "template_match_coefficient": 0.9560397267341614,
+        "template_scale": 0.9960000000000002,
+        "target_ink_bbox_px": [
+          132,
+          20,
+          418,
+          67
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.9960000000000002,
+            0,
+            -2895.8400000000006
+          ],
+          [
+            0,
+            0.9960000000000002,
+            -3574.5640000000008
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S3.pdf"
+      },
+      {
+        "text": "Additive reference",
+        "native_pdf": "historical-release/20261011/PerturbContextAlign_Manuscript/supplement/figures/Figure_S3.pdf",
+        "native_font": "LiberationSans",
+        "native_size_pt": 7.5,
+        "native_span_bbox_pt": [
+          413.52337646484375,
+          431.7994079589844,
+          473.9659118652344,
+          440.1844177246094
+        ],
+        "native_baseline_pt": [
+          413.52337646484375,
+          438.59442138671875
+        ],
+        "native_ink_bbox_px_at600dpi": [
+          3446,
+          3609,
+          3947,
+          3656
+        ],
+        "template_match_coefficient": 0.9595251679420471,
+        "template_scale": 0.9980000000000002,
+        "target_ink_bbox_px": [
+          538,
+          20,
+          1038,
+          67
+        ],
+        "source_to_target_pixel_affine": [
+          [
+            0.9980000000000002,
+            0,
+            -2901.1080000000006
+          ],
+          [
+            0,
+            0.9980000000000002,
+            -3581.7820000000006
+          ]
+        ],
+        "native_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S3.pdf"
+      }
+    ],
+    "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_full/Figure_S3.pdf",
+    "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/Figure_S3_xref38.png",
+    "target_image_sha256": "2b41b9bdf9a452f5d037317543d3c70f5aef0d43d05cbc32eab5b1f7403dc84c"
+  }
+]

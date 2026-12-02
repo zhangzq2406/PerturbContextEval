@@ -1,0 +1,326 @@
+figure	panel	series	identity	x	y	mismatch_q05	mismatch_q25	mismatch_median	mismatch_q75	mismatch_q95	value	subset_q05	subset_q95	selected	left	right	component
+Figure_2	a	observed	bge_m3	0.014632265582054502	0	-0.0088362519314663917	-0.0047359556430211563	-0.0011201708726446334	0.0034159283981389128	0.012185932328932352							
+Figure_2	a	observed	qwen3_0_6b	0.017838330478461076	1	-0.0085583931298886251	-0.0048574480159373837	-0.0011844254367283074	0.0036766624726601214	0.011782532041619821							
+Figure_2	a	observed	sapbert	0.027182700738929744	2	-0.010202773641253854	-0.0046700861537892673	-0.00091728718673287344	0.0036518791711310575	0.010288341860356371							
+Figure_2	a	observed	biomedbert	0.019281148320012969	3	-0.0089705148691849555	-0.0044998774676259113	-0.0013948084251538208	0.0035883836121899664	0.01166480543238585							
+Figure_2	a	observed	medcpt_article	0.018285042822652583	4	-0.0102061302924157	-0.0044411226261019321	-0.00024509217213234134	0.0040412595972183253	0.011982440836798511							
+Figure_2	a	observed	medcpt_query	0.026206586586993732	5	-0.0088392348687730982	-0.0047509929453227583	-0.00092462165348292504	0.0026081048706492393	0.012289693498302752							
+Figure_2	b	residual_to_raw_energy	bge_m3|A549->K562	0.086320808765349713	6.2249999999999996										0	0.086320808765349713	drug_dependent
+Figure_2	b	shared_to_raw_energy	bge_m3|A549->K562	0.91367919123465025	6.2249999999999996										0.086320808765349713	1	shared
+Figure_2	b	residual_to_raw_energy	bge_m3|A549->MCF7	0.07622846179091991	6										0	0.07622846179091991	drug_dependent
+Figure_2	b	shared_to_raw_energy	bge_m3|A549->MCF7	0.92377153820908009	6										0.07622846179091991	1	shared
+Figure_2	b	residual_to_raw_energy	bge_m3|K562->MCF7	0.070488082553459869	5.7750000000000004										0	0.070488082553459869	drug_dependent
+Figure_2	b	shared_to_raw_energy	bge_m3|K562->MCF7	0.92951191744654016	5.7750000000000004										0.070488082553459869	1	shared
+Figure_2	b	residual_to_raw_energy	qwen3_0_6b|A549->K562	0.10050160742417562	5.2249999999999996										0	0.10050160742417562	drug_dependent
+Figure_2	b	shared_to_raw_energy	qwen3_0_6b|A549->K562	0.89949839257582442	5.2249999999999996										0.10050160742417562	1	shared
+Figure_2	b	residual_to_raw_energy	qwen3_0_6b|A549->MCF7	0.10272791567036406	5										0	0.10272791567036406	drug_dependent
+Figure_2	b	shared_to_raw_energy	qwen3_0_6b|A549->MCF7	0.8972720843296359	5										0.10272791567036406	1	shared
+Figure_2	b	residual_to_raw_energy	qwen3_0_6b|K562->MCF7	0.091818964796094596	4.7750000000000004										0	0.091818964796094596	drug_dependent
+Figure_2	b	shared_to_raw_energy	qwen3_0_6b|K562->MCF7	0.90818103520390536	4.7750000000000004										0.091818964796094596	1	shared
+Figure_2	b	residual_to_raw_energy	sapbert|A549->K562	0.19289291962962943	4.2249999999999996										0	0.19289291962962943	drug_dependent
+Figure_2	b	shared_to_raw_energy	sapbert|A549->K562	0.8071070803703706	4.2249999999999996										0.19289291962962943	1	shared
+Figure_2	b	residual_to_raw_energy	sapbert|A549->MCF7	0.19078386480775078	4										0	0.19078386480775078	drug_dependent
+Figure_2	b	shared_to_raw_energy	sapbert|A549->MCF7	0.80921613519224922	4										0.19078386480775078	1	shared
+Figure_2	b	residual_to_raw_energy	sapbert|K562->MCF7	0.19593093336031059	3.7749999999999999										0	0.19593093336031059	drug_dependent
+Figure_2	b	shared_to_raw_energy	sapbert|K562->MCF7	0.80406906663968947	3.7749999999999999										0.19593093336031059	1	shared
+Figure_2	b	residual_to_raw_energy	biomedbert|A549->K562	0.084778411415886587	3.2250000000000001										0	0.084778411415886587	drug_dependent
+Figure_2	b	shared_to_raw_energy	biomedbert|A549->K562	0.9152215885841134	3.2250000000000001										0.084778411415886587	1	shared
+Figure_2	b	residual_to_raw_energy	biomedbert|A549->MCF7	0.094872129394962923	3										0	0.094872129394962923	drug_dependent
+Figure_2	b	shared_to_raw_energy	biomedbert|A549->MCF7	0.90512787060503708	3										0.094872129394962923	1	shared
+Figure_2	b	residual_to_raw_energy	biomedbert|K562->MCF7	0.080524932266937257	2.7749999999999999										0	0.080524932266937257	drug_dependent
+Figure_2	b	shared_to_raw_energy	biomedbert|K562->MCF7	0.91947506773306276	2.7749999999999999										0.080524932266937257	1	shared
+Figure_2	b	residual_to_raw_energy	medcpt_article|A549->K562	0.075871154131911978	2.2250000000000001										0	0.075871154131911978	drug_dependent
+Figure_2	b	shared_to_raw_energy	medcpt_article|A549->K562	0.92412884586808808	2.2250000000000001										0.075871154131911978	1	shared
+Figure_2	b	residual_to_raw_energy	medcpt_article|A549->MCF7	0.06634459117390458	2										0	0.06634459117390458	drug_dependent
+Figure_2	b	shared_to_raw_energy	medcpt_article|A549->MCF7	0.93365540882609543	2										0.06634459117390458	1	shared
+Figure_2	b	residual_to_raw_energy	medcpt_article|K562->MCF7	0.068651200824728559	1.7749999999999999										0	0.068651200824728559	drug_dependent
+Figure_2	b	shared_to_raw_energy	medcpt_article|K562->MCF7	0.93134879917527147	1.7749999999999999										0.068651200824728559	1	shared
+Figure_2	b	residual_to_raw_energy	medcpt_query|A549->K562	0.049120551675560092	1.2250000000000001										0	0.049120551675560092	drug_dependent
+Figure_2	b	shared_to_raw_energy	medcpt_query|A549->K562	0.95087944832443994	1.2250000000000001										0.049120551675560092	1	shared
+Figure_2	b	residual_to_raw_energy	medcpt_query|A549->MCF7	0.042141517435463439	1										0	0.042141517435463439	drug_dependent
+Figure_2	b	shared_to_raw_energy	medcpt_query|A549->MCF7	0.95785848256453654	1										0.042141517435463439	1	shared
+Figure_2	b	residual_to_raw_energy	medcpt_query|K562->MCF7	0.051851994866957643	0.77500000000000002										0	0.051851994866957643	drug_dependent
+Figure_2	b	shared_to_raw_energy	medcpt_query|K562->MCF7	0.94814800513304232	0.77500000000000002										0.051851994866957643	1	shared
+Figure_2	b	residual_to_raw_energy	response|A549->K562	0.88290474456598733	0.22500000000000001										0	0.88290474456598733	drug_dependent
+Figure_2	b	shared_to_raw_energy	response|A549->K562	0.11709525543401267	0.22500000000000001										0.88290474456598733	1	shared
+Figure_2	b	residual_to_raw_energy	response|A549->MCF7	0.88965600150532076	0										0	0.88965600150532076	drug_dependent
+Figure_2	b	shared_to_raw_energy	response|A549->MCF7	0.11034399849467924	0										0.88965600150532076	1	shared
+Figure_2	b	residual_to_raw_energy	response|K562->MCF7	0.88864920702885086	-0.22500000000000001										0	0.88864920702885086	drug_dependent
+Figure_2	b	shared_to_raw_energy	response|K562->MCF7	0.11135079297114914	-0.22500000000000001										0.88864920702885086	1	shared
+Figure_2	c	text	bge_m3	0.3493820645638348	0.10656397731421249												
+Figure_2	c	text	qwen3_0_6b	0.34921301611308742	0.10648172928212141												
+Figure_2	c	text	sapbert	0.34822946068034594	0.097449184417165685												
+Figure_2	c	text	biomedbert	0.33352824175638507	0.078631756103857656												
+Figure_2	c	text	medcpt_article	0.34329039322152505	0.097834908140310151												
+Figure_2	c	text	medcpt_query	0.34948156676010605	0.10024605064032172												
+Figure_2	c	same_drug	original	0.37733971280262979	0.11540031225382383												
+Figure_2	c	same_drug	source_calibrated	0.32272336716721617	0.11540031225382383												
+Figure_2	d	best_text_minus_shrink	NK cells|donor_0	0.0049879276675389161	0												
+Figure_2	d	best_constant_minus_shrink	NK cells|donor_0	-0.00041121870698335172	0												
+Figure_2	d	best_text_minus_shrink	NK cells|donor_1	0.010905619398119848	1												
+Figure_2	d	best_constant_minus_shrink	NK cells|donor_1	0.0019928411919534761	1												
+Figure_2	d	best_text_minus_shrink	NK cells|donor_2	0.024522200938703498	2												
+Figure_2	d	best_constant_minus_shrink	NK cells|donor_2	0.0019191736960882944	2												
+Figure_2	d	best_text_minus_shrink	T cells CD4+|donor_0	0.0056320694574006347	3												
+Figure_2	d	best_constant_minus_shrink	T cells CD4+|donor_0	0.0025355427856864066	3												
+Figure_2	d	best_text_minus_shrink	T cells CD4+|donor_1	0.010837306548714287	4												
+Figure_2	d	best_constant_minus_shrink	T cells CD4+|donor_1	0.004462185089542714	4												
+Figure_2	d	best_text_minus_shrink	T cells CD4+|donor_2	0.0079441235245361064	5												
+Figure_2	d	best_constant_minus_shrink	T cells CD4+|donor_2	0.0023622929400167747	5												
+Figure_S3	b	residual_rsa	bge_m3|A549->K562	0	0						0.018114206542226237						
+Figure_S3	b	residual_rsa	bge_m3|A549->MCF7	1	0						0.0048835613447660922						
+Figure_S3	b	residual_rsa	bge_m3|K562->MCF7	2	0						0.020899028859171175						
+Figure_S3	b	residual_rsa	qwen3_0_6b|A549->K562	0	1						0.022733250841846395						
+Figure_S3	b	residual_rsa	qwen3_0_6b|A549->MCF7	1	1						0.0056643996140407545						
+Figure_S3	b	residual_rsa	qwen3_0_6b|K562->MCF7	2	1						0.02511734097949608						
+Figure_S3	b	residual_rsa	sapbert|A549->K562	0	2						0.034812978492794321						
+Figure_S3	b	residual_rsa	sapbert|A549->MCF7	1	2						0.016153774240573553						
+Figure_S3	b	residual_rsa	sapbert|K562->MCF7	2	2						0.030581349483421359						
+Figure_S3	b	residual_rsa	biomedbert|A549->K562	0	3						0.022949183121130513						
+Figure_S3	b	residual_rsa	biomedbert|A549->MCF7	1	3						0.012675084218737274						
+Figure_S3	b	residual_rsa	biomedbert|K562->MCF7	2	3						0.022219177620171112						
+Figure_S3	b	residual_rsa	medcpt_article|A549->K562	0	4						0.020093412754679209						
+Figure_S3	b	residual_rsa	medcpt_article|A549->MCF7	1	4						0.005366958850060841						
+Figure_S3	b	residual_rsa	medcpt_article|K562->MCF7	2	4						0.029394756863217689						
+Figure_S3	b	residual_rsa	medcpt_query|A549->K562	0	5						0.029275547986137605						
+Figure_S3	b	residual_rsa	medcpt_query|A549->MCF7	1	5						0.030284116181485889						
+Figure_S3	b	residual_rsa	medcpt_query|K562->MCF7	2	5						0.019060095593357692						
+Figure_S3	b	response_repeat_rsa	A549->K562	0							0.69051458031197788						
+Figure_S3	b	response_repeat_rsa	A549->MCF7	1							0.63817767697202754						
+Figure_S3	b	response_repeat_rsa	K562->MCF7	2							0.62529789348455767						
+Figure_S3	c	full_cohort	bge_m3	0.014632265582054502	0							0.004123810727967238	0.027351698040849748				
+Figure_S3	c	text_only_additive_reference	bge_m3	0.009507647147356189	0												
+Figure_S3	c	full_cohort	qwen3_0_6b	0.017838330478461076	1							0.0069412967421428337	0.030015878543034953				
+Figure_S3	c	text_only_additive_reference	qwen3_0_6b	0.009888784561839949	1												
+Figure_S3	c	full_cohort	sapbert	0.027182700738929744	2							0.013773098000788962	0.039506802039913053				
+Figure_S3	c	text_only_additive_reference	sapbert	0.027920210918598077	2												
+Figure_S3	c	full_cohort	biomedbert	0.019281148320012969	3							0.0068761353535871953	0.030958728505070022				
+Figure_S3	c	text_only_additive_reference	biomedbert	0.011177139773845268	3												
+Figure_S3	c	full_cohort	medcpt_article	0.018285042822652583	4							0.0070736104005348129	0.029197013936588006				
+Figure_S3	c	text_only_additive_reference	medcpt_article	0.0096002932361474048	4												
+Figure_S3	c	full_cohort	medcpt_query	0.026206586586993732	5							0.014577243414754653	0.039409959065041369				
+Figure_S3	c	text_only_additive_reference	medcpt_query	0.018017324156892778	5												
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0	0.35294547817489508									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.050000000000000003	0.35195886096216961									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.10000000000000001	0.35193208273760002									True			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.14999999999999999	0.35285752207756144									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.20000000000000001	0.35471421701997441									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.25	0.35746726641919996									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.29999999999999999	0.36109570638651545									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.34999999999999998	0.36555819528376721									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.40000000000000002	0.37081504304832957									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.45000000000000001	0.37684698796545429									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.5	0.38360346536983891									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.55000000000000004	0.39103328203792176									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.59999999999999998	0.39909580900960834									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.65000000000000002	0.40776353514177244									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.69999999999999996	0.41699258517193066									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.75	0.42674705529482571									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.80000000000000004	0.43699045359138411									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.84999999999999998	0.44770188861255789									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.90000000000000002	0.45883625390431071									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	0.94999999999999996	0.47036114001672114									False			
+Figure_S5	a	source_calibration_curve	kt_9082e3fdd92c8eb20f64	1	0.4822482707553632									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0	0.37009890319680938									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.050000000000000003	0.36884234612858863									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.10000000000000001	0.36865119100012733									True			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.14999999999999999	0.36949863688558399									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.20000000000000001	0.37136300003119893									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.25	0.37421860779167815									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.29999999999999999	0.37802913663951931									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.34999999999999998	0.38275706547388855									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.40000000000000002	0.38834953725856869									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.45000000000000001	0.39476385913429346									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.5	0.40195619005280259									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.55000000000000004	0.40986650504484817									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.59999999999999998	0.4184507777080898									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.65000000000000002	0.42765013202344149									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.69999999999999996	0.43742994751677799									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.75	0.44773740405212525									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.80000000000000004	0.45853579442634407									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.84999999999999998	0.4698026590467313									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.90000000000000002	0.48150414902323208									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	0.94999999999999996	0.49360824832135852									False			
+Figure_S5	a	source_calibration_curve	kt_21f23ee980bdee659aea	1	0.50608493914586705									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0	0.40271759685240571									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.050000000000000003	0.40061629566784485									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.10000000000000001	0.39958112843393556									True			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.14999999999999999	0.39961000212518427									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.20000000000000001	0.40070394833110595									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.25	0.40282014856707893									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.29999999999999999	0.40594987906199564									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.34999999999999998	0.4100520181035644									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.40000000000000002	0.41509360368356063									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.45000000000000001	0.42104062442472828									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.5	0.42783723676521157									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.55000000000000004	0.43544456312815494									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.59999999999999998	0.44382894143669371									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.65000000000000002	0.45294585512384389									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.69999999999999996	0.46275196823497688									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.75	0.47321753485832235									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.80000000000000004	0.48429490151772991									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.84999999999999998	0.49594556562389558									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.90000000000000002	0.50812146642889711									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	0.94999999999999996	0.52079202153336213									False			
+Figure_S5	a	source_calibration_curve	kt_075e9245b591d87b1e5a	1	0.53392107547354384									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0	0.27913995438748251									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.050000000000000003	0.27758350980218172									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.10000000000000001	0.2767486839223065									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.14999999999999999	0.27664049465677359									True			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.20000000000000001	0.27725252140751289									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.25	0.27855916808358283									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.29999999999999999	0.28054609946386905									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.34999999999999998	0.28320901590761494									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.40000000000000002	0.28651855218000066									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.45000000000000001	0.29044698437770899									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.5	0.29497678667577104									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.55000000000000004	0.3000850063768189									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.59999999999999998	0.30574890758409362									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.65000000000000002	0.31193629109989574									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.69999999999999996	0.31860797101414839									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.75	0.32573448476459077									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.80000000000000004	0.33328866620898651									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.84999999999999998	0.34125748281012375									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.90000000000000002	0.34960552425682789									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	0.94999999999999996	0.35830438882493337									False			
+Figure_S5	a	source_calibration_curve	kt_cc0a8fe7ba0f19cf9691	1	0.36732945704073816									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0	0.28157530488629157									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.050000000000000003	0.27938936214411236									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.10000000000000001	0.27796287770490546									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.14999999999999999	0.27730129342348231									True			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.20000000000000001	0.27738405891087647									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.25	0.27820892818903387									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.29999999999999999	0.27977253049042466									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.34999999999999998	0.28205792846621758									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.40000000000000002	0.28503869684154504									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.45000000000000001	0.2886862775091662									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.5	0.29296873667179762									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.55000000000000004	0.29785549757786167									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.59999999999999998	0.30332460721111582									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.65000000000000002	0.30932861124154043									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.69999999999999996	0.31583968930339512									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.75	0.32281559086735911									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.80000000000000004	0.3302375510768128									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.84999999999999998	0.3380785770977438									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.90000000000000002	0.34631198895145232									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	0.94999999999999996	0.35491301782450013									False			
+Figure_S5	a	source_calibration_curve	kt_c85a4378b5936096736f	1	0.36384873682235386									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0	0.28150697195060664									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.050000000000000003	0.27953639555070114									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.10000000000000001	0.27832871162237893									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.14999999999999999	0.27786725920147748									True			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.20000000000000001	0.27813333617220654									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.25	0.27911787046701197									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.29999999999999999	0.28080130776507539									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.34999999999999998	0.28316362407849105									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.40000000000000002	0.28617083896384304									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.45000000000000001	0.28980056967886914									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.5	0.29404365242995112									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.55000000000000004	0.29886761196802625									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.59999999999999998	0.30425312745125133									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.65000000000000002	0.31018007957030447									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.69999999999999996	0.31662855812974983									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.75	0.3235661631384692									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.80000000000000004	0.33096231784414121									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.84999999999999998	0.33878513977190983									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.90000000000000002	0.34700921835360032									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	0.94999999999999996	0.35560630873777738									False			
+Figure_S5	a	source_calibration_curve	kt_d54f075599c244d42b1b	1	0.36455061018536805									False			
+Figure_S5	b	macro_amplitude_ratio	zero	0	0												
+Figure_S5	b	task_amplitude_ratio	zero|NK cells|donor_0	0	-0.16												
+Figure_S5	b	task_amplitude_ratio	zero|NK cells|donor_1	0	-0.096000000000000002												
+Figure_S5	b	task_amplitude_ratio	zero|NK cells|donor_2	0	-0.032000000000000001												
+Figure_S5	b	task_amplitude_ratio	zero|T cells CD4+|donor_0	0	0.032000000000000001												
+Figure_S5	b	task_amplitude_ratio	zero|T cells CD4+|donor_1	0	0.096000000000000002												
+Figure_S5	b	task_amplitude_ratio	zero|T cells CD4+|donor_2	0	0.16												
+Figure_S5	b	macro_amplitude_ratio	source_mean	0	1												
+Figure_S5	b	task_amplitude_ratio	source_mean|NK cells|donor_0	0	0.83999999999999997												
+Figure_S5	b	task_amplitude_ratio	source_mean|NK cells|donor_1	0	0.90400000000000003												
+Figure_S5	b	task_amplitude_ratio	source_mean|NK cells|donor_2	0	0.96799999999999997												
+Figure_S5	b	task_amplitude_ratio	source_mean|T cells CD4+|donor_0	0	1.032												
+Figure_S5	b	task_amplitude_ratio	source_mean|T cells CD4+|donor_1	0	1.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	source_mean|T cells CD4+|donor_2	0	1.1599999999999999												
+Figure_S5	b	macro_amplitude_ratio	source_median	0	2												
+Figure_S5	b	task_amplitude_ratio	source_median|NK cells|donor_0	0	1.8400000000000001												
+Figure_S5	b	task_amplitude_ratio	source_median|NK cells|donor_1	0	1.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	source_median|NK cells|donor_2	0	1.968												
+Figure_S5	b	task_amplitude_ratio	source_median|T cells CD4+|donor_0	0	2.032												
+Figure_S5	b	task_amplitude_ratio	source_median|T cells CD4+|donor_1	0	2.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	source_median|T cells CD4+|donor_2	0	2.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	same_drug_source_mean	0.76160901649592427	3												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean|NK cells|donor_0	0.63409985296940963	2.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean|NK cells|donor_1	0.70650288609734579	2.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean|NK cells|donor_2	0.93887921953275011	2.968												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean|T cells CD4+|donor_0	0.7474192755514012	3.032												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean|T cells CD4+|donor_1	0.75225984060716122	3.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean|T cells CD4+|donor_2	0.7904930242174778	3.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	identity_exposure	0.73196499946442017	4												
+Figure_S5	b	task_amplitude_ratio	identity_exposure|NK cells|donor_0	0.60952685392124561	3.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	identity_exposure|NK cells|donor_1	0.67894968041386883	3.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	identity_exposure|NK cells|donor_2	0.90246711608145846	3.968												
+Figure_S5	b	task_amplitude_ratio	identity_exposure|T cells CD4+|donor_0	0.71802716844757686	4.032												
+Figure_S5	b	task_amplitude_ratio	identity_exposure|T cells CD4+|donor_1	0.72296616064917341	4.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	identity_exposure|T cells CD4+|donor_2	0.75985301727319765	4.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	tfidf_entity_exposure	0.74534833743008577	5												
+Figure_S5	b	task_amplitude_ratio	tfidf_entity_exposure|NK cells|donor_0	0.62063998266640508	4.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	tfidf_entity_exposure|NK cells|donor_1	0.69132456466293457	4.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	tfidf_entity_exposure|NK cells|donor_2	0.91892657256639554	4.968												
+Figure_S5	b	task_amplitude_ratio	tfidf_entity_exposure|T cells CD4+|donor_0	0.73128048690490444	5.032												
+Figure_S5	b	task_amplitude_ratio	tfidf_entity_exposure|T cells CD4+|donor_1	0.73617796749290498	5.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	tfidf_entity_exposure|T cells CD4+|donor_2	0.77374045028697014	5.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	morgan_entity_exposure	0.70848011848712811	6												
+Figure_S5	b	task_amplitude_ratio	morgan_entity_exposure|NK cells|donor_0	0.58988439297910078	5.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	morgan_entity_exposure|NK cells|donor_1	0.6560303578119232	5.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	morgan_entity_exposure|NK cells|donor_2	0.87224678171569237	5.968												
+Figure_S5	b	task_amplitude_ratio	morgan_entity_exposure|T cells CD4+|donor_0	0.69565886301635038	6.032												
+Figure_S5	b	task_amplitude_ratio	morgan_entity_exposure|T cells CD4+|donor_1	0.70116514222251014	6.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	morgan_entity_exposure|T cells CD4+|donor_2	0.73589517317719177	6.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	bge_entity_exposure	0.55306013706455226	7												
+Figure_S5	b	task_amplitude_ratio	bge_entity_exposure|NK cells|donor_0	0.46013186216075047	6.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	bge_entity_exposure|NK cells|donor_1	0.51110779046037136	6.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	bge_entity_exposure|NK cells|donor_2	0.67500204029159983	6.968												
+Figure_S5	b	task_amplitude_ratio	bge_entity_exposure|T cells CD4+|donor_0	0.54811301968093085	7.032												
+Figure_S5	b	task_amplitude_ratio	bge_entity_exposure|T cells CD4+|donor_1	0.55074516632619253	7.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	bge_entity_exposure|T cells CD4+|donor_2	0.57326094346746814	7.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	qwen3_entity_exposure	0.55420928035488171	8												
+Figure_S5	b	task_amplitude_ratio	qwen3_entity_exposure|NK cells|donor_0	0.45956299269565432	7.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	qwen3_entity_exposure|NK cells|donor_1	0.51248810227254504	7.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	qwen3_entity_exposure|NK cells|donor_2	0.67883858896541904	7.968												
+Figure_S5	b	task_amplitude_ratio	qwen3_entity_exposure|T cells CD4+|donor_0	0.54381310774975145	8.032												
+Figure_S5	b	task_amplitude_ratio	qwen3_entity_exposure|T cells CD4+|donor_1	0.55343636361669368	8.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	qwen3_entity_exposure|T cells CD4+|donor_2	0.57711652682922632	8.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	sapbert_entity_exposure	0.51918664157381367	9												
+Figure_S5	b	task_amplitude_ratio	sapbert_entity_exposure|NK cells|donor_0	0.42870308316792438	8.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	sapbert_entity_exposure|NK cells|donor_1	0.48241677317532922	8.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	sapbert_entity_exposure|NK cells|donor_2	0.63513004368823889	8.968												
+Figure_S5	b	task_amplitude_ratio	sapbert_entity_exposure|T cells CD4+|donor_0	0.50575982074220871	9.032												
+Figure_S5	b	task_amplitude_ratio	sapbert_entity_exposure|T cells CD4+|donor_1	0.52147121468762803	9.0960000000000001												
+Figure_S5	b	task_amplitude_ratio	sapbert_entity_exposure|T cells CD4+|donor_2	0.54163891398155273	9.1600000000000001												
+Figure_S5	b	macro_amplitude_ratio	biomedbert_entity_exposure	0.32521287024213807	10												
+Figure_S5	b	task_amplitude_ratio	biomedbert_entity_exposure|NK cells|donor_0	0.26923459370135749	9.8399999999999999												
+Figure_S5	b	task_amplitude_ratio	biomedbert_entity_exposure|NK cells|donor_1	0.30153075166895049	9.9039999999999999												
+Figure_S5	b	task_amplitude_ratio	biomedbert_entity_exposure|NK cells|donor_2	0.40065859074428445	9.968												
+Figure_S5	b	task_amplitude_ratio	biomedbert_entity_exposure|T cells CD4+|donor_0	0.31707494479570303	10.032												
+Figure_S5	b	task_amplitude_ratio	biomedbert_entity_exposure|T cells CD4+|donor_1	0.32172648045629221	10.096												
+Figure_S5	b	task_amplitude_ratio	biomedbert_entity_exposure|T cells CD4+|donor_2	0.34105186008624089	10.16												
+Figure_S5	b	macro_amplitude_ratio	medcpt_article_entity_exposure	0.4658212460019131	11												
+Figure_S5	b	task_amplitude_ratio	medcpt_article_entity_exposure|NK cells|donor_0	0.38499761715938541	10.84												
+Figure_S5	b	task_amplitude_ratio	medcpt_article_entity_exposure|NK cells|donor_1	0.4337200894747944	10.904												
+Figure_S5	b	task_amplitude_ratio	medcpt_article_entity_exposure|NK cells|donor_2	0.5745985733980522	10.968												
+Figure_S5	b	task_amplitude_ratio	medcpt_article_entity_exposure|T cells CD4+|donor_0	0.45298882544688956	11.032												
+Figure_S5	b	task_amplitude_ratio	medcpt_article_entity_exposure|T cells CD4+|donor_1	0.46422998651558439	11.096												
+Figure_S5	b	task_amplitude_ratio	medcpt_article_entity_exposure|T cells CD4+|donor_2	0.48439238401677265	11.16												
+Figure_S5	b	macro_amplitude_ratio	medcpt_query_entity_exposure	0.53296429303842974	12												
+Figure_S5	b	task_amplitude_ratio	medcpt_query_entity_exposure|NK cells|donor_0	0.44351616363919799	11.84												
+Figure_S5	b	task_amplitude_ratio	medcpt_query_entity_exposure|NK cells|donor_1	0.49412858145590072	11.904												
+Figure_S5	b	task_amplitude_ratio	medcpt_query_entity_exposure|NK cells|donor_2	0.65473318980569772	11.968												
+Figure_S5	b	task_amplitude_ratio	medcpt_query_entity_exposure|T cells CD4+|donor_0	0.52412211794886354	12.032												
+Figure_S5	b	task_amplitude_ratio	medcpt_query_entity_exposure|T cells CD4+|donor_1	0.52801610598296089	12.096												
+Figure_S5	b	task_amplitude_ratio	medcpt_query_entity_exposure|T cells CD4+|donor_2	0.55326959939795739	12.16												
+Figure_S5	b	macro_amplitude_ratio	same_drug_source_mean__source_calibrated_zero_shrink	0.09524566948605942	13												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean__source_calibrated_zero_shrink|NK cells|donor_0	0.06340998529694096	12.84												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean__source_calibrated_zero_shrink|NK cells|donor_1	0.070650288609734588	12.904												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean__source_calibrated_zero_shrink|NK cells|donor_2	0.093887921953275014	12.968												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean__source_calibrated_zero_shrink|T cells CD4+|donor_0	0.11211289133271017	13.032												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean__source_calibrated_zero_shrink|T cells CD4+|donor_1	0.11283897609107417	13.096												
+Figure_S5	b	task_amplitude_ratio	same_drug_source_mean__source_calibrated_zero_shrink|T cells CD4+|donor_2	0.11857395363262166	13.16												

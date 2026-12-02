@@ -1,0 +1,9 @@
+{
+  "scientific_snapshot": "2026.11.13",
+  "review_package": "2026-11-15",
+  "remote_version_match_verified": false,
+  "license": "MIT",
+  "review_data_root": "PerturbContextAlign_Review_Data",
+  "wrapper": "review_demo.py",
+  "numeric_source_files": 77
+}

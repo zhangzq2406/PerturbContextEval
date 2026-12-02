@@ -1,0 +1,72 @@
+[
+  {
+    "source_panel": "Fig2a",
+    "relative_path": "legacy_panels/main/panels/Fig2a/Fig2a.pdf",
+    "sha256": "457394831e2a2fa428d0d7b8ce199c0eb75da5ada00daa3781bf431f332c0a95",
+    "size_mm": [
+      183.0000055948893,
+      47.99999864366319
+    ],
+    "source_text": "-0.06\n0\n0.06\n0.12\nΔ text–response RSA\nBGE-M3\nQwen3-0.6B\nSapBERT\nBiomedBERT\nMedCPT Article\nMedCPT Query\n-0.03\n0\n0.03\n0.06\nΔ excess NDCG@10\n20 length-balanced shuffled controls\nCorrect drug–mechanism match\n"
+  },
+  {
+    "source_panel": "Fig2b",
+    "relative_path": "legacy_panels/main/panels/Fig2b/Fig2b.pdf",
+    "sha256": "f55c9ee8cb1cccb744837c0d8fd500f95727bdce2aeb8dbfc87fb9a8f74ce2c3",
+    "size_mm": [
+      183.0000055948893,
+      47.99999864366319
+    ],
+    "source_text": "-0.0046\n0.0025\n0.0097\n0.017\nMAE improvement vs base\nBGE-M3\nQwen3-0.6B\nSapBERT\nBiomedBERT\nMedCPT Article\nMedCPT Query\n-0.014\n-0.0076\n-0.001\n0.0057\nDrug-order improvement vs base\n20 length-balanced shuffled controls\nCorrect drug–mechanism match\n"
+  },
+  {
+    "source_panel": "FigS4a",
+    "relative_path": "legacy_panels/supplement/panels/FigS4a/FigS4a.pdf",
+    "sha256": "ca147d8498b3076313bd397a9a45f052db0fd7e0b9ec15ea992ddbde512b3f19",
+    "size_mm": [
+      84.49999940660264,
+      52.00000211927625
+    ],
+    "source_text": "−0.10\n−0.05\n0.00\n0.05\n0.10\nKnowledge text − P4 · ΔRSA\nBGE-M3\nQwen3-0.6B\nSapBERT\nBiomedBERT\nMedCPT Article\nMedCPT Query\nKnowledge-text effect\nDataset\n8-dataset mean\n"
+  },
+  {
+    "source_panel": "FigS4b",
+    "relative_path": "legacy_panels/supplement/panels/FigS4b/FigS4b.pdf",
+    "sha256": "7c2b3ac073854e835eb73e2bd6ca23627a39ce88768d2d76bbeff2a4ac17a330",
+    "size_mm": [
+      84.49999940660264,
+      52.00000211927625
+    ],
+    "source_text": "−0.1\n0.0\n0.1\n0.2\nΔRSA\nGO BP (n=5)\nReactome (n=5)\nSTRING PPI (n=5)\nESM2 (n=5)\nMorgan (n=4)\nDrug target (n=3)\nDrug MoA (n=3)\nTarget Reactome (n=3)\nNative prior − BGE-M3\nFusion − best single\n"
+  },
+  {
+    "source_panel": "FigS5c",
+    "relative_path": "legacy_panels/supplement/panels/FigS5c/FigS5c.pdf",
+    "sha256": "d184cacc7dba1c4a930de496dfd6b7d50c7be3ec599ea881544ac7ddf3797494",
+    "size_mm": [
+      173.99999508327906,
+      53.999998474121085
+    ],
+    "source_text": "0.14\n0.16\n0.18\n0.20\n0.22\nSame-drug source\nIdentity\nTF–IDF\nMorgan\nBGE-M3\nQwen3-0.6B\nSapBERT\nBiomedBERT\nMedCPT Article\nMedCPT Query\nMAE ↓\n0.06\n0.07\n0.08\n0.09\n0.10\n0.11\nDrug-order Spearman ρ ↑\n"
+  },
+  {
+    "source_panel": "FigS6a",
+    "relative_path": "legacy_panels/supplement/panels/FigS6a/FigS6a.pdf",
+    "sha256": "8a15c26f25578471535c7b8c30a045db3fbfc60207343dffa94fba52aa0f11a5",
+    "size_mm": [
+      173.99999508327906,
+      50.00000038146972
+    ],
+    "source_text": "0.12\n0.14\n0.16\n0.18\n0.20\nBGE-M3\nQwen3-0.6B\nSapBERT\nBiomedBERT\nMedCPT Article\nMedCPT Query\nMAE ↓\n0.00\n0.02\n0.04\n0.06\n0.08\n0.10\nDrug-order Spearman ρ ↑\nUnseen drug\nUnseen drug + cell line\n"
+  },
+  {
+    "source_panel": "FigS6b",
+    "relative_path": "legacy_panels/supplement/panels/FigS6b/FigS6b.pdf",
+    "sha256": "02f30c4c0cb1f547b01096b5737e2cd66d54de1d096a78aa74a85312e62d9d4a",
+    "size_mm": [
+      173.99999508327906,
+      53.999998474121085
+    ],
+    "source_text": "−0.004\n−0.002\n0.000\n0.002\n0.004\nMAE reduction with control state\n(positive = improvement)\nBGE-M3\nQwen3-0.6B\nSapBERT\nBiomedBERT\nMedCPT Article\nMedCPT Query\nIdentity\nTF–IDF\nMorgan\noff-scale: -0.116\nsci-Plex 3\n−0.002\n−0.001\n0.000\n0.001\n0.002\n0.003\nMAE reduction with control state\n(positive = improvement)\noff-scale: -0.083\nOP3\n"
+  }
+]

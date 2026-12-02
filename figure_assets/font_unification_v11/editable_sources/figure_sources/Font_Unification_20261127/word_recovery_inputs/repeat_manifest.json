@@ -1,0 +1,1068 @@
+{
+  "target_image": "S2c_1459.png",
+  "source_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+  "source_annotation_not_in_current": "4,412/4,500 queries > random",
+  "words": [
+    {
+      "text": "0.6",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        36.77387619018555,
+        66.98992919921875,
+        46.78187561035156,
+        75.0395278930664
+      ],
+      "native_baseline_pt": [
+        36.77387619018555,
+        73.51313018798828
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        308,
+        571,
+        387,
+        614
+      ],
+      "registration_source_clip_pt": [
+        36.47387619018555,
+        66.68992919921875,
+        47.08187561035156,
+        75.3395278930664
+      ],
+      "search_roi_target_px": [
+        85,
+        400,
+        165,
+        460
+      ],
+      "template_match_coefficient": 0.9866312742233276,
+      "template_scale": 0.679,
+      "template_scale_y": 0.685,
+      "target_ink_bbox_px": [
+        98,
+        419,
+        152,
+        448
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.679,
+          0,
+          -111.132
+        ],
+        [
+          0,
+          0.685,
+          27.864999999999952
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        98,
+        419,
+        152,
+        448
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "0.7",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        36.77387619018555,
+        49.345069885253906,
+        46.78187561035156,
+        57.39467239379883
+      ],
+      "native_baseline_pt": [
+        36.77387619018555,
+        55.86827087402344
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        308,
+        424,
+        387,
+        467
+      ],
+      "registration_source_clip_pt": [
+        36.47387619018555,
+        49.04506988525391,
+        47.08187561035156,
+        57.694672393798825
+      ],
+      "search_roi_target_px": [
+        85,
+        290,
+        165,
+        350
+      ],
+      "template_match_coefficient": 0.981370747089386,
+      "template_scale": 0.679,
+      "template_scale_y": 0.6890000000000001,
+      "target_ink_bbox_px": [
+        98,
+        307,
+        152,
+        337
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.679,
+          0,
+          -111.132
+        ],
+        [
+          0,
+          0.6890000000000001,
+          14.863999999999976
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        98,
+        308,
+        151,
+        336
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "Response geometry \u03c1",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.5,
+      "native_span_bbox_pt": [
+        24.3226261138916,
+        20.045549392700195,
+        32.70762634277344,
+        93.50806427001953
+      ],
+      "native_baseline_pt": [
+        31.117626190185547,
+        93.50806427001953
+      ],
+      "native_direction": [
+        0.0,
+        -1.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        218,
+        170,
+        272,
+        725
+      ],
+      "registration_source_clip_pt": [
+        24.0226261138916,
+        19.745549392700195,
+        33.007626342773435,
+        87
+      ],
+      "search_roi_target_px": [
+        15,
+        140,
+        85,
+        555
+      ],
+      "template_match_coefficient": 0.937408447265625,
+      "template_scale": 0.639,
+      "template_scale_y": 0.645,
+      "target_ink_bbox_px": [
+        35,
+        149,
+        70,
+        507
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.639,
+          0,
+          -104.30199999999999
+        ],
+        [
+          0,
+          0.645,
+          39.349999999999994
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        33,
+        150,
+        70,
+        537
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "Repeat-to-repeat geometry",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.5,
+      "native_span_bbox_pt": [
+        102.14195251464844,
+        25.89814567565918,
+        192.17945861816406,
+        34.283145904541016
+      ],
+      "native_baseline_pt": [
+        102.14195251464844,
+        32.693145751953125
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        856,
+        229,
+        1601,
+        285
+      ],
+      "registration_source_clip_pt": [
+        101.84195251464844,
+        25.59814567565918,
+        192.47945861816407,
+        34.58314590454101
+      ],
+      "search_roi_target_px": [
+        500,
+        135,
+        1160,
+        215
+      ],
+      "template_match_coefficient": 0.7350897192955017,
+      "template_scale": 0.7130000000000001,
+      "template_scale_y": 0.6950000000000001,
+      "target_ink_bbox_px": [
+        537,
+        164,
+        1068,
+        203
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.7130000000000001,
+          0,
+          -73.32800000000009
+        ],
+        [
+          0,
+          0.6950000000000001,
+          4.844999999999999
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        537,
+        164,
+        1067,
+        203
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "10",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        57.121971130371094,
+        146.1701202392578,
+        65.12837219238281,
+        154.21971130371094
+      ],
+      "native_baseline_pt": [
+        57.121971130371094,
+        152.6933135986328
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        480,
+        1230,
+        540,
+        1273
+      ],
+      "registration_source_clip_pt": [
+        56.8219711303711,
+        145.8701202392578,
+        65.42837219238281,
+        154.51971130371095
+      ],
+      "search_roi_target_px": [
+        210,
+        880,
+        270,
+        940
+      ],
+      "template_match_coefficient": 0.9814285635948181,
+      "template_scale": 0.7050000000000001,
+      "template_scale_y": 0.671,
+      "target_ink_bbox_px": [
+        220,
+        897,
+        262,
+        926
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.7050000000000001,
+          0,
+          -118.40000000000003
+        ],
+        [
+          0,
+          0.671,
+          71.66999999999996
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        221,
+        897,
+        262,
+        926
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "100",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        112.44779205322266,
+        146.1701202392578,
+        124.45738983154297,
+        154.21971130371094
+      ],
+      "native_baseline_pt": [
+        112.44779205322266,
+        152.6933135986328
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        941,
+        1230,
+        1035,
+        1273
+      ],
+      "registration_source_clip_pt": [
+        112.14779205322266,
+        145.8701202392578,
+        124.75738983154297,
+        154.51971130371095
+      ],
+      "search_roi_target_px": [
+        560,
+        880,
+        650,
+        940
+      ],
+      "template_match_coefficient": 0.9691159725189209,
+      "template_scale": 0.6930000000000001,
+      "template_scale_y": 0.671,
+      "target_ink_bbox_px": [
+        572,
+        897,
+        637,
+        926
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.6930000000000001,
+          0,
+          -80.11300000000006
+        ],
+        [
+          0,
+          0.671,
+          71.66999999999996
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        573,
+        897,
+        637,
+        926
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "1k",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        172.0079803466797,
+        146.1701202392578,
+        179.61119079589844,
+        154.21971130371094
+      ],
+      "native_baseline_pt": [
+        172.0079803466797,
+        152.6933135986328
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        1437,
+        1228,
+        1497,
+        1272
+      ],
+      "registration_source_clip_pt": [
+        171.70798034667968,
+        145.8701202392578,
+        179.91119079589845,
+        154.51971130371095
+      ],
+      "search_roi_target_px": [
+        930,
+        880,
+        1000,
+        940
+      ],
+      "template_match_coefficient": 0.9891919493675232,
+      "template_scale": 0.663,
+      "template_scale_y": 0.687,
+      "target_ink_bbox_px": [
+        948,
+        895,
+        988,
+        925
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.663,
+          0,
+          -4.7309999999999945
+        ],
+        [
+          0,
+          0.687,
+          51.36399999999992
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        948,
+        896,
+        987,
+        925
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "10k",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        227.33380126953125,
+        146.1701202392578,
+        238.94020080566406,
+        154.21971130371094
+      ],
+      "native_baseline_pt": [
+        227.33380126953125,
+        152.6933135986328
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        1898,
+        1228,
+        1991,
+        1273
+      ],
+      "registration_source_clip_pt": [
+        227.03380126953124,
+        145.8701202392578,
+        239.24020080566407,
+        154.51971130371095
+      ],
+      "search_roi_target_px": [
+        1280,
+        880,
+        1380,
+        940
+      ],
+      "template_match_coefficient": 0.9792109727859497,
+      "template_scale": 0.6970000000000001,
+      "template_scale_y": 0.6890000000000001,
+      "target_ink_bbox_px": [
+        1299,
+        895,
+        1364,
+        926
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.6970000000000001,
+          0,
+          -23.906000000000176
+        ],
+        [
+          0,
+          0.6890000000000001,
+          48.9079999999999
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        1300,
+        896,
+        1363,
+        926
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "Dose (nM)",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.5,
+      "native_span_bbox_pt": [
+        129.65757751464844,
+        157.1483154296875,
+        164.6600799560547,
+        165.53330993652344
+      ],
+      "native_baseline_pt": [
+        129.65757751464844,
+        163.9433135986328
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        1085,
+        1320,
+        1368,
+        1379
+      ],
+      "registration_source_clip_pt": [
+        129.35757751464843,
+        156.8483154296875,
+        164.9600799560547,
+        165.83330993652345
+      ],
+      "search_roi_target_px": [
+        650,
+        935,
+        940,
+        1010
+      ],
+      "template_match_coefficient": 0.9703906774520874,
+      "template_scale": 0.681,
+      "template_scale_y": 0.6930000000000001,
+      "target_ink_bbox_px": [
+        692,
+        952,
+        885,
+        993
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.681,
+          0,
+          -46.885000000000105
+        ],
+        [
+          0,
+          0.6930000000000001,
+          37.239999999999895
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        691,
+        953,
+        885,
+        992
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "0.2",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        36.77387619018555,
+        137.8327178955078,
+        46.78187561035156,
+        145.88230895996094
+      ],
+      "native_baseline_pt": [
+        36.77387619018555,
+        144.3559112548828
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        308,
+        1161,
+        387,
+        1204
+      ],
+      "registration_source_clip_pt": [
+        36.47387619018555,
+        137.5327178955078,
+        47.08187561035156,
+        146.18230895996095
+      ],
+      "search_roi_target_px": [
+        85,
+        835,
+        165,
+        890
+      ],
+      "template_match_coefficient": 0.9900832772254944,
+      "template_scale": 0.681,
+      "template_scale_y": 0.671,
+      "target_ink_bbox_px": [
+        98,
+        847,
+        152,
+        876
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.681,
+          0,
+          -111.74800000000002
+        ],
+        [
+          0,
+          0.671,
+          67.96899999999994
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        98,
+        847,
+        151,
+        876
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "0.4",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        36.77387619018555,
+        114.47855377197266,
+        46.78187561035156,
+        122.52815246582031
+      ],
+      "native_baseline_pt": [
+        36.77387619018555,
+        121.00175476074219
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        308,
+        966,
+        388,
+        1009
+      ],
+      "registration_source_clip_pt": [
+        36.47387619018555,
+        114.17855377197266,
+        47.08187561035156,
+        122.82815246582031
+      ],
+      "search_roi_target_px": [
+        85,
+        690,
+        165,
+        750
+      ],
+      "template_match_coefficient": 0.9900356531143188,
+      "template_scale": 0.679,
+      "template_scale_y": 0.673,
+      "target_ink_bbox_px": [
+        98,
+        702,
+        152,
+        731
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.679,
+          0,
+          -111.132
+        ],
+        [
+          0,
+          0.673,
+          51.88199999999995
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        98,
+        702,
+        152,
+        731
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "Excess NDCG@10",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.5,
+      "native_span_bbox_pt": [
+        24.3226261138916,
+        89.6930923461914,
+        32.70762634277344,
+        153.98309326171875
+      ],
+      "native_baseline_pt": [
+        31.117626190185547,
+        153.98309326171875
+      ],
+      "native_direction": [
+        0.0,
+        -1.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        213,
+        791,
+        268,
+        1278
+      ],
+      "registration_source_clip_pt": [
+        24.0226261138916,
+        95,
+        33.007626342773435,
+        154.28309326171876
+      ],
+      "search_roi_target_px": [
+        15,
+        570,
+        85,
+        935
+      ],
+      "template_match_coefficient": 0.6929360628128052,
+      "template_scale": 0.633,
+      "template_scale_y": 0.623,
+      "target_ink_bbox_px": [
+        32,
+        612,
+        67,
+        915
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.633,
+          0,
+          -102.82900000000001
+        ],
+        [
+          0,
+          0.623,
+          119.207
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        32,
+        586,
+        67,
+        918
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "Response-neighbour consistency",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.5,
+      "native_span_bbox_pt": [
+        91.70445251464844,
+        90.9591064453125,
+        202.58445739746094,
+        99.34410095214844
+      ],
+      "native_baseline_pt": [
+        91.70445251464844,
+        97.75410461425781
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        769,
+        769,
+        1688,
+        828
+      ],
+      "registration_source_clip_pt": [
+        91.40445251464844,
+        90.6591064453125,
+        202.88445739746095,
+        99.64410095214843
+      ],
+      "search_roi_target_px": [
+        450,
+        515,
+        1160,
+        610
+      ],
+      "template_match_coefficient": 0.9456983208656311,
+      "template_scale": 0.6910000000000001,
+      "template_scale_y": 0.6990000000000001,
+      "target_ink_bbox_px": [
+        486,
+        552,
+        1121,
+        593
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.6910000000000001,
+          0,
+          -45.37900000000002
+        ],
+        [
+          0,
+          0.6990000000000001,
+          14.468999999999937
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        485,
+        553,
+        1121,
+        593
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "A549",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        103.6277847290039,
+        11.312325477600098,
+        120.43978118896484,
+        19.36192512512207
+      ],
+      "native_baseline_pt": [
+        103.6277847290039,
+        17.835525512695312
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        864,
+        107,
+        1001,
+        150
+      ],
+      "registration_source_clip_pt": [
+        103.32778472900391,
+        11.012325477600097,
+        120.73978118896484,
+        19.66192512512207
+      ],
+      "search_roi_target_px": [
+        550,
+        55,
+        675,
+        120
+      ],
+      "template_match_coefficient": 0.9893193244934082,
+      "template_scale": 0.7110000000000001,
+      "template_scale_y": 0.7030000000000001,
+      "target_ink_bbox_px": [
+        556,
+        76,
+        653,
+        106
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.7110000000000001,
+          0,
+          -58.30400000000009
+        ],
+        [
+          0,
+          0.7030000000000001,
+          0.7789999999999964
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        557,
+        76,
+        653,
+        106
+      ],
+      "current_roi_is_text_only_white_background": true,
+      "roi_refinement": "Neutral text ink only; adjacent colored cell-line legend segment excluded."
+    },
+    {
+      "text": "K562",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        141.80528259277344,
+        11.312325477600098,
+        158.61727905273438,
+        19.36192512512207
+      ],
+      "native_baseline_pt": [
+        141.80528259277344,
+        17.835525512695312
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        1187,
+        107,
+        1319,
+        150
+      ],
+      "registration_source_clip_pt": [
+        141.50528259277343,
+        11.012325477600097,
+        158.9172790527344,
+        19.66192512512207
+      ],
+      "search_roi_target_px": [
+        775,
+        55,
+        905,
+        120
+      ],
+      "template_match_coefficient": 0.9807474613189697,
+      "template_scale": 0.7110000000000001,
+      "template_scale_y": 0.7050000000000001,
+      "target_ink_bbox_px": [
+        790,
+        76,
+        884,
+        106
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.7110000000000001,
+          0,
+          -53.95700000000011
+        ],
+        [
+          0,
+          0.7050000000000001,
+          0.5649999999999977
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        790,
+        76,
+        884,
+        106
+      ],
+      "current_roi_is_text_only_white_background": true
+    },
+    {
+      "text": "MCF7",
+      "native_pdf": "historical-release/20261011/PerturbContextAlign_PanelLabels_Panels/PerturbContextAlign_Panels/PDF/Figure_S2c.pdf",
+      "native_font": "LiberationSans",
+      "native_size_pt": 7.199999809265137,
+      "native_span_bbox_pt": [
+        179.9827880859375,
+        11.312325477600098,
+        199.58119201660156,
+        19.36192512512207
+      ],
+      "native_baseline_pt": [
+        179.9827880859375,
+        17.835525512695312
+      ],
+      "native_direction": [
+        1.0,
+        0.0
+      ],
+      "native_ink_bbox_px_at600dpi": [
+        1505,
+        107,
+        1661,
+        150
+      ],
+      "registration_source_clip_pt": [
+        179.6827880859375,
+        11.012325477600097,
+        199.88119201660157,
+        19.66192512512207
+      ],
+      "search_roi_target_px": [
+        1000,
+        55,
+        1150,
+        120
+      ],
+      "template_match_coefficient": 0.9854850769042969,
+      "template_scale": 0.7250000000000001,
+      "template_scale_y": 0.7030000000000001,
+      "target_ink_bbox_px": [
+        1021,
+        76,
+        1134,
+        106
+      ],
+      "source_to_target_pixel_affine": [
+        [
+          0.7250000000000001,
+          0,
+          -70.12500000000023
+        ],
+        [
+          0,
+          0.7030000000000001,
+          0.7789999999999964
+        ]
+      ],
+      "current_full_glyph_bbox_px": [
+        1021,
+        76,
+        1133,
+        106
+      ],
+      "current_roi_is_text_only_white_background": true,
+      "roi_refinement": "Neutral text ink only; adjacent colored cell-line legend segment excluded."
+    }
+  ],
+  "instructions": "Use current raster glyphs inside the verified text-only ROIs as the old font mask. Global native affine is invalid. Native source wording and exact baselines ground the identity of each label; preserve pixels outside per-label current+new glyph masks. Old source annotation is absent from current and must remain absent.",
+  "source_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/native_panels/Figure_S2c.pdf",
+  "target_input_relative_to_package": "editable_sources/figure_sources/Font_Unification_20261127/word_recovery_inputs/before/S2c_1459.png"
+}

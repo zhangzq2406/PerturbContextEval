@@ -1,0 +1,404 @@
+{
+  "status": "PASS",
+  "visible_set_equality_asserted": true,
+  "partition": {
+    "registered_native_glyphs": 17,
+    "per_word_legend_tick_strips": 7,
+    "heatmaps": 3,
+    "per_word_repeat": 1
+  },
+  "rasters": [
+    {
+      "figure": "Figure_2",
+      "hash": "61cd87cee662f40ea8a6299eb275ca57d925132c807f71d68d81bbb515de6ad4",
+      "xref_at_native_stage": 9,
+      "size": [
+        4267,
+        1059
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "345ce14715b4ffda3b839554171590729bcd8ad3211cbe153914802e58491b86",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "a199d7c302955344a40865b9ba47de154f1e4b5b5c8ab15db487bdc06f5d00d9",
+      "xref_at_native_stage": 11,
+      "size": [
+        3584,
+        1044
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "051140a6bec987e91a2c17663db6645b7d32823afaef27a9ae92c7ec13c078b6",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "6a666d822e052738da4d343f1b797f859c2f7e213dde3ee03fb76766a3cd96ad",
+      "xref_at_native_stage": 12,
+      "size": [
+        2086,
+        128
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "f8c84f69ec696b3e27059928286a7ddb104007b190833d7dafa9371c0a53f8b7",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "f869774d4dd778f3cd0d5464489a739ca7c1e7f93cac9cd380d8c5241b5f961f",
+      "xref_at_native_stage": 18,
+      "size": [
+        2020,
+        1370
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "3e65f881d3a590a613ca763567b1cb3c5dad4d19dc7bb8e50af8bb1f0efde557",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "04adf9c4253606a29024fa9a3bb8b5ef8e1a594be8571b1a6194555b0abedbe4",
+      "xref_at_native_stage": 19,
+      "size": [
+        850,
+        142
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "e15bcde31b9296ab1a2891cd871626e96b184d9115b105e6264f41314462974a",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "6ed6438ca13fbba03c169df4ca5577340cfef505246989255f9ffe81a4cc0a58",
+      "xref_at_native_stage": 20,
+      "size": [
+        1134,
+        131
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "82ffe5fcd72d0902c04ca4e58a25935c029c4913f72f1024ce21b12f479375d4",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "392b217ae3f9bb86371538116538d4b244f7ede0c469400b0cfdf48f37c95a4e",
+      "xref_at_native_stage": 21,
+      "size": [
+        2071,
+        1430
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "a60d4113b0f90fe7924b3ff89a382303234c2151c0f54e53787899b6d7c737c3",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "74f0844d0254cd4e3ad504fb244edd98914583e7abfee5429a4444dba5224488",
+      "xref_at_native_stage": 13,
+      "size": [
+        657,
+        997
+      ],
+      "method": "per-cell/current label ink ROI",
+      "proof": "heatmap_font_recovery/heatmap_font_recovery.json",
+      "new_raw_pixel_sha256": "9582c5d6d6993abcbc34d4cd1d60b80f071cfcf04b9a76783f539155d178df69",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "e1fab351d2b6e67268fb7dcf28fd6d98b56ae260c8a1414ea9f0edffc5ba1b69",
+      "xref_at_native_stage": 6,
+      "size": [
+        907,
+        1296
+      ],
+      "method": "per-cell/current label ink ROI",
+      "proof": "heatmap_font_recovery/heatmap_font_recovery.json",
+      "new_raw_pixel_sha256": "dacf98503ec483532fa8ff291d22a57b56ed6129b7711689eaf873adbc797aec",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "ccef625d89d7a2ff625f1c15db7e5654cc5c2a139b8fd83348a8961e9d985eee",
+      "xref_at_native_stage": 7,
+      "size": [
+        1995,
+        1296
+      ],
+      "method": "per-cell/current label ink ROI",
+      "proof": "heatmap_font_recovery/heatmap_font_recovery.json",
+      "new_raw_pixel_sha256": "a86f7b978973f51ba917e18c57544fc52bdb0de05314b153c2c7344fb37a5a21",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "852958a01f19cd893038b40caf7334511cf6bb28260317f56af6d1165038e3d0",
+      "xref_at_native_stage": 16,
+      "size": [
+        3858,
+        990
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "d0f33a1f682a723007a635209bbd5a38c8fe0e2fccd0113f7769b28b89baba3d",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "2632830ab1d4cd45c5ff81608d47dc2921bee197a26782e301a39fbf814f7a7e",
+      "xref_at_native_stage": 17,
+      "size": [
+        2451,
+        182
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "2fe2fab9c2fe5d69566fabedf78861a084949cda39695e994c382057771369d6",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "b736d23de77b3e05f896cff7f41b4d9e848b695b62796fe1ddc0754e56ba80b6",
+      "xref_at_native_stage": 29,
+      "size": [
+        2098,
+        1450
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "cf3bc6db7c0279cf4ad081cb9a4f265826e2d27c712784504ed81f7d928b1d8f",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "669500d33e382e6b4fc7a1efc71b589117b33d1b5635ceac912fca1868518d89",
+      "xref_at_native_stage": 11,
+      "size": [
+        4232,
+        1275
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "2d680fcd0ce0cf501be2a84954edf612d579d08c028b91fe0b09346366b8578b",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "4ad19dc9d9a33f72134d2e98d610bb2e0ef3d798158508a3a70151ce29508b2d",
+      "xref_at_native_stage": 21,
+      "size": [
+        1696,
+        1398
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "8f8153c253d2feb95d04037cc79c4d24e4a119de9ac727fcfcaaf34f4e6a0cde",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "01687ee27a00ff4b5821082d1ffa9cdfc568dd067bf82cd4d95d8503acef186a",
+      "xref_at_native_stage": 14,
+      "size": [
+        1079,
+        941
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "2e95b945ba938b55debe24a55e3dfde232203287d58ceeca16c7871a145e890b",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "eb07ab929fa3352b78bd1b6ef7c9a822a3f7857140894a4d46f8564b5eb0138c",
+      "xref_at_native_stage": 15,
+      "size": [
+        546,
+        149
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "6dbac8c46b671fba8e37ca8cf0aea7011373faa66e4e54a19891c139de7eb93c",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "3c5c699fe40826799726c4623ed89f4528e90741a60ab009296a02cecaa0e795",
+      "xref_at_native_stage": 16,
+      "size": [
+        764,
+        1099
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "c31e8290ca825558c3aa64b98792fb7cc44a9c2ecbfd94fed85542c89d90d136",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "f60346ed38c057c7f70473032c2a8fea025985875534878e625611f61d2b7454",
+      "xref_at_native_stage": 17,
+      "size": [
+        764,
+        190
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "7340492271a7d2b02088e8abbefb9f579c0d251765762a2306542ded01d1827a",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "02f312208919a61453779bb9a3fde7eb0360017b89c6587015adabb24184ee7e",
+      "xref_at_native_stage": 18,
+      "size": [
+        4085,
+        1834
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "eb5e3d680c464defd2b153d0e212adc70b18892500536ee733482549f2a6cafc",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "453c52ebc62e51f83c00ba14f230bcc97c4794444893e38d55007ea0d184222c",
+      "xref_at_native_stage": 19,
+      "size": [
+        1459,
+        1037
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "0d4f44085f088a25ef998f0c83b9b64c3254c6ee71591e57d6b839f1fdcff6c7",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "e741709efbcc80a207be496fb3f0e24ec9398742619e4e6f49ccd8e8055b6915",
+      "xref_at_native_stage": 10,
+      "size": [
+        4064,
+        1274
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "4d13d43a50ae563303e9a5095b552be8a9344a7a3a8c6c96469a43983331018d",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "77734fe977ffa0021bca497b5c017477451b979806f0103211192827e5bb8da1",
+      "xref_at_native_stage": 18,
+      "size": [
+        4232,
+        1909
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "5b39d970009193403f6a05d7f7fda0ef55c77f98958a40d6e5aae29d8b6cbda0",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "2450b42d16a9a7090ae873c83fe2cd82f52e8921e7a18e32627d7f0c31f9dc27",
+      "xref_at_native_stage": 16,
+      "size": [
+        1953,
+        1363
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "e1a3a9e24190b8a7ecdac7a51fb06f2670a9638504ca90e74254489ff613dfc6",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "16c79df89bd3335522466a130a2eb86514f5e3c711261dda4993e4b9252b87de",
+      "xref_at_native_stage": 17,
+      "size": [
+        1074,
+        93
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "b5be70f9d96a2b58f07ad9060623a8b519716eec088bfc0e20fbe6b646143c2d",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "69e986813a69be2d11bcd8f4811dc7d93d8d29b50a2041967412da2987526a6d",
+      "xref_at_native_stage": 21,
+      "size": [
+        2020,
+        1418
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "6ed610b7f210f3e4a5ab1814d560cfae0266ba29390caa189398d2570caac9e5",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "dd26deda6cf05b2ce228fa1529201f6e2d47baa7285221c041d5e8505b721e9b",
+      "xref_at_native_stage": 22,
+      "size": [
+        1228,
+        142
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "5d4896e5001e0f70c548ae48c6e01e6b958ddedc023eaa1dee58b127d6a4535e",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S4",
+      "hash": "80961b73c40ed8cf6d4b0a0eed89b18ceba699b4df997da99d28924986dfac3b",
+      "xref_at_native_stage": 8,
+      "size": [
+        4085,
+        1209
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "cba5887084c5adb35dae4b5dcb20d06f6d750d32b7b24a76c4eac250c9161028",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    }
+  ]
+}

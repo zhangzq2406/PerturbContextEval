@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "command": "python -m unittest discover -s tests -v",
+  "tests_run": 32,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "scope": "Public implementation tests independent of compact companion data",
+  "full_data_demo_executed": false
+}

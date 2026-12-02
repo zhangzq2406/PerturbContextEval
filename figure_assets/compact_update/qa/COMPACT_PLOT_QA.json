@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "formal_pages": 5,
+  "final_panel_count": 17,
+  "legacy_panels": 9,
+  "new_panels": 8,
+  "full_precision_coordinates": 325,
+  "font_policy": "New plot text 7.5pt; embedded Liberation Sans. Legacy panels retain original physical font sizes without downscaling.",
+  "scalar_gain_checks": {
+    "vs_best_text": 6,
+    "vs_best_constant": 5,
+    "NK_donor0_negative_retained": true
+  },
+  "energy_coordinates": "All 21 residual fractions exactly equal source values; 21 shared complements (1 − F), dimensionless within-space energy composition. No aggregation or CI.",
+  "constant_DrugOrder": "NA; no y=0 plot",
+  "subset_ranges": "Empirical5/95, no CI; 100 synchronized subsets of150 drugs without replacement",
+  "fresh_selfcontained_rebuild": "Original complete compact build PASS; updated Figure 2 independently rebuilt from only current sources/input/fonts: PNG identical and PDF render identical.",
+  "figures": [
+    {
+      "figure": "Figure_2",
+      "width_mm": 183,
+      "height_mm": 166.0,
+      "fonts_embedded": true,
+      "vector_pdf_svg_and_600dpi_png": "PASS",
+      "gray_explanatory_notes": "Removed from panels; moved to manuscript caption",
+      "source_values_unchanged": true,
+      "a_c_d_numeric_coordinates_unchanged": true,
+      "b_presentation": "100% stacked bars: 21 background-pair rows with separate residual/shared components."
+    },
+    {
+      "figure": "Figure_S3",
+      "width_mm": 183,
+      "height_mm": 164.0,
+      "fonts_embedded": true,
+      "vector_pdf_svg_and_600dpi_png": "PASS"
+    },
+    {
+      "figure": "Figure_S4",
+      "width_mm": 183,
+      "height_mm": 158.0,
+      "fonts_embedded": true,
+      "vector_pdf_svg_and_600dpi_png": "PASS"
+    },
+    {
+      "figure": "Figure_S5",
+      "width_mm": 183,
+      "height_mm": 211.0,
+      "fonts_embedded": true,
+      "vector_pdf_svg_and_600dpi_png": "PASS"
+    },
+    {
+      "figure": "Figure_S6",
+      "width_mm": 183,
+      "height_mm": 166.0,
+      "fonts_embedded": true,
+      "vector_pdf_svg_and_600dpi_png": "PASS"
+    }
+  ],
+  "visual_review": "Current Figure 2b: 100% stacked bars, each model retains three context pairs; all labels/legends clear, no overlap/cropping. Figure 2a/c/d retain prior content, including green gain direction note. S3–S6 remain unchanged."
+}

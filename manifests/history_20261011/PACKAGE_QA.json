@@ -1,0 +1,11 @@
+{
+  "status": "PASS_CURRENT_PUBLIC_PACKAGE",
+  "main_figures": 2,
+  "supplementary_figures": 6,
+  "panel_count": 30,
+  "missing_source_paths": [],
+  "missing_analysis_paths": [],
+  "raw_arrays_included": false,
+  "model_weights_included": false,
+  "experimental_rerun_performed_during_release": false
+}

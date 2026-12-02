@@ -1,0 +1,37 @@
+{
+  "original_figure_sha256": "ea4fd48c8aa5225120f4a4c15b9fa64fd23a3e5c5bd0a4c5b2b06c5f0def50b7",
+  "updated_figure_sha256": "3303d41ab543f929b6101caeb406c5f88ab961db3650eca8c94683b52f27fe31",
+  "recovery_source": "Original PDF vector marks and affine axis grid coordinates",
+  "source_table_status": "Full-precision experimental source table absent; CSV contains recovered plotting coordinates only",
+  "individual_mark_count": 108,
+  "mean_mark_count": 36,
+  "comparison_definition": "Both P1→P3 and P2→P4 add exposure",
+  "axis_zero_pdf_x": {
+    "dose_accuracy_pp": 140.6692352294922,
+    "excess_ndcg10": 277.3580322265625,
+    "global_rsa": 438.5841064453125
+  },
+  "axis_points_per_unit": {
+    "dose_accuracy_pp": 0.8244918823242188,
+    "excess_ndcg10": 2953.2623291015625,
+    "global_rsa": 476.7120361328125
+  },
+  "max_mean_recovery_error": {
+    "dose_accuracy_pp": 6.168966763198114e-06,
+    "excess_ndcg10": 6.889009446231498e-09,
+    "global_rsa": 4.267786533895812e-08
+  },
+  "individual_accuracy_delta_pp_macro_mean": [
+    57.80001690296894,
+    54.911122667642175
+  ],
+  "individual_excess_ndcg10_delta_macro_mean": [
+    0.011283135417832775,
+    0.009997344860942475
+  ],
+  "positive_global_rsa_individual_count": 15,
+  "negative_global_rsa_individual_count": 21,
+  "outside_panel_changed_pixel_count_at_144dpi": 0,
+  "experiment_or_metric_rerun": false,
+  "note": "Zero-to-mean connectors show delta, not uncertainty or absolute before/after scores."
+}

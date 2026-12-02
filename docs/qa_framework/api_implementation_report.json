@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "package_version": "0.1.0",
+  "release": "2026.11.29-v13-framework",
+  "scope": "Implementation tests, offline wheel installation and CLI execution. The example is artificial implementation data, not a biological dataset or new scientific experiment.",
+  "source_test_count": 93,
+  "all_source_tests_passed": true,
+  "api_test_count": 26,
+  "wheel": {
+    "path": "<validation-workdir>/api_wheels_revision2/perturbcontextalign-0.1.0-py3-none-any.whl",
+    "sha256": "279646a268fdee2ea2263451cf641e4343ed982b8c2111c64be12935a8a0ac99",
+    "bytes": 44427,
+    "package_and_vendored_kernels_only": true
+  },
+  "installation": {
+    "venv": "<validation-workdir>/api_install_env",
+    "module_file": "<validation-workdir>/api_install_env/lib/python3.11/site-packages/perturbcontextalign/__init__.py",
+    "working_directory": "<validation-workdir>/installed_runtime_working_directory_revision2",
+    "outside_source_tree": true,
+    "source_PYTHONPATH_unset": true,
+    "dependency_downloads": false,
+    "uses_existing_system_numerical_dependencies": true
+  },
+  "console_example": {
+    "tasks": 7,
+    "metric_rows": 38,
+    "conditions": 24,
+    "all_three_layers_exercised": true,
+    "fixture_origin": "synthetic implementation fixture",
+    "utility_minimum_override": 2,
+    "four_report_files_verified": true,
+    "strict_JSON_verified": true,
+    "existing_output_refusal_verified": true,
+    "report_path": "<validation-workdir>/installed_runtime_working_directory_revision2/evaluation_output/report.json"
+  },
+  "protected_legacy_files_unchanged": 162,
+  "figure_source_tables": 43,
+  "framework_source_sha256": {
+    "perturbcontextalign/__init__.py": "8f5f1fa929d960560ae187782e75b94530ac638a0c4c12d059c115a1c20e0889",
+    "perturbcontextalign/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "perturbcontextalign/_kernels/__init__.py": "691f07bcc38ba95976aff1dbce32eda0c6cf51930acb945694ec3ba538ea2adb",
+    "perturbcontextalign/_kernels/alignment.py": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+    "perturbcontextalign/_kernels/landmark.py": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+    "perturbcontextalign/_kernels/op3.py": "3f836cc28a4ef383454f3fc49cfa04092cf5fa2a7e806c496c543b5e79fcbc6e",
+    "perturbcontextalign/_kernels/prediction.py": "690d8d09711db134e9747c25517fd66d8d1d5454253613409905262844b56b75",
+    "perturbcontextalign/_kernels/primary.py": "f74962ab9dba3c30ca32a4480f3879b14bea04e196fad98dfdf882fd2bb8d33f",
+    "perturbcontextalign/cli.py": "da07947212d29d7002f147e3df8b5e57d0a808d4070db12cae77463b7c727104",
+    "perturbcontextalign/data.py": "1142863d843bc310f5263db8714f4512f1d8f5cb69c4bbbfccf0cfe5daf16ee7",
+    "perturbcontextalign/encoders.py": "f9eaa268368e9a88bcad9c1fa28546b4a5a820db7eba0eab5d59a571ed837087",
+    "perturbcontextalign/evaluation.py": "ca7195099b6094a3010d62bd14d6d339a750e68a7223f9734da843537a1e9b08",
+    "perturbcontextalign/metrics.py": "3b2bc4c881bec7ee72cf31686b9fd440c03c3b76a1419a41f34d75be8617ca70",
+    "perturbcontextalign/runner.py": "c1a50a817c693df7d2e13ea4c848cb586ec9fa9660b76e0888c72e7235b25661"
+  },
+  "framework_source_manifest_sha256": "bcebc28e72edb7638e37d572ac8a61232aec851aa438bd416167b7326045d117",
+  "framework_python_module_count": 14,
+  "all_wheel_and_installed_python_modules_byte_match_current_source": true,
+  "existing_cache_regression_scope": "Separate root-run OP3 geometry and sci-Plex cached fitting/scoring comparisons; see docs/qa_framework/existing_cache_regression.json. Cache arrays are not redistributed.",
+  "full_nine_dataset_raw_rerun": false,
+  "new_model_extraction": false,
+  "full_214_identity_replay_executed_in_this_pass": false,
+  "figure_asset_changes": "Root updates Fig1 and its rebuild metadata; this API report does not claim that the entire previous figure-assets tree is unchanged.",
+  "commands": [
+    {
+      "name": "all_public_and_framework_tests",
+      "arguments": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "<validation-workdir>/code",
+      "exit_code": 0,
+      "log": "<validation-workdir>/api_validation_logs/all_public_and_framework_tests.log"
+    },
+    {
+      "name": "offline_wheel_build",
+      "arguments": [
+        "<validation-workdir>/api_install_env/bin/python",
+        "-m",
+        "pip",
+        "wheel",
+        "--no-index",
+        "--no-deps",
+        "--no-build-isolation",
+        "--wheel-dir",
+        "<validation-workdir>/api_wheels_revision2",
+        "<validation-workdir>/code"
+      ],
+      "cwd": "<validation-workdir>",
+      "exit_code": 0,
+      "log": "<validation-workdir>/api_validation_logs/offline_wheel_build.log"
+    },
+    {
+      "name": "offline_wheel_install",
+      "arguments": [
+        "<validation-workdir>/api_install_env/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--force-reinstall",
+        "<validation-workdir>/api_wheels_revision2/perturbcontextalign-0.1.0-py3-none-any.whl"
+      ],
+      "cwd": "<validation-workdir>",
+      "exit_code": 0,
+      "log": "<validation-workdir>/api_validation_logs/offline_wheel_install.log"
+    },
+    {
+      "name": "installed_import_outside_source",
+      "arguments": [
+        "<validation-workdir>/api_install_env/bin/python",
+        "-c",
+        "import importlib.metadata,json,perturbcontextalign,sys;print(json.dumps({\"module\":perturbcontextalign.__file__,\"version\":perturbcontextalign.__version__,\"installed_version\":importlib.metadata.version(\"perturbcontextalign\"),\"prefix\":sys.prefix}))"
+      ],
+      "cwd": "<validation-workdir>/installed_runtime_working_directory_revision2",
+      "exit_code": 0,
+      "log": "<validation-workdir>/api_validation_logs/installed_import_outside_source.log"
+    },
+    {
+      "name": "console_version",
+      "arguments": [
+        "<validation-workdir>/api_install_env/bin/perturbcontextalign",
+        "--version"
+      ],
+      "cwd": "<validation-workdir>/installed_runtime_working_directory_revision2",
+      "exit_code": 0,
+      "log": "<validation-workdir>/api_validation_logs/console_version.log"
+    },
+    {
+      "name": "installed_console_seven_tasks",
+      "arguments": [
+        "<validation-workdir>/api_install_env/bin/perturbcontextalign",
+        "evaluate",
+        "input_fixture/config.json",
+        "--output",
+        "<validation-workdir>/installed_runtime_working_directory_revision2/evaluation_output"
+      ],
+      "cwd": "<validation-workdir>/installed_runtime_working_directory_revision2",
+      "exit_code": 0,
+      "log": "<validation-workdir>/api_validation_logs/installed_console_seven_tasks.log"
+    }
+  ],
+  "limitations": [
+    "Condition-level inputs require producer-defined preprocessing and controls.",
+    "The declared numerical protocols remain distinct; no universal composite score is produced.",
+    "Dense geometry is memory-budgeted, not an arbitrary-scale implementation.",
+    "Optional local-model adapters were not validated by downloading or running pretrained checkpoints.",
+    "43 figure tables do not replace the separate full-data numerical replay inputs."
+  ]
+}

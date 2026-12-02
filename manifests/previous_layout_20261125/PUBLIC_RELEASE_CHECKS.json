@@ -1,0 +1,63 @@
+{
+  "status": "PASS_RECONCILIATION_CHECKS",
+  "original_archives_preserved": true,
+  "source_data_files_byte_preserved": 77,
+  "results_audit_assertions": 217,
+  "public_numeric_replay_checks": 214,
+  "public_unit_tests": {
+    "passed": 32,
+    "failed": 0
+  },
+  "fine_fixtures": {
+    "passed": 65,
+    "skipped_external_historical_inputs": 4,
+    "failed": 0
+  },
+  "matched_fixtures": {
+    "passed": 16,
+    "failed": 0
+  },
+  "independent_formula_checks": 29,
+  "native_public_bindings": 10,
+  "binding_regression_tests": 11,
+  "paired_summary_rows": 1470,
+  "paired_summary_max_abs_error": 0.0,
+  "baseline_macro_max_abs_error": 1.3877787807814457e-17,
+  "cache_free_redraw": {
+    "complete_pages": 7,
+    "all_rendered_pixels_match_at_144dpi": true,
+    "frozen_figures_changed": false
+  },
+  "current_inventory": {
+    "status": "PASS_CURRENT_MANUSCRIPT_ALIGNMENT",
+    "release_date": "2026-11-13",
+    "main_figures": 2,
+    "supplementary_figures": 5,
+    "complete_figures": 7,
+    "lettered_panels": 29,
+    "whole_schematic": 1,
+    "display_unit_count": 30,
+    "source_map_rows": 30,
+    "missing_source_paths": [],
+    "missing_analysis_paths": [],
+    "raw_arrays_included": false,
+    "model_weights_included": false,
+    "experimental_rerun_performed_during_release": false,
+    "numerical_source_files_byte_preserved": 77,
+    "manuscripts": {
+      "Chinese": {
+        "main": 6,
+        "supplement": 15,
+        "complete": 21
+      },
+      "English": {
+        "main": 6,
+        "supplement": 16,
+        "complete": 22
+      }
+    },
+    "whole_figure_formats_in_Figshare": 21,
+    "display_unit_formats_in_Figshare": 90
+  },
+  "scope": "Frozen summaries, synthetic implementation tests, configuration/source identities, accepted artwork and manuscript consistency. Raw-data model experiments were not rerun."
+}

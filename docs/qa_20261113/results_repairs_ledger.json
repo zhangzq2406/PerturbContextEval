@@ -1,0 +1,219 @@
+[
+  {
+    "action": "restore_corrupted_metadata",
+    "path": "records/fine/matched_prediction/results/mechanism57/A549/feature_audit.json",
+    "before_sha256": "bc67368f016d790879b905e0fc646aeeb5a2c6ef2183c26678be85ac2ceef38e",
+    "after_sha256": "2f0a557e32ffcaefdef2fc50a885cfd2834ca9289175461f44515343d1cf7bc3",
+    "evidence_original_file": "<FROZEN_WORKSPACE_20260920>/experiments/e08_prediction_v1/results/mechanism57/A549/feature_audit.json",
+    "evidence_original_sha256": "2f0a557e32ffcaefdef2fc50a885cfd2834ca9289175461f44515343d1cf7bc3",
+    "byte_identical_to_original_after_repair": true,
+    "fields": [
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          286
+        ],
+        "before": "fedratinib samatched_prediction02503",
+        "after": "fedratinib sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          533
+        ],
+        "before": "samatched_prediction02503",
+        "after": "sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          534
+        ],
+        "before": "samatched_prediction02503 tg101348",
+        "after": "sar302503 tg101348"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          153
+        ],
+        "before": "fedratinib samatched_prediction02503",
+        "after": "fedratinib sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          236
+        ],
+        "before": "samatched_prediction02503",
+        "after": "sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          237
+        ],
+        "before": "samatched_prediction02503 tg101348",
+        "after": "sar302503 tg101348"
+      }
+    ]
+  },
+  {
+    "action": "restore_corrupted_metadata",
+    "path": "records/fine/matched_prediction/results/mechanism57/K562/feature_audit.json",
+    "before_sha256": "36f5e3029830da871c7c854c0f5fcb141f0e52a874d70b1971596bbaaf70c741",
+    "after_sha256": "151a5c6dbc3f71bbc157a0452ec08c203b00d29d7ec523747d0517c02287201b",
+    "evidence_original_file": "<FROZEN_WORKSPACE_20260920>/experiments/e08_prediction_v1/results/mechanism57/K562/feature_audit.json",
+    "evidence_original_sha256": "151a5c6dbc3f71bbc157a0452ec08c203b00d29d7ec523747d0517c02287201b",
+    "byte_identical_to_original_after_repair": true,
+    "fields": [
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          288
+        ],
+        "before": "fedratinib samatched_prediction02503",
+        "after": "fedratinib sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          533
+        ],
+        "before": "samatched_prediction02503",
+        "after": "sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          534
+        ],
+        "before": "samatched_prediction02503 tg101348",
+        "after": "sar302503 tg101348"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          154
+        ],
+        "before": "fedratinib samatched_prediction02503",
+        "after": "fedratinib sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          236
+        ],
+        "before": "samatched_prediction02503",
+        "after": "sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          237
+        ],
+        "before": "samatched_prediction02503 tg101348",
+        "after": "sar302503 tg101348"
+      }
+    ]
+  },
+  {
+    "action": "restore_corrupted_metadata",
+    "path": "records/fine/matched_prediction/results/mechanism57/MCF7/feature_audit.json",
+    "before_sha256": "f5f41bce126e684193586d0f8a68fcf674b7cd090dcd87074e183faba894aa25",
+    "after_sha256": "052e79df1d0f68a4f81d39adc4b6e507cb5a1ec3e0ca883255bec3ef9777f708",
+    "evidence_original_file": "<FROZEN_WORKSPACE_20260920>/experiments/e08_prediction_v1/results/mechanism57/MCF7/feature_audit.json",
+    "evidence_original_sha256": "052e79df1d0f68a4f81d39adc4b6e507cb5a1ec3e0ca883255bec3ef9777f708",
+    "byte_identical_to_original_after_repair": true,
+    "fields": [
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          288
+        ],
+        "before": "fedratinib samatched_prediction02503",
+        "after": "fedratinib sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          533
+        ],
+        "before": "samatched_prediction02503",
+        "after": "sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__CK",
+          "vocabulary",
+          534
+        ],
+        "before": "samatched_prediction02503 tg101348",
+        "after": "sar302503 tg101348"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          154
+        ],
+        "before": "fedratinib samatched_prediction02503",
+        "after": "fedratinib sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          236
+        ],
+        "before": "samatched_prediction02503",
+        "after": "sar302503"
+      },
+      {
+        "json_path": [
+          "tfidf__C",
+          "vocabulary",
+          237
+        ],
+        "before": "samatched_prediction02503 tg101348",
+        "after": "sar302503 tg101348"
+      }
+    ]
+  },
+  {
+    "action": "add_missing_original_derived_table",
+    "path": "records/fine/matched_prediction/results/paired_dose_summary.tsv",
+    "before_sha256": null,
+    "after_sha256": "11ccd813d140a97ac21026b5625b8635fb6d2b442c484b304f6dcb5958292c9f",
+    "evidence_original_file": "<FROZEN_WORKSPACE_20260920>/experiments/e08_prediction_v1/results/paired_dose_summary.tsv",
+    "evidence_output_manifest": "records/fine/matched_prediction/results/output_manifest.json",
+    "evidence_manifest_sha256": "11ccd813d140a97ac21026b5625b8635fb6d2b442c484b304f6dcb5958292c9f",
+    "byte_identical_to_original": true,
+    "reason": "restore lightweight inputs required by cached producer-summary validation; no experimental rerun"
+  },
+  {
+    "action": "add_missing_original_derived_table",
+    "path": "records/fine/matched_prediction/results/paired_fold_summary.tsv",
+    "before_sha256": null,
+    "after_sha256": "e6dcb40debe09061d4951597cb384144a63eac65c9410d56087e02f26d26d3e2",
+    "evidence_original_file": "<FROZEN_WORKSPACE_20260920>/experiments/e08_prediction_v1/results/paired_fold_summary.tsv",
+    "evidence_output_manifest": "records/fine/matched_prediction/results/output_manifest.json",
+    "evidence_manifest_sha256": "e6dcb40debe09061d4951597cb384144a63eac65c9410d56087e02f26d26d3e2",
+    "byte_identical_to_original": true,
+    "reason": "restore lightweight inputs required by cached producer-summary validation; no experimental rerun"
+  }
+]

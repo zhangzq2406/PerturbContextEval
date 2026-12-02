@@ -1,0 +1,14 @@
+{
+  "pdf": "work/arial_unification_20261127_v11/package/editable_sources/figures/main/Figure_2.pdf",
+  "auditable": true,
+  "minimum_required_pt": 5.0,
+  "minimum_found_pt": 6.0,
+  "text_run_count": 29,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": [
+    "stream 3 uses an unsupported PDF filter",
+    "stream 9 uses an unsupported PDF filter",
+    "stream 16 uses an unsupported PDF filter"
+  ]
+}

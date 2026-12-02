@@ -1,0 +1,96 @@
+{
+  "pdf": "work/arial_unification_20261127_v11/package/editable_sources/figures/supplement/Figure_S2.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 30,
+  "text_trace_count": 54,
+  "stroke_path_count": 0,
+  "filled_region_count": 11,
+  "image_region_count": 71,
+  "summary": {
+    "fail": 0,
+    "warn": 3,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 20
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "b",
+      "text_bbox": [
+        5.0,
+        186.89068603515625,
+        11.1083984375,
+        196.89068603515625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        5.714268684387207,
+        194.09947204589844,
+        214.49526977539062,
+        366.1960754394531
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        59
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "e",
+      "text_bbox": [
+        5.0,
+        371.89068603515625,
+        10.5615234375,
+        381.89068603515625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        1.5932674407958984,
+        204.11285400390625,
+        210.74874877929688,
+        376.51812744140625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        60
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "Qry",
+      "text_bbox": [
+        248.63238525390625,
+        576.9976806640625,
+        259.2447204589844,
+        583.5851440429688
+      ],
+      "other_text": null,
+      "other_bbox": [
+        16.921358108520508,
+        543.0701904296875,
+        253.0392608642578,
+        710.8196411132812
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        49
+      ]
+    }
+  ]
+}

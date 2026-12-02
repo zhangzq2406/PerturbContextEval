@@ -1,0 +1,109 @@
+omitted_dataset	model_key	model_display	metric	n_datasets	mean_score	mean_rank	rank_within_omission
+combo_sciplex	bge_m3	BGE-M3	spearman_rsa	8	0.05703200075121224	2.875	2.0
+combo_sciplex	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.08809135938077102	2.875	2.0
+combo_sciplex	biomedbert	BiomedBERT	spearman_rsa	8	0.06558735126333447	3.5	3.0
+combo_sciplex	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.08585797763178711	3.125	3.0
+combo_sciplex	medcpt_article	MedCPT Article	spearman_rsa	8	0.08419355794057702	2.125	1.0
+combo_sciplex	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.09819216202780506	1.875	1.0
+combo_sciplex	medcpt_query	MedCPT Query	spearman_rsa	8	0.04245884614763095	4.25	6.0
+combo_sciplex	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.06752323137584225	4.875	6.0
+combo_sciplex	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.0360809845923753	4.125	4.5
+combo_sciplex	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.08737242188310329	3.625	4.0
+combo_sciplex	sapbert	SapBERT	spearman_rsa	8	0.029553215214657126	4.125	4.5
+combo_sciplex	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.07440065431583603	4.625	5.0
+kaggle_cross_patient	bge_m3	BGE-M3	spearman_rsa	8	0.1230875522307268	2.75	2.0
+kaggle_cross_patient	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.11555324203996872	3.125	2.0
+kaggle_cross_patient	biomedbert	BiomedBERT	spearman_rsa	8	0.10956832246231166	3.375	3.0
+kaggle_cross_patient	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.1034154126621975	3.25	3.0
+kaggle_cross_patient	medcpt_article	MedCPT Article	spearman_rsa	8	0.15098460739891267	2.125	1.0
+kaggle_cross_patient	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.14109485948834224	1.625	1.0
+kaggle_cross_patient	medcpt_query	MedCPT Query	spearman_rsa	8	0.08273917905789464	4.625	6.0
+kaggle_cross_patient	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.08867478208511821	4.75	6.0
+kaggle_cross_patient	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.104343381222122	3.75	4.0
+kaggle_cross_patient	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.11676379135257861	3.875	4.0
+kaggle_cross_patient	sapbert	SapBERT	spearman_rsa	8	0.08475859774574646	4.375	5.0
+kaggle_cross_patient	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.1101557959538089	4.375	5.0
+mcfarland_2020	bge_m3	BGE-M3	spearman_rsa	8	0.10984770136726232	3.125	2.0
+mcfarland_2020	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.11658630582762049	2.75	2.0
+mcfarland_2020	biomedbert	BiomedBERT	spearman_rsa	8	0.10311156182930616	3.375	3.0
+mcfarland_2020	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.09999157254193494	3.5	4.0
+mcfarland_2020	medcpt_article	MedCPT Article	spearman_rsa	8	0.1484885094105215	1.625	1.0
+mcfarland_2020	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.13616725572896773	1.875	1.0
+mcfarland_2020	medcpt_query	MedCPT Query	spearman_rsa	8	0.07748092630445906	4.5	6.0
+mcfarland_2020	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.0806413488270564	5.25	6.0
+mcfarland_2020	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.09207239153540216	4.125	4.0
+mcfarland_2020	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.11990792732132458	3.25	3.0
+mcfarland_2020	sapbert	SapBERT	spearman_rsa	8	0.07753782659136452	4.25	5.0
+mcfarland_2020	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.1078063553512164	4.375	5.0
+norman_2019	bge_m3	BGE-M3	spearman_rsa	8	0.13079723518230174	2.5	2.0
+norman_2019	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.08635811898157046	3.0	2.0
+norman_2019	biomedbert	BiomedBERT	spearman_rsa	8	0.09676821075332302	3.75	3.5
+norman_2019	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.07659352987879449	3.375	3.0
+norman_2019	medcpt_article	MedCPT Article	spearman_rsa	8	0.13640334285902242	2.125	1.0
+norman_2019	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.10980553657786649	1.875	1.0
+norman_2019	medcpt_query	MedCPT Query	spearman_rsa	8	0.07151820870588078	4.75	6.0
+norman_2019	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.062194551872813975	4.75	6.0
+norman_2019	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.10844954955365171	3.75	3.5
+norman_2019	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.08870430351910243	3.75	4.0
+norman_2019	sapbert	SapBERT	spearman_rsa	8	0.08973589789794623	4.125	5.0
+norman_2019	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.08620301395466076	4.25	5.0
+replogle_k562_essential	bge_m3	BGE-M3	spearman_rsa	8	0.12626481556636066	2.875	2.0
+replogle_k562_essential	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.11981444199188832	3.125	2.0
+replogle_k562_essential	biomedbert	BiomedBERT	spearman_rsa	8	0.11111673635487025	3.875	4.0
+replogle_k562_essential	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.10624505075210029	3.5	4.0
+replogle_k562_essential	medcpt_article	MedCPT Article	spearman_rsa	8	0.15553340089042772	2.125	1.0
+replogle_k562_essential	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.14413608949812493	1.875	1.0
+replogle_k562_essential	medcpt_query	MedCPT Query	spearman_rsa	8	0.09023461648587815	4.25	6.0
+replogle_k562_essential	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.09254995795438244	4.75	6.0
+replogle_k562_essential	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.10878685329135042	3.75	3.0
+replogle_k562_essential	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.12264825690148498	3.375	3.0
+replogle_k562_essential	sapbert	SapBERT	spearman_rsa	8	0.0903058446534779	4.125	5.0
+replogle_k562_essential	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.11359663817551267	4.375	5.0
+replogle_rpe1	bge_m3	BGE-M3	spearman_rsa	8	0.11984756975516427	3.0	2.0
+replogle_rpe1	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.12073433398448338	3.0	2.0
+replogle_rpe1	biomedbert	BiomedBERT	spearman_rsa	8	0.09795884350992262	4.0	4.0
+replogle_rpe1	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.10691114672088535	3.625	4.0
+replogle_rpe1	medcpt_article	MedCPT Article	spearman_rsa	8	0.15167848592590003	1.875	1.0
+replogle_rpe1	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.14479870060744818	1.875	1.0
+replogle_rpe1	medcpt_query	MedCPT Query	spearman_rsa	8	0.09270785469233132	4.25	6.0
+replogle_rpe1	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.09255292135665222	4.75	6.0
+replogle_rpe1	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.10620310337971688	3.75	3.0
+replogle_rpe1	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.12361432157351937	3.5	3.0
+replogle_rpe1	sapbert	SapBERT	spearman_rsa	8	0.08738942115225858	4.125	5.0
+replogle_rpe1	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.11486479466916766	4.25	5.0
+srivatsan_sciplex3	bge_m3	BGE-M3	spearman_rsa	8	0.11072027975586919	3.125	2.0
+srivatsan_sciplex3	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.12012369001606554	3.0	2.0
+srivatsan_sciplex3	biomedbert	BiomedBERT	spearman_rsa	8	0.10605189498201638	3.375	3.0
+srivatsan_sciplex3	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.10565257865574415	3.75	4.0
+srivatsan_sciplex3	medcpt_article	MedCPT Article	spearman_rsa	8	0.14453195590088874	1.875	1.0
+srivatsan_sciplex3	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.1456323051724383	1.375	1.0
+srivatsan_sciplex3	medcpt_query	MedCPT Query	spearman_rsa	8	0.07694595775644508	4.5	6.0
+srivatsan_sciplex3	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.08822588834722132	5.25	6.0
+srivatsan_sciplex3	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.09313103928624623	4.125	5.0
+srivatsan_sciplex3	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.12356152330953482	3.25	3.0
+srivatsan_sciplex3	sapbert	SapBERT	spearman_rsa	8	0.07953119836034304	4.0	4.0
+srivatsan_sciplex3	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.11406802537477372	4.375	5.0
+tian_activation	bge_m3	BGE-M3	spearman_rsa	8	0.13203160123850954	2.75	2.0
+tian_activation	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.12774348886752418	3.0	2.0
+tian_activation	biomedbert	BiomedBERT	spearman_rsa	8	0.11095828833220646	4.0	5.0
+tian_activation	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.11409720945971542	3.375	3.0
+tian_activation	medcpt_article	MedCPT Article	spearman_rsa	8	0.16084396101546478	2.0	1.0
+tian_activation	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.15228930161040977	1.75	1.0
+tian_activation	medcpt_query	MedCPT Query	spearman_rsa	8	0.09184829618647587	4.625	6.0
+tian_activation	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.09983821751928049	4.875	6.0
+tian_activation	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.11475734657756709	3.75	3.0
+tian_activation	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.12925333740867936	3.875	4.0
+tian_activation	sapbert	SapBERT	spearman_rsa	8	0.10495939779011665	3.875	4.0
+tian_activation	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.12767166678821243	4.125	5.0
+tian_inhibition	bge_m3	BGE-M3	spearman_rsa	8	0.1256123647626816	3.0	2.0
+tian_inhibition	bge_m3	BGE-M3	ndcg_gain_vs_matched_random	8	0.12918707946560562	3.125	2.0
+tian_inhibition	biomedbert	BiomedBERT	spearman_rsa	8	0.1133139763858494	3.75	3.0
+tian_inhibition	biomedbert	BiomedBERT	ndcg_gain_vs_matched_random	8	0.1157554960743177	3.5	3.5
+tian_inhibition	medcpt_article	MedCPT Article	spearman_rsa	8	0.14949362644184752	2.125	1.0
+tian_inhibition	medcpt_article	MedCPT Article	ndcg_gain_vs_matched_random	8	0.1521928309653402	1.875	1.0
+tian_inhibition	medcpt_query	MedCPT Query	spearman_rsa	8	0.09611513435606552	4.25	6.0
+tian_inhibition	medcpt_query	MedCPT Query	ndcg_gain_vs_matched_random	8	0.1000845312998199	4.75	6.0
+tian_inhibition	qwen3_0_6b	Qwen3-Embedding-0.6B	spearman_rsa	8	0.11375847724447591	3.875	4.0
+tian_inhibition	qwen3_0_6b	Qwen3-Embedding-0.6B	ndcg_gain_vs_matched_random	8	0.1325524323632596	3.5	3.5
+tian_inhibition	sapbert	SapBERT	spearman_rsa	8	0.0973261799309238	4.0	5.0
+tian_inhibition	sapbert	SapBERT	ndcg_gain_vs_matched_random	8	0.12409643769028231	4.25	5.0

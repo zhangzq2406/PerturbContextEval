@@ -1,0 +1,656 @@
+{
+  "status": "PASS_WITH_REVIEWED_COLLISION_FALSE_POSITIVES",
+  "native_phase_report": "native_stage_font_changes.json",
+  "native_spans_converted": 197,
+  "panel_letters_Arial_Bold": 29,
+  "figure_1_all_formats_byte_identical": true,
+  "raster_coverage_partition": {
+    "registered_native_glyphs": 17,
+    "per_word_legend_tick_strips": 7,
+    "heatmaps": 3,
+    "per_word_repeat": 1
+  },
+  "visible_unique_rasters": 28,
+  "unmatched_offclip_rasters_excluded": 12,
+  "raster_resource_occurrences_replaced": 59,
+  "all_visible_raster_hashes_accounted_for": true,
+  "coverage": [
+    {
+      "figure": "Figure_2",
+      "hash": "61cd87cee662f40ea8a6299eb275ca57d925132c807f71d68d81bbb515de6ad4",
+      "xref_at_native_stage": 9,
+      "size": [
+        4267,
+        1059
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "345ce14715b4ffda3b839554171590729bcd8ad3211cbe153914802e58491b86",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "a199d7c302955344a40865b9ba47de154f1e4b5b5c8ab15db487bdc06f5d00d9",
+      "xref_at_native_stage": 11,
+      "size": [
+        3584,
+        1044
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "051140a6bec987e91a2c17663db6645b7d32823afaef27a9ae92c7ec13c078b6",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "6a666d822e052738da4d343f1b797f859c2f7e213dde3ee03fb76766a3cd96ad",
+      "xref_at_native_stage": 12,
+      "size": [
+        2086,
+        128
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "f8c84f69ec696b3e27059928286a7ddb104007b190833d7dafa9371c0a53f8b7",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "f869774d4dd778f3cd0d5464489a739ca7c1e7f93cac9cd380d8c5241b5f961f",
+      "xref_at_native_stage": 18,
+      "size": [
+        2020,
+        1370
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "3e65f881d3a590a613ca763567b1cb3c5dad4d19dc7bb8e50af8bb1f0efde557",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "04adf9c4253606a29024fa9a3bb8b5ef8e1a594be8571b1a6194555b0abedbe4",
+      "xref_at_native_stage": 19,
+      "size": [
+        850,
+        142
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "e15bcde31b9296ab1a2891cd871626e96b184d9115b105e6264f41314462974a",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "6ed6438ca13fbba03c169df4ca5577340cfef505246989255f9ffe81a4cc0a58",
+      "xref_at_native_stage": 20,
+      "size": [
+        1134,
+        131
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "82ffe5fcd72d0902c04ca4e58a25935c029c4913f72f1024ce21b12f479375d4",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_2",
+      "hash": "392b217ae3f9bb86371538116538d4b244f7ede0c469400b0cfdf48f37c95a4e",
+      "xref_at_native_stage": 21,
+      "size": [
+        2071,
+        1430
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "a60d4113b0f90fe7924b3ff89a382303234c2151c0f54e53787899b6d7c737c3",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "74f0844d0254cd4e3ad504fb244edd98914583e7abfee5429a4444dba5224488",
+      "xref_at_native_stage": 13,
+      "size": [
+        657,
+        997
+      ],
+      "method": "per-cell/current label ink ROI",
+      "proof": "heatmap_font_recovery/heatmap_font_recovery.json",
+      "new_raw_pixel_sha256": "9582c5d6d6993abcbc34d4cd1d60b80f071cfcf04b9a76783f539155d178df69",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "e1fab351d2b6e67268fb7dcf28fd6d98b56ae260c8a1414ea9f0edffc5ba1b69",
+      "xref_at_native_stage": 6,
+      "size": [
+        907,
+        1296
+      ],
+      "method": "per-cell/current label ink ROI",
+      "proof": "heatmap_font_recovery/heatmap_font_recovery.json",
+      "new_raw_pixel_sha256": "dacf98503ec483532fa8ff291d22a57b56ed6129b7711689eaf873adbc797aec",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "ccef625d89d7a2ff625f1c15db7e5654cc5c2a139b8fd83348a8961e9d985eee",
+      "xref_at_native_stage": 7,
+      "size": [
+        1995,
+        1296
+      ],
+      "method": "per-cell/current label ink ROI",
+      "proof": "heatmap_font_recovery/heatmap_font_recovery.json",
+      "new_raw_pixel_sha256": "a86f7b978973f51ba917e18c57544fc52bdb0de05314b153c2c7344fb37a5a21",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "852958a01f19cd893038b40caf7334511cf6bb28260317f56af6d1165038e3d0",
+      "xref_at_native_stage": 16,
+      "size": [
+        3858,
+        990
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "d0f33a1f682a723007a635209bbd5a38c8fe0e2fccd0113f7769b28b89baba3d",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "2632830ab1d4cd45c5ff81608d47dc2921bee197a26782e301a39fbf814f7a7e",
+      "xref_at_native_stage": 17,
+      "size": [
+        2451,
+        182
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "2fe2fab9c2fe5d69566fabedf78861a084949cda39695e994c382057771369d6",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S1",
+      "hash": "b736d23de77b3e05f896cff7f41b4d9e848b695b62796fe1ddc0754e56ba80b6",
+      "xref_at_native_stage": 29,
+      "size": [
+        2098,
+        1450
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "cf3bc6db7c0279cf4ad081cb9a4f265826e2d27c712784504ed81f7d928b1d8f",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "669500d33e382e6b4fc7a1efc71b589117b33d1b5635ceac912fca1868518d89",
+      "xref_at_native_stage": 11,
+      "size": [
+        4232,
+        1275
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "2d680fcd0ce0cf501be2a84954edf612d579d08c028b91fe0b09346366b8578b",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "4ad19dc9d9a33f72134d2e98d610bb2e0ef3d798158508a3a70151ce29508b2d",
+      "xref_at_native_stage": 21,
+      "size": [
+        1696,
+        1398
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "8f8153c253d2feb95d04037cc79c4d24e4a119de9ac727fcfcaaf34f4e6a0cde",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "01687ee27a00ff4b5821082d1ffa9cdfc568dd067bf82cd4d95d8503acef186a",
+      "xref_at_native_stage": 14,
+      "size": [
+        1079,
+        941
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "2e95b945ba938b55debe24a55e3dfde232203287d58ceeca16c7871a145e890b",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "eb07ab929fa3352b78bd1b6ef7c9a822a3f7857140894a4d46f8564b5eb0138c",
+      "xref_at_native_stage": 15,
+      "size": [
+        546,
+        149
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "6dbac8c46b671fba8e37ca8cf0aea7011373faa66e4e54a19891c139de7eb93c",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "3c5c699fe40826799726c4623ed89f4528e90741a60ab009296a02cecaa0e795",
+      "xref_at_native_stage": 16,
+      "size": [
+        764,
+        1099
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "c31e8290ca825558c3aa64b98792fb7cc44a9c2ecbfd94fed85542c89d90d136",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "f60346ed38c057c7f70473032c2a8fea025985875534878e625611f61d2b7454",
+      "xref_at_native_stage": 17,
+      "size": [
+        764,
+        190
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "7340492271a7d2b02088e8abbefb9f579c0d251765762a2306542ded01d1827a",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "02f312208919a61453779bb9a3fde7eb0360017b89c6587015adabb24184ee7e",
+      "xref_at_native_stage": 18,
+      "size": [
+        4085,
+        1834
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "eb5e3d680c464defd2b153d0e212adc70b18892500536ee733482549f2a6cafc",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S2",
+      "hash": "453c52ebc62e51f83c00ba14f230bcc97c4794444893e38d55007ea0d184222c",
+      "xref_at_native_stage": 19,
+      "size": [
+        1459,
+        1037
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "0d4f44085f088a25ef998f0c83b9b64c3254c6ee71591e57d6b839f1fdcff6c7",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "e741709efbcc80a207be496fb3f0e24ec9398742619e4e6f49ccd8e8055b6915",
+      "xref_at_native_stage": 10,
+      "size": [
+        4064,
+        1274
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "4d13d43a50ae563303e9a5095b552be8a9344a7a3a8c6c96469a43983331018d",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "77734fe977ffa0021bca497b5c017477451b979806f0103211192827e5bb8da1",
+      "xref_at_native_stage": 18,
+      "size": [
+        4232,
+        1909
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "5b39d970009193403f6a05d7f7fda0ef55c77f98958a40d6e5aae29d8b6cbda0",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "2450b42d16a9a7090ae873c83fe2cd82f52e8921e7a18e32627d7f0c31f9dc27",
+      "xref_at_native_stage": 16,
+      "size": [
+        1953,
+        1363
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "e1a3a9e24190b8a7ecdac7a51fb06f2670a9638504ca90e74254489ff613dfc6",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "16c79df89bd3335522466a130a2eb86514f5e3c711261dda4993e4b9252b87de",
+      "xref_at_native_stage": 17,
+      "size": [
+        1074,
+        93
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "b5be70f9d96a2b58f07ad9060623a8b519716eec088bfc0e20fbe6b646143c2d",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "69e986813a69be2d11bcd8f4811dc7d93d8d29b50a2041967412da2987526a6d",
+      "xref_at_native_stage": 21,
+      "size": [
+        2020,
+        1418
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "6ed610b7f210f3e4a5ab1814d560cfae0266ba29390caa189398d2570caac9e5",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S3",
+      "hash": "dd26deda6cf05b2ce228fa1529201f6e2d47baa7285221c041d5e8505b721e9b",
+      "xref_at_native_stage": 22,
+      "size": [
+        1228,
+        142
+      ],
+      "method": "per-label current ink ROI",
+      "proof": "word_raster_recovery.json",
+      "new_raw_pixel_sha256": "5d4896e5001e0f70c548ae48c6e01e6b958ddedc023eaa1dee58b127d6a4535e",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure_S4",
+      "hash": "80961b73c40ed8cf6d4b0a0eed89b18ceba699b4df997da99d28924986dfac3b",
+      "xref_at_native_stage": 8,
+      "size": [
+        4085,
+        1209
+      ],
+      "method": "registered native glyph difference",
+      "proof": "strong_raster_font_recovery.json",
+      "new_raw_pixel_sha256": "cba5887084c5adb35dae4b5dcb20d06f6d750d32b7b24a76c4eac250c9161028",
+      "outside_canonical_glyph_mask_pixels_bit_identical": true,
+      "status": "PASS"
+    }
+  ],
+  "figures": [
+    {
+      "figure": "Figure_1",
+      "native_fonts_actual_spans": {
+        "Arial-BoldMT": 25,
+        "ArialMT": 43
+      },
+      "native_span_count": 68,
+      "panel_letters": 0,
+      "native_spans_identical_to_native_stage": true,
+      "scientific_paths_identical": true,
+      "all_image_placement_rects_and_transforms_identical": true,
+      "image_placement_count_including_clipped_instances": 0,
+      "page_dimensions_pt": [
+        521.5748291015625,
+        391.18109130859375
+      ],
+      "png_dimensions_px": [
+        2174,
+        1630
+      ],
+      "sha256": {
+        ".pdf": "a747a1aabfd0f1f6f199a4bf157692affca5ca3ecda8b56c681d853f79e98309",
+        ".svg": "f4de25749966f62fcd6d6942c110bf2274ee412c9c49931ad7b1d1a28484a7ff",
+        ".png": "5eafaa66236d01a84dd8e06774f3d0c5686259c0745422d524fda6882049dd33"
+      },
+      "raw_collision_counts": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 73,
+        "contained_image_overlays": 0
+      },
+      "visual_review": "PASS: complete figure and individual panels reviewed at original image scale; no new ghosting or clipping."
+    },
+    {
+      "figure": "Figure_2",
+      "native_fonts_actual_spans": {
+        "ArialMT": 24,
+        "Arial Bold": 5
+      },
+      "native_span_count": 29,
+      "panel_letters": 5,
+      "native_spans_identical_to_native_stage": true,
+      "scientific_paths_identical": true,
+      "all_image_placement_rects_and_transforms_identical": true,
+      "image_placement_count_including_clipped_instances": 128,
+      "page_dimensions_pt": [
+        522.0,
+        676.0
+      ],
+      "png_dimensions_px": [
+        2175,
+        2817
+      ],
+      "sha256": {
+        ".pdf": "927c3b433d5ebed8c32fe2e8714abbdf085e37e12af8583fdd4787cc27ccbc58",
+        ".svg": "d0edc1c360b7eebb764846280a09f94b62f674d59dd236f59a82bb8819b20989",
+        ".png": "55a3df7b03c3887444d877fac8ebdc48658c1c80d6150100cffd080efc1cfe2a"
+      },
+      "raw_collision_counts": {
+        "fail": 0,
+        "warn": 21,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 70
+      },
+      "visual_review": "PASS: complete figure and individual panels reviewed at original image scale; no new ghosting or clipping."
+    },
+    {
+      "figure": "Figure_S1",
+      "native_fonts_actual_spans": {
+        "Arial Bold": 5
+      },
+      "native_span_count": 5,
+      "panel_letters": 5,
+      "native_spans_identical_to_native_stage": true,
+      "scientific_paths_identical": true,
+      "all_image_placement_rects_and_transforms_identical": true,
+      "image_placement_count_including_clipped_instances": 184,
+      "page_dimensions_pt": [
+        522.0,
+        503.0
+      ],
+      "png_dimensions_px": [
+        2175,
+        2096
+      ],
+      "sha256": {
+        ".pdf": "f075b0364264b9307ca26dc1e219c845f1c46d57e14c697c93e0531cc49af80c",
+        ".svg": "d54dce7adea6afe3fd0cdb434bde886c2e544337b550a7a6f12bd6062ca8a5fb",
+        ".png": "c37cc538cbf088390e8224a93acf26f65b38df9037d2ca970dd1974c1bbb354f"
+      },
+      "raw_collision_counts": {
+        "fail": 0,
+        "warn": 10,
+        "contained_fill_overlays": 1,
+        "contained_image_overlays": 12
+      },
+      "visual_review": "PASS: complete figure and individual panels reviewed at original image scale; no new ghosting or clipping."
+    },
+    {
+      "figure": "Figure_S2",
+      "native_fonts_actual_spans": {
+        "Helvetica": 40,
+        "Arial Bold": 6
+      },
+      "native_span_count": 46,
+      "panel_letters": 6,
+      "native_spans_identical_to_native_stage": true,
+      "scientific_paths_identical": true,
+      "all_image_placement_rects_and_transforms_identical": true,
+      "image_placement_count_including_clipped_instances": 87,
+      "page_dimensions_pt": [
+        522.0,
+        711.0
+      ],
+      "png_dimensions_px": [
+        2175,
+        2963
+      ],
+      "sha256": {
+        ".pdf": "1bcdc12b792f307acc91a1c9627b1d65ee56f45117ca3a3f78412c412b6b9f6c",
+        ".svg": "2ffd617cb3145e5147b571f6e648e8580dc2bb8ad25f28307855268b2e01c9db",
+        ".png": "fd5d13439a98bd684680bc44c198ed12aeba536291ebf2987daae99bc400b36c"
+      },
+      "raw_collision_counts": {
+        "fail": 0,
+        "warn": 3,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 20
+      },
+      "visual_review": "PASS: complete figure and individual panels reviewed at original image scale; no new ghosting or clipping."
+    },
+    {
+      "figure": "Figure_S3",
+      "native_fonts_actual_spans": {
+        "Arial Bold": 4
+      },
+      "native_span_count": 4,
+      "panel_letters": 4,
+      "native_spans_identical_to_native_stage": true,
+      "scientific_paths_identical": true,
+      "all_image_placement_rects_and_transforms_identical": true,
+      "image_placement_count_including_clipped_instances": 24,
+      "page_dimensions_pt": [
+        620.0,
+        720.0
+      ],
+      "png_dimensions_px": [
+        2584,
+        3000
+      ],
+      "sha256": {
+        ".pdf": "60de32525d4473a8b36711ffced7e3958cd843d5371f3f1f4d849b99605b5d99",
+        ".svg": "e6500ccf1f14364d4f92c98ff39799c7ae6975ae3f6af3df7cf844455f4fc3b9",
+        ".png": "49bd8b271e1a6c575659fee5e80924665575b5a97432765612eaf4fe9d628f89"
+      },
+      "raw_collision_counts": {
+        "fail": 0,
+        "warn": 1,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "visual_review": "PASS: complete figure and individual panels reviewed at original image scale; no new ghosting or clipping."
+    },
+    {
+      "figure": "Figure_S4",
+      "native_fonts_actual_spans": {
+        "Arial Bold": 3,
+        "Arial Regular": 33
+      },
+      "native_span_count": 36,
+      "panel_letters": 3,
+      "native_spans_identical_to_native_stage": true,
+      "scientific_paths_identical": true,
+      "all_image_placement_rects_and_transforms_identical": true,
+      "image_placement_count_including_clipped_instances": 15,
+      "page_dimensions_pt": [
+        522.0,
+        327.0
+      ],
+      "png_dimensions_px": [
+        2175,
+        1363
+      ],
+      "sha256": {
+        ".pdf": "cb2b300647329732a229db500a6b94cd7b9f9116eb3acc796baf5867bcb629eb",
+        ".svg": "6f1b2f32d67fae497c28409a8ae06cfd1acc8653832942afed11fde5866a2930",
+        ".png": "59b1246ad57bea1edfc6acc281367deb91ddc0e31c24cbb7335d04496af84e79"
+      },
+      "raw_collision_counts": {
+        "fail": 18,
+        "warn": 6,
+        "contained_fill_overlays": 6,
+        "contained_image_overlays": 33
+      },
+      "visual_review": "PASS: complete figure and individual panels reviewed at original image scale; no new ghosting or clipping."
+    },
+    {
+      "figure": "Figure_S5",
+      "native_fonts_actual_spans": {
+        "Arial Regular": 135,
+        "Arial Bold": 6
+      },
+      "native_span_count": 141,
+      "panel_letters": 6,
+      "native_spans_identical_to_native_stage": true,
+      "scientific_paths_identical": true,
+      "all_image_placement_rects_and_transforms_identical": true,
+      "image_placement_count_including_clipped_instances": 0,
+      "page_dimensions_pt": [
+        521.5748291015625,
+        548.0
+      ],
+      "png_dimensions_px": [
+        2174,
+        2284
+      ],
+      "sha256": {
+        ".pdf": "b1543d1cc69f5f11ffa7c837c696de962225beb5f84abe78c87a3835f3bd9921",
+        ".svg": "4ba6f468a247fc949cd858563f79f55337f8316feb152f218b585bb5326fc3ee",
+        ".png": "c2dc085ce928b103e66dabe45064bba289f28ebe77d4a4764b098b3d44a2c3be"
+      },
+      "raw_collision_counts": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "visual_review": "PASS: complete figure and individual panels reviewed at original image scale; no new ghosting or clipping."
+    }
+  ],
+  "s4_oriented_review": {
+    "status": "PASS",
+    "span_count": 36,
+    "actual_oriented_quad_overlap_pairs": [],
+    "method": "fitz.recover_quad(direction, span); all pairs; area threshold 0.01 pt2",
+    "raw_bbox_failures": 18,
+    "same_raw_bbox_failure_count_as_v10": true,
+    "review": "All 18 axis-aligned box flags are inherited rotated multiline category-label false positives. Actual directional quads are disjoint."
+  },
+  "native_phase_integrity": "Original nontext paths, all original image streams and text-free renders unchanged in native font conversion phase.",
+  "raster_phase_integrity": "Bitmap streams changed only by verified font-glyph masks. Every final scientific pixel outside each mask is bit-identical to the canonical PDF decoder RGB. Image placements, clips, transforms and native overlays stay unchanged.",
+  "svg_editability": "Mixed vector/raster inherited assets; native SVG lettering exported as vector glyph paths. Recovered raster lettering is Arial rendered from known native strings; these raster regions are not newly editable vector text.",
+  "rejected_attempt": "repeat_font_recovery.json is FAILED_SUPERSEDED; its global-affine output is not installed.",
+  "frozen_analysis_archives": "Data/Software review ZIPs are outside this final display-font stage and were not modified."
+}

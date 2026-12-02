@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "scope": "Regression on already frozen OP3 geometry and sci-Plex prediction/response caches; no new dataset, embedding extraction, model search or scientific experiment",
+  "OP3": {
+    "task_model_cases": 36,
+    "query_cases": 4860,
+    "protocol": "fractional top-10 relevance; exact tie-block DCG; expected-uniform random correction; min group n=12",
+    "max_summary_absolute_error": 9.974659986866641e-17,
+    "max_query_ndcg_absolute_error": 1.1102230246251565e-16,
+    "reference_sha256": "ac087316d750b2cb2d07076db2c82ed8c1d005a2dc56c215a3447ca3d17716ed"
+  },
+  "sciPlex": {
+    "prepared_landmark_ridge": {
+      "alpha": 10,
+      "source_conditions": 448,
+      "test_conditions": 224,
+      "features": 256,
+      "genes": 3000,
+      "parameter_max_absolute_errors": {
+        "feature_mean": 0.0,
+        "feature_scale": 0.0,
+        "target_mean": 0.0,
+        "coef": 0.0
+      },
+      "max_prediction_absolute_error_vs_archived_float32": 1.0284182705433409e-07,
+      "allclose_rtol": 2e-06,
+      "allclose_atol": 2e-07,
+      "source_feature_sha256": "82628cd61cee5bd48d8db7fe994f91a461638a3c27bc208fa302bf6c21f01d06",
+      "parameter_sha256": "b80a5d6e720f99677f18201c26af498c9188a654badb9b057e93522b46c035a9"
+    },
+    "cached_scoring_cases": 68,
+    "prediction_metric_kernel_parity": "exact including undefined values",
+    "prediction_cache_sha256": "cd9c986c5347170317302eb205bbd9cb8688b2a0a77ce897beaf5500d36dc39e"
+  },
+  "not_a_new_biological_result": true,
+  "raw_cache_arrays_redistributed": false
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1",
+  "seed": 23,
+  "dataset": {
+    "name": "synthetic_implementation_fixture",
+    "conditions": {
+      "path": "conditions.tsv"
+    },
+    "representations": {
+      "identity": {
+        "path": "representations.npz",
+        "array_key": "identity"
+      },
+      "complete": {
+        "path": "representations.npz",
+        "array_key": "complete"
+      }
+    },
+    "responses": {
+      "path": "responses.npz",
+      "array_key": "Y",
+      "feature_ids_key": "gene_ids",
+      "scale": "synthetic_numeric_fixture"
+    }
+  },
+  "tasks": [
+    {
+      "name": "dose_readout_fine",
+      "type": "readout",
+      "representation": "complete",
+      "target": "dose",
+      "split": {
+        "column": "split"
+      },
+      "group_columns": [
+        "perturbation_id"
+      ],
+      "alpha": 10,
+      "max_landmarks": 12
+    },
+    {
+      "name": "dose_readout_primary",
+      "type": "readout",
+      "protocol": "primary_knn",
+      "representation": "complete",
+      "target": "dose",
+      "split": {
+        "column": "split"
+      },
+      "group_columns": [
+        "perturbation_id"
+      ],
+      "n_neighbors": 5
+    },
+    {
+      "name": "condition_retrieval_fine",
+      "type": "retrieval",
+      "query_representation": "identity",
+      "candidate_representation": "complete",
+      "target_column": "condition_id"
+    },
+    {
+      "name": "drug_retrieval_primary",
+      "type": "retrieval",
+      "protocol": "primary_lexrounded",
+      "query_representation": "identity",
+      "candidate_representation": "complete",
+      "target_column": "perturbation_id"
+    },
+    {
+      "name": "global_response",
+      "type": "alignment",
+      "representation": "complete",
+      "k": 10
+    },
+    {
+      "name": "within_dose_response",
+      "type": "alignment",
+      "representation": "complete",
+      "group_columns": [
+        "dose"
+      ],
+      "k": 10
+    },
+    {
+      "name": "held_out_drug_utility",
+      "type": "utility",
+      "representation": "complete",
+      "split": {
+        "column": "split"
+      },
+      "alpha": 10,
+      "max_landmarks": 12,
+      "context_columns": [
+        "cell_context",
+        "dose"
+      ],
+      "minimum_perturbations": 2
+    }
+  ]
+}

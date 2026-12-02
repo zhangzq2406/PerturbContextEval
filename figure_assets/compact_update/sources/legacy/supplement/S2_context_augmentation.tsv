@@ -1,0 +1,217 @@
+dataset_id	model_key	model_display	model_group	delta_name	view_from	view_to	delta_rsa	delta_ndcg_at_10	delta_exact_uniform_excess_ndcg_at_10
+norman_2019	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	-0.09925527561944951	-0.007021614675191634	-0.007021614675191634
+norman_2019	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	0.005434364511458456	-0.0005069588028987493	-0.0005069588028987493
+norman_2019	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.0014390558598912327	0.0008412155223444517	0.0008412155223444517
+norman_2019	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	-0.10325058427101674	-0.005673440349948433	-0.005673440349948433
+norman_2019	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	-0.08572946892723168	-0.005565182940958702	-0.005565182940958702
+norman_2019	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	0.009211595082566096	0.00013466375530013508	0.00013466375530013508
+norman_2019	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.003476361744042789	-0.0013652442637956397	-0.0013652442637956397
+norman_2019	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	-0.09146470226575498	-0.0070650909600544765	-0.0070650909600544765
+norman_2019	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.036834056823623236	-0.017608970006663782	-0.017608970006663782
+norman_2019	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.009266288842533579	0.0017750487910681567	0.0017750487910681567
+norman_2019	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.029518975604943473	0.001166485173738352	0.001166485173738352
+norman_2019	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.01658137006121334	-0.018217533623993587	-0.018217533623993587
+norman_2019	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	0.036900110252455404	0.030046384015292305	0.030046384015292305
+norman_2019	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.0463985765422652	0.022902121592489166	0.022902121592489166
+norman_2019	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0007126595059828711	-0.005244948229888746	-0.005244948229888746
+norman_2019	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.01021112579579267	0.001899314192914392	0.001899314192914392
+norman_2019	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	0.028166566364937196	-0.012219698282002034	-0.012219698282002034
+norman_2019	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	0.028280994680408886	-0.025816220359253572	-0.025816220359253572
+norman_2019	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.034749212531282686	-0.010699167588281877	-0.010699167588281877
+norman_2019	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.034634784215810996	0.002897354488969661	0.002897354488969661
+norman_2019	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	-0.004273301328723861	-0.004026391603046242	-0.004026391603046242
+norman_2019	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	0.0014684873640512797	-0.005578969338077888	-0.005578969338077888
+norman_2019	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0022119825843160967	-0.003690520465380265	-0.003690520465380265
+norman_2019	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.007953771277091237	-0.0021379427303486187	-0.0021379427303486187
+replogle_k562_essential	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.0031864956600304167	0.0005526508031307859	0.0005526508031307859
+replogle_k562_essential	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	0.0022132485972543962	0.001072533690411534	0.001072533690411534
+replogle_k562_essential	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.002386791353303261	0.0006542110113583882	0.0006542110113583882
+replogle_k562_essential	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	-0.0014135442905272404	0.00013432812407764005	0.00013432812407764005
+replogle_k562_essential	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	-0.0063740066800649	0.00046402949082105516	0.00046402949082105516
+replogle_k562_essential	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	-0.0069618092141270505	0.001180255246905862	0.001180255246905862
+replogle_k562_essential	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0009197254284388535	0.001168419620100794	0.001168419620100787
+replogle_k562_essential	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	-0.000331922894376703	0.00045219386401598727	0.00045219386401598033
+replogle_k562_essential	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.0007632084750023096	0.001958480318767983	0.001958480318767983
+replogle_k562_essential	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.007237161920638568	-0.004998594832372014	-0.004998594832372014
+replogle_k562_essential	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.010527089927199435	-0.0061638117245665786	-0.0061638117245665786
+replogle_k562_essential	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.004053136481563177	0.0007932634265734179	0.0007932634265734179
+replogle_k562_essential	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.00338206196675132	0.006927910205918569	0.006927910205918562
+replogle_k562_essential	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.0029855432716575717	0.004897428294110592	0.004897428294110585
+replogle_k562_essential	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	4.4164819150774304e-07	-0.0008185444340496201	-0.0008185444340496201
+replogle_k562_essential	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.006367163590217384	0.001211937477758357	0.001211937477758357
+replogle_k562_essential	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	-0.004082004220375961	-0.013126503920265799	-0.013126503920265799
+replogle_k562_essential	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.0019123383168074665	-0.0039198121688933454	-0.0039198121688933454
+replogle_k562_essential	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.007784941353867137	-0.0004985229365456062	-0.0004985229365456062
+replogle_k562_essential	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.005615275450298643	-0.00970521468791806	-0.00970521468791806
+replogle_k562_essential	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	0.0073630807486996415	0.00028819980708505444	0.00028819980708505444
+replogle_k562_essential	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	-0.00822811609019209	-0.0007014092406438244	-0.0007014092406438244
+replogle_k562_essential	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.0050957856217961825	-0.0002490128713840828	-0.0002490128713840828
+replogle_k562_essential	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.020686982460687914	0.000740596176344796	0.000740596176344796
+replogle_rpe1	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.035647684903034715	-0.00020140582634337045	-0.00020140582634337045
+replogle_rpe1	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	0.01030012501232442	0.00042367076758813293	0.00042367076758813293
+replogle_rpe1	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0047804546162465295	0.0004106688568327327	0.0004106688568327327
+replogle_rpe1	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.020567105274463766	-0.0002144077370987707	-0.0002144077370987707
+replogle_rpe1	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	0.0278947473137492	-0.0012592809236601915	-0.0012592809236601915
+replogle_rpe1	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	-0.004197483770908296	0.0012224110968177201	0.0012224110968177201
+replogle_rpe1	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0018340341625127411	0.0008564266251266939	0.0008564266251266939
+replogle_rpe1	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.030258196922144754	-0.0016252653953512178	-0.0016252653953512178
+replogle_rpe1	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.0034082502910486243	-0.0019222594392270531	-0.0019222594392270531
+replogle_rpe1	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.014992240566374417	-0.004324266983364744	-0.004324266983364744
+replogle_rpe1	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0012570443686951635	-0.004656353165266872	-0.004656353165266872
+replogle_rpe1	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.010326945906630629	-0.0022543456211291807	-0.0022543456211291807
+replogle_rpe1	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.0044554107003235005	0.00617148466799642	0.00617148466799642
+replogle_rpe1	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.017682438568358383	0.003299228210942619	0.003299228210942619
+replogle_rpe1	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.013053260627009997	-0.0016261585314999438	-0.0016261585314999438
+replogle_rpe1	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.009084588641671887	0.0012460979255538573	0.0012460979255538573
+replogle_rpe1	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	0.003197613999880576	-0.009862102702832505	-0.009862102702832505
+replogle_rpe1	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.00038784175175800295	-0.00310935431651177	-0.00310935431651177
+replogle_rpe1	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	8.169835833987324e-05	-0.00021009608363178195	-0.00021009608363178195
+replogle_rpe1	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.0036671541099784523	-0.006962844469952517	-0.006962844469952517
+replogle_rpe1	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	-0.004056769736127383	-0.0002619427264864138	-0.0002619427264864138
+replogle_rpe1	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	-0.014174331183059705	-0.0009015225649043473	-0.0009015225649043473
+replogle_rpe1	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.002534662180397468	-0.0006581190781491525	-0.0006581190781491525
+replogle_rpe1	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.007582899266534854	-1.853923973121896e-05	-1.853923973121896e-05
+tian_activation	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.016172880484933212	0.020645358179611745	0.020645358179611745
+tian_activation	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	0.00787075844201926	0.0030414860206453564	0.0030414860206453564
+tian_activation	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.010782731997113638	-0.006192483701079957	-0.006192483701079957
+tian_activation	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.01908485404002759	0.011411388457886432	0.011411388457886432
+tian_activation	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	0.007217488135429821	-0.0011100522526571593	-0.0011100522526571593
+tian_activation	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	-0.015854330066293415	-0.0026906228150226086	-0.0026906228150226086
+tian_activation	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.008196842041909382	-0.0021459920130660753	-0.0021459920130660753
+tian_activation	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.014874976159813855	-0.0005654214507006261	-0.0005654214507006261
+tian_activation	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.030853471132603234	0.003415449595743525	0.003415449595743525
+tian_activation	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.03751666057510835	0.004763418334390049	0.004763418334390049
+tian_activation	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.02631129547433371	-0.00322696114027083	-0.00322696114027083
+tian_activation	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.019648106031828594	-0.004574929878917354	-0.004574929878917354
+tian_activation	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.054292318366824174	-0.011774688705828623	-0.011774688705828623
+tian_activation	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.014082165847791317	-0.0015766576842800861	-0.0015766576842800861
+tian_activation	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.00045618021117442564	0.002206529411967695	0.002206529411967695
+tian_activation	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.04066633273020728	-0.007991501609580842	-0.007991501609580842
+tian_activation	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	0.005587465353635249	0.018473542198357597	0.018473542198357597
+tian_activation	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.027416677789651227	0.004600078030787928	0.004600078030787928
+tian_activation	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.00522655963261115	-0.0023598619346375665	-0.0023598619346375665
+tian_activation	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.02777758351067533	0.011513602232932102	0.011513602232932102
+tian_activation	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	-0.03327401752903689	0.007590277446586413	0.007590277446586413
+tian_activation	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	-0.014304775729880335	-0.006483718105091463	-0.006483718105091463
+tian_activation	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0026162298691124997	-0.0003197925081483699	-0.0003197925081483699
+tian_activation	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.02158547166826905	0.013754203043529506	0.013754203043529506
+tian_inhibition	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.010728241195172857	-0.00969598831750719	-0.00969598831750719
+tian_inhibition	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	-0.013188995631626893	-0.004069746150970652	-0.004069746150970652
+tian_inhibition	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.005419323409698862	0.0027620811554956923	0.0027620811554956923
+tian_inhibition	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.018497913417100886	-0.002864161011040846	-0.002864161011040846
+tian_inhibition	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	0.008523929485442408	0.0005528841180816174	0.0005528841180816174
+tian_inhibition	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	0.018994333289162516	-0.0014682104998346504	-0.0014682104998346504
+tian_inhibition	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.01536803731671095	-0.0036148953725221034	-0.0036148953725221034
+tian_inhibition	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.004897633512990843	-0.0015938007546058355	-0.0015938007546058355
+tian_inhibition	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	0.014545012286188555	-0.0032760046918856797	-0.0032760046918856797
+tian_inhibition	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.008948305626193899	-0.0007387214187320121	-0.0007387214187320121
+tian_inhibition	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.010719383101362064	0.0035494985711056956	0.0035494985711056956
+tian_inhibition	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.01631608976135672	0.001012215297952028	0.001012215297952028
+tian_inhibition	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.07502472967865394	0.001092804469229977	0.001092804469229977
+tian_inhibition	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.05730110107221108	0.0022363098149990254	0.0022363098149990254
+tian_inhibition	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.007460977088564332	0.0045926195524583005	0.0045926195524583005
+tian_inhibition	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.010262651517878526	0.003449114206689252	0.003449114206689252
+tian_inhibition	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	-0.003684651325240172	0.0038317512546028817	0.0038317512546028817
+tian_inhibition	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.006520834560232794	-0.002784745908132588	-0.002784745908132588
+tian_inhibition	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.012211624559259164	-0.01361741061065638	-0.01361741061065638
+tian_inhibition	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.009375441324266542	-0.00700091344792091	-0.00700091344792091
+tian_inhibition	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	0.05578702691512028	-0.0073004930711409455	-0.0073004930711409455
+tian_inhibition	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	0.03020047838196968	0.006508494785222946	0.006508494785222946
+tian_inhibition	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.006681750091339714	0.004376802332381302	0.004376802332381302
+tian_inhibition	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.032268298624490314	-0.00943218552398259	-0.00943218552398259
+srivatsan_sciplex3	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.14976097361710547	0.03324938309278505	0.03324938309278505
+srivatsan_sciplex3	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	-0.0017369755670081357	0.0022985306827105756	0.0022985306827105756
+srivatsan_sciplex3	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.002252741388918511	0.00795182679327671	0.00795182679327671
+srivatsan_sciplex3	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.1492452077951951	0.038902679203351186	0.038902679203351186
+srivatsan_sciplex3	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	0.13608718457548719	0.022836794618715045	0.022836794618715045
+srivatsan_sciplex3	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	0.020134310246850997	0.0045457429807002	0.0045457429807002
+srivatsan_sciplex3	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.007601141389024485	0.01105236175691069	0.01105236175691069
+srivatsan_sciplex3	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.12355401571766068	0.029343413394925535	0.029343413394925535
+srivatsan_sciplex3	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	0.11440515297331767	0.026853956366977946	0.026853956366977946
+srivatsan_sciplex3	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.016081225172158077	0.002959055111726762	0.002959055111726762
+srivatsan_sciplex3	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.020165792453715706	0.01161235571393783	0.01161235571393783
+srivatsan_sciplex3	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.0781581353474439	0.035507256969189015	0.035507256969189015
+srivatsan_sciplex3	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	0.06043366539201532	0.027402520668327032	0.027402520668327032
+srivatsan_sciplex3	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.008098079532608642	0.0023575350885648473	0.0023575350885648473
+srivatsan_sciplex3	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.005815281310485046	0.02000105895819853	0.02000105895819853
+srivatsan_sciplex3	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.06271646361413892	0.04504604453796071	0.04504604453796071
+srivatsan_sciplex3	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	0.12017197855022752	0.031507247021191676	0.031507247021191676
+srivatsan_sciplex3	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.03502798158997314	0.003433485008974606	0.003433485008974606
+srivatsan_sciplex3	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.03194592572023858	0.013029881137689131	0.013029881137689131
+srivatsan_sciplex3	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.12325403441996208	0.041103643149906194	0.041103643149906194
+srivatsan_sciplex3	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	0.13094608124103396	0.03213996810154485	0.03213996810154485
+srivatsan_sciplex3	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	-0.007084058340990965	-0.0013694116755137327	-0.0013694116755137327
+srivatsan_sciplex3	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.004487754617732181	0.00508442877047538	0.00508442877047538
+srivatsan_sciplex3	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.13354238496429274	0.03859380854753396	0.03859380854753396
+mcfarland_2020	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.009465765620034289	0.023815553473416184	0.023815553473416184
+mcfarland_2020	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	0.018434689485519573	0.027901980446502772	0.027901980446502772
+mcfarland_2020	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.0021485880065209295	-0.001134352540780606	-0.001134352540780606
+mcfarland_2020	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	-0.006820335858964355	-0.005220779513867194	-0.005220779513867194
+mcfarland_2020	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	-0.0022677888774026156	0.013954237256334684	0.013954237256334684
+mcfarland_2020	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	0.032783630381551854	0.029791207146544887	0.029791207146544887
+mcfarland_2020	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.003254396236416074	0.004040181216693306	0.004040181216693306
+mcfarland_2020	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	-0.031797023022538395	-0.011796788673516898	-0.011796788673516898
+mcfarland_2020	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.0013586398755647683	0.028137204064364887	0.028137204064364887
+mcfarland_2020	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.040496358098374055	0.032008086518848386	0.032008086518848386
+mcfarland_2020	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.016798494101310027	0.013989824373963011	0.013989824373963011
+mcfarland_2020	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.025056503872628796	0.010118941919479513	0.010118941919479513
+mcfarland_2020	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	0.03029576114327008	0.03286807629071936	0.03286807629071936
+mcfarland_2020	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.013194131522156677	0.03234519229281284	0.03234519229281284
+mcfarland_2020	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.010711884231293406	0.015062802210845827	0.015062802210845827
+mcfarland_2020	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.006389745389819998	0.01558568620875235	0.01558568620875235
+mcfarland_2020	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	-0.001816090389336264	0.06004214187569691	0.06004214187569691
+mcfarland_2020	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.018445217705581912	0.034081969733296164	0.034081969733296164
+mcfarland_2020	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.006868116255848669	0.0013062463140053326	0.0013062463140053326
+mcfarland_2020	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.023497243572094317	0.02726641845640608	0.02726641845640608
+mcfarland_2020	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	0.0094971358189343	0.07074279398194433	0.07074279398194433
+mcfarland_2020	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	0.0012535726938507907	0.028518706299438826	0.028518706299438826
+mcfarland_2020	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.006019684459188282	-0.0049502565156266665	-0.0049502565156266665
+mcfarland_2020	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.0022238786658952264	0.03727383116687884	0.03727383116687884
+kaggle_cross_patient	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.02368513278462787	0.009448342589178274	0.009448342589178274
+kaggle_cross_patient	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	0.009680049980967522	0.0004187535260380404	0.0004187535260380404
+kaggle_cross_patient	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.004152520881645715	0.006369815633206655	0.006369815633206655
+kaggle_cross_patient	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.009852561922014634	0.015399404696346888	0.015399404696346888
+kaggle_cross_patient	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	0.02429655385922054	0.02794391362684906	0.02794391362684906
+kaggle_cross_patient	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	0.011658420616381705	0.0014990542421463582	0.0014990542421463582
+kaggle_cross_patient	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.00196070714706946	-0.001479997523078036	-0.001479997523078036
+kaggle_cross_patient	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.014598840389908295	0.024964861861624665	0.024964861861624665
+kaggle_cross_patient	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	0.04527727612967148	-0.006314166151681344	-0.006314166151681344
+kaggle_cross_patient	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.012399566956502697	0.0006217234601439414	0.0006217234601439414
+kaggle_cross_patient	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	0.0002763688573528683	0.012613605047685453	0.012613605047685453
+kaggle_cross_patient	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.03315407803052165	0.005677715435860167	0.005677715435860167
+kaggle_cross_patient	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	0.017803915206629228	-0.000772503049783102	-0.000772503049783102
+kaggle_cross_patient	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	0.01123615871080209	3.845521734502366e-05	3.845521734502366e-05
+kaggle_cross_patient	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0060339192411496614	0.0009669999811656449	0.0009669999811656449
+kaggle_cross_patient	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.0005338372546774758	0.0001560417140375192	0.0001560417140375192
+kaggle_cross_patient	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	-0.030136992418436925	-0.024050919879628305	-0.024050919879628305
+kaggle_cross_patient	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.0036298471305184626	0.0030099503982580073	0.0030099503982580073
+kaggle_cross_patient	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.00020311240508057854	0.0016260322952520029	0.0016260322952520029
+kaggle_cross_patient	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.02671025769299904	-0.02543483798263431	-0.02543483798263431
+kaggle_cross_patient	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	0.012238132255096484	0.009292073206395496	0.009292073206395496
+kaggle_cross_patient	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	-0.0021891392838249285	-0.0006640984739703093	-0.0006640984739703093
+kaggle_cross_patient	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.0032215667980225876	-0.0014585170649981938	-0.0014585170649981938
+kaggle_cross_patient	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	0.011205704740898825	0.008497654615367611	0.008497654615367611
+combo_sciplex	bge_m3	BGE-M3	general_purpose	P1_to_P2_add_biology	P1	P2	0.016902065719182402	0.01755830860264529	0.01755830860264529
+combo_sciplex	bge_m3	BGE-M3	general_purpose	P1_to_P3_add_exposure	P1	P3	-0.0089304043118964	0.028846562335091752	0.028846562335091752
+combo_sciplex	bge_m3	BGE-M3	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	-0.00324645409539448	0.006582739251258185	0.006582739251258185
+combo_sciplex	bge_m3	BGE-M3	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	0.022586015935684323	-0.004705514481188278	-0.004705514481188278
+combo_sciplex	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P2_add_biology	P1	P2	-0.010914010321434908	-0.007322970423044972	-0.007322970423044972
+combo_sciplex	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P1_to_P3_add_exposure	P1	P3	0.03391846925768738	0.019140938074970526	0.019140938074970526
+combo_sciplex	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P2_to_P4_add_exposure_after_biology	P2	P4	0.03401072722672305	0.003920016414351579	0.003920016414351579
+combo_sciplex	qwen3_0_6b	Qwen3-Embedding-0.6B	general_purpose	P3_to_P4_add_biology_after_exposure	P3	P4	-0.010821752352399239	-0.02254389208366392	-0.02254389208366392
+combo_sciplex	sapbert	SapBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.0012431977290111584	0.009671320929700244	0.009671320929700244
+combo_sciplex	sapbert	SapBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.05778058118939977	0.0012907600497099603	0.0012907600497099603
+combo_sciplex	sapbert	SapBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.07153568868269089	-0.003600098270394092	-0.003600098270394092
+combo_sciplex	sapbert	SapBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.014998305222302277	0.004780462609596192	0.004780462609596192
+combo_sciplex	biomedbert	BiomedBERT	biomedical	P1_to_P2_add_biology	P1	P2	-0.04959821529967556	-0.11332035845418409	-0.11332035845418409
+combo_sciplex	biomedbert	BiomedBERT	biomedical	P1_to_P3_add_exposure	P1	P3	-0.07990245075558322	-0.021660679473332167	-0.021660679473332167
+combo_sciplex	biomedbert	BiomedBERT	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.03810813954233211	0.05402758921975537	0.05402758921975537
+combo_sciplex	biomedbert	BiomedBERT	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.007803904086424451	-0.037632089761096554	-0.037632089761096554
+combo_sciplex	medcpt_query	MedCPT Query	biomedical	P1_to_P2_add_biology	P1	P2	-0.056029111984226665	-0.0807873645788807	-0.0807873645788807
+combo_sciplex	medcpt_query	MedCPT Query	biomedical	P1_to_P3_add_exposure	P1	P3	-0.05046224464951521	-0.06195971100956976	-0.06195971100956976
+combo_sciplex	medcpt_query	MedCPT Query	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.013860059102388411	-0.02279558300604534	-0.02279558300604534
+combo_sciplex	medcpt_query	MedCPT Query	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.019426926437099867	-0.04162323657535627	-0.04162323657535627
+combo_sciplex	medcpt_article	MedCPT Article	biomedical	P1_to_P2_add_biology	P1	P2	-0.023236834441701992	0.002260780177376742	0.002260780177376742
+combo_sciplex	medcpt_article	MedCPT Article	biomedical	P1_to_P3_add_exposure	P1	P3	-0.02115130306921853	-0.00315268727366258	-0.00315268727366258
+combo_sciplex	medcpt_article	MedCPT Article	biomedical	P2_to_P4_add_exposure_after_biology	P2	P4	-0.011292751107483734	0.007922689899109492	0.007922689899109492
+combo_sciplex	medcpt_article	MedCPT Article	biomedical	P3_to_P4_add_biology_after_exposure	P3	P4	-0.013378282479967196	0.013336157350148814	0.013336157350148814

@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29",
+  "framework_name": "PerturbContextEval",
+  "distribution": "perturbcontexteval",
+  "package_version": "0.1.0",
+  "primary_namespace": "perturbcontexteval",
+  "compatibility_namespace": "perturbcontextalign",
+  "source_tests": {
+    "passed": 99,
+    "preceding_tests": 93,
+    "new_name_compatibility_tests": 6
+  },
+  "installed_probe": {
+    "status": "PASS",
+    "module": "<validation-workdir>/software_install_target/perturbcontexteval/__init__.py",
+    "compatibility_module": "<validation-workdir>/software_install_target/perturbcontextalign/__init__.py",
+    "distribution_version": "0.1.0",
+    "shared_public_classes_and_submodules": true
+  },
+  "outside_repository_console_commands": {
+    "perturbcontexteval": {
+      "status": "completed",
+      "dataset": "synthetic_implementation_fixture",
+      "tasks": 7,
+      "metric_rows": 38,
+      "output": "<validation-workdir>/software_external_run/perturbcontexteval_report"
+    },
+    "perturbcontextalign": {
+      "status": "completed",
+      "dataset": "synthetic_implementation_fixture",
+      "tasks": 7,
+      "metric_rows": 38,
+      "output": "<validation-workdir>/software_external_run/perturbcontextalign_report"
+    }
+  },
+  "all_four_report_files_identical_across_namespaces": true,
+  "preceding_implementation_results_tsv_and_task_reports_identical": true,
+  "source_wheel_installed_module_count": 17,
+  "module_sha256": {
+    "perturbcontextalign/__init__.py": "e15b2c41df9bae4134d6ef3184feeddbe6de083673945fdb5f5a25850268c915",
+    "perturbcontextalign/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "perturbcontextalign/cli.py": "a9ec5b10ce83d2c276ef1f3aabc0abf133bce003adc560875814d5750a1b0d7f",
+    "perturbcontextalign/data.py": "1142863d843bc310f5263db8714f4512f1d8f5cb69c4bbbfccf0cfe5daf16ee7",
+    "perturbcontextalign/encoders.py": "f9eaa268368e9a88bcad9c1fa28546b4a5a820db7eba0eab5d59a571ed837087",
+    "perturbcontextalign/evaluation.py": "ca7195099b6094a3010d62bd14d6d339a750e68a7223f9734da843537a1e9b08",
+    "perturbcontextalign/metrics.py": "3b2bc4c881bec7ee72cf31686b9fd440c03c3b76a1419a41f34d75be8617ca70",
+    "perturbcontextalign/runner.py": "bcbaa2027fc883d8ef9e22af9d6d42fe3ec570a43c175ff078d5f5182f9e2804",
+    "perturbcontextalign/_kernels/__init__.py": "691f07bcc38ba95976aff1dbce32eda0c6cf51930acb945694ec3ba538ea2adb",
+    "perturbcontextalign/_kernels/alignment.py": "7719b593c53ed556750d60e6416fb3ef2b8876869e7ee924693e1ea1fabb2749",
+    "perturbcontextalign/_kernels/landmark.py": "4ebe0a9d4d4d85076f36da1432fac2089b0c29e05bd9351dbe08c8ff44ff34ba",
+    "perturbcontextalign/_kernels/op3.py": "3f836cc28a4ef383454f3fc49cfa04092cf5fa2a7e806c496c543b5e79fcbc6e",
+    "perturbcontextalign/_kernels/prediction.py": "690d8d09711db134e9747c25517fd66d8d1d5454253613409905262844b56b75",
+    "perturbcontextalign/_kernels/primary.py": "f74962ab9dba3c30ca32a4480f3879b14bea04e196fad98dfdf882fd2bb8d33f",
+    "perturbcontexteval/__init__.py": "fcce8826123dea974f4b3ac11a8455b5ecf5a4462e59872eae267e93621cf51b",
+    "perturbcontexteval/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "perturbcontexteval/cli.py": "af04c7485af5790779712f77b9c8c26a9bc3f5018bbd1060e30b6a27592f76f6"
+  },
+  "protected_files_unchanged": 172,
+  "numerical_modules_unchanged": [
+    "data.py",
+    "encoders.py",
+    "evaluation.py",
+    "metrics.py",
+    "_kernels/"
+  ],
+  "identifier_only_legacy_module_changes": [
+    "__init__.py docstring",
+    "cli.py optional parser prog",
+    "runner.py software distribution version key"
+  ],
+  "wheel": {
+    "file": "<validation-workdir>/software_wheels/perturbcontexteval-0.1.0-py3-none-any.whl",
+    "bytes": 46046,
+    "sha256": "a48ca328d1399fc94cbb96c3e38573652f2335b3988348b0bf3e7622fff52aa2"
+  },
+  "actual_repository_url_retained": "https://github.com/zhangzq2406/PerturbContextAlign",
+  "remote_upload_performed": false,
+  "biological_experiments_rerun": false
+}

@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "version": "2026.11.28-v11",
+  "prepared_date": "2026-11-28",
+  "remote_upload_performed": false,
+  "remote_version_match_verified": false,
+  "scientific_source_files_byte_preserved": 77,
+  "scientific_code_configuration_test_input_and_binding_files_byte_preserved": 161,
+  "additional_MIT_license_file_byte_preserved": true,
+  "total_protected_code_package_files": 162,
+  "latest_figure_exports_byte_preserved": 21,
+  "source_map_display_units": 30,
+  "software_tests": 32,
+  "manuscript_numeric_checks": 214,
+  "cpu_demo_status": "PASS",
+  "summary_replay_status": "PASS_SUMMARY_DERIVATIONS_ONLY",
+  "figure_reconstruction_report": "docs/qa_v11/figure_render_comparison.json",
+  "figure_reconstruction_actual_execution": true,
+  "figure_reconstruction_comparison_dpi": 144,
+  "figure_reconstruction_all_seven_PDF_render_differences_zero": true,
+  "model_or_raw_expression_rerun": false,
+  "new_statistical_analysis": false,
+  "third_party_raw_arrays_or_weights_redistributed": false,
+  "font_binaries_distributed": false,
+  "figure_exports": [
+    {
+      "figure": "Figure_1",
+      "format": "pdf",
+      "sha256": "a747a1aabfd0f1f6f199a4bf157692affca5ca3ecda8b56c681d853f79e98309"
+    },
+    {
+      "figure": "Figure_1",
+      "format": "svg",
+      "sha256": "f4de25749966f62fcd6d6942c110bf2274ee412c9c49931ad7b1d1a28484a7ff"
+    },
+    {
+      "figure": "Figure_1",
+      "format": "png",
+      "sha256": "5eafaa66236d01a84dd8e06774f3d0c5686259c0745422d524fda6882049dd33"
+    },
+    {
+      "figure": "Figure_2",
+      "format": "pdf",
+      "sha256": "cc89dd30081de10b2cf1d496bb178de7b9d3e21d273cf1d26b98dd4a4410eaeb"
+    },
+    {
+      "figure": "Figure_2",
+      "format": "svg",
+      "sha256": "d0edc1c360b7eebb764846280a09f94b62f674d59dd236f59a82bb8819b20989"
+    },
+    {
+      "figure": "Figure_2",
+      "format": "png",
+      "sha256": "55a3df7b03c3887444d877fac8ebdc48658c1c80d6150100cffd080efc1cfe2a"
+    },
+    {
+      "figure": "Figure_S1",
+      "format": "pdf",
+      "sha256": "6381dcd599a0ba50e6525724a1089a840bffc4fd7936dd8d378d698518208bfc"
+    },
+    {
+      "figure": "Figure_S1",
+      "format": "svg",
+      "sha256": "d54dce7adea6afe3fd0cdb434bde886c2e544337b550a7a6f12bd6062ca8a5fb"
+    },
+    {
+      "figure": "Figure_S1",
+      "format": "png",
+      "sha256": "c37cc538cbf088390e8224a93acf26f65b38df9037d2ca970dd1974c1bbb354f"
+    },
+    {
+      "figure": "Figure_S2",
+      "format": "pdf",
+      "sha256": "94baa376c7aefa8b30d314a591f268b9c097d91df59b9e8abd234b878239a56f"
+    },
+    {
+      "figure": "Figure_S2",
+      "format": "svg",
+      "sha256": "2ffd617cb3145e5147b571f6e648e8580dc2bb8ad25f28307855268b2e01c9db"
+    },
+    {
+      "figure": "Figure_S2",
+      "format": "png",
+      "sha256": "fd5d13439a98bd684680bc44c198ed12aeba536291ebf2987daae99bc400b36c"
+    },
+    {
+      "figure": "Figure_S3",
+      "format": "pdf",
+      "sha256": "583a5240133b15d5db85ac06622d94dad3d772472a7ea0ba004a62ba07d94d04"
+    },
+    {
+      "figure": "Figure_S3",
+      "format": "svg",
+      "sha256": "e6500ccf1f14364d4f92c98ff39799c7ae6975ae3f6af3df7cf844455f4fc3b9"
+    },
+    {
+      "figure": "Figure_S3",
+      "format": "png",
+      "sha256": "49bd8b271e1a6c575659fee5e80924665575b5a97432765612eaf4fe9d628f89"
+    },
+    {
+      "figure": "Figure_S4",
+      "format": "pdf",
+      "sha256": "0e04759bda1e8596937a2c44e5a69a6f8f1fcbdd3e82d855a87ac2e51cc90c0c"
+    },
+    {
+      "figure": "Figure_S4",
+      "format": "svg",
+      "sha256": "6f1b2f32d67fae497c28409a8ae06cfd1acc8653832942afed11fde5866a2930"
+    },
+    {
+      "figure": "Figure_S4",
+      "format": "png",
+      "sha256": "59b1246ad57bea1edfc6acc281367deb91ddc0e31c24cbb7335d04496af84e79"
+    },
+    {
+      "figure": "Figure_S5",
+      "format": "pdf",
+      "sha256": "199a23560f733b3d5c41388362ef0df9517f748eeafbe267e1c778ceff44648b"
+    },
+    {
+      "figure": "Figure_S5",
+      "format": "svg",
+      "sha256": "4ba6f468a247fc949cd858563f79f55337f8316feb152f218b585bb5326fc3ee"
+    },
+    {
+      "figure": "Figure_S5",
+      "format": "png",
+      "sha256": "c2dc085ce928b103e66dabe45064bba289f28ebe77d4a4764b098b3d44a2c3be"
+    }
+  ],
+  "scope": "PerturbContextAlign",
+  "paths_relative_to": "release root",
+  "numerical_demo_report": "docs/qa_v11/demo_report.json",
+  "summary_replay_report": "docs/qa_v11/summary_replay.json",
+  "numerical_checks_report": "docs/qa_v11/manuscript_results.json",
+  "independent_reviews_passed": true
+}
